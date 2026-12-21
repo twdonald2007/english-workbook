@@ -141,9 +141,42 @@
     }));
   }
 
+  /* ---------- 手機與平板：側邊目錄抽屜、可收合字庫、表格橫向捲動 ---------- */
+  function mobileUI() {
+    const bar = document.querySelector('.site-bar'), toc = document.querySelector('.book-toc');
+    if (bar && toc) {
+      const btn = document.createElement('button');
+      btn.type = 'button'; btn.className = 'toc-toggle'; btn.setAttribute('aria-label', '開啟目錄'); btn.setAttribute('aria-expanded', 'false');
+      btn.innerHTML = '<span></span><span></span><span></span>';
+      bar.prepend(btn);
+      const shade = document.createElement('div'); shade.className = 'toc-shade'; document.body.appendChild(shade);
+      const close = document.createElement('button'); close.type = 'button'; close.className = 'toc-close'; close.textContent = '關閉 ✕';
+      toc.prepend(close);
+      const set = open => { document.body.classList.toggle('toc-open', open); btn.setAttribute('aria-expanded', String(open)); };
+      btn.addEventListener('click', () => set(!document.body.classList.contains('toc-open')));
+      shade.addEventListener('click', () => set(false)); close.addEventListener('click', () => set(false));
+      toc.addEventListener('click', e => { if (e.target.closest('a,.sub button')) set(false); });
+      document.addEventListener('keydown', e => { if (e.key === 'Escape') set(false); });
+      const cur = toc.querySelector('a.cur'); if (cur) cur.setAttribute('aria-current', 'page');
+    }
+    document.querySelectorAll('.book-main table').forEach(t => {
+      if (t.closest('.table-scroll')) return;
+      const w = document.createElement('div'); w.className = 'table-scroll'; t.before(w); w.appendChild(t);
+    });
+    if (document.getElementById('bank')) {
+      let min = false; try { min = localStorage.getItem('workbook.bank-min') === '1'; } catch { /* 不保存 */ }
+      const apply = () => document.body.classList.toggle('bank-min', min);
+      document.addEventListener('click', e => {
+        if (!e.target.closest('.bank-title') || !window.matchMedia('(max-width:760px)').matches) return;
+        min = !min; apply(); try { localStorage.setItem('workbook.bank-min', min ? '1' : '0'); } catch { /* 不保存 */ }
+      });
+      apply();
+    }
+  }
+
   function init() {
     document.body.insertAdjacentHTML('afterbegin', bar());
-    textSize(); tidyOldNav(); recordMenu(); bookLayout(); closeMenusOnOutsideClick(); toTop(); rememberVisit(); primaryButtons();
+    textSize(); tidyOldNav(); recordMenu(); bookLayout(); closeMenusOnOutsideClick(); toTop(); rememberVisit(); primaryButtons(); mobileUI();
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
