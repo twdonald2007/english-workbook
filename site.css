@@ -217,6 +217,7 @@ body.has-submit .gx-panel{bottom:96px}
 .gx-side{display:flex;flex-direction:column;gap:6px;min-width:150px}
 .gx-status{margin:0;font-weight:700;color:var(--accent,#7A1F3D)}
 .gx-help{margin:0;line-height:1.6;color:var(--muted)}
+.gx-dir{font:inherit;font-size:12px;padding:5px 8px;border:1px dashed #D6D3CE;border-radius:4px;background:#fff;cursor:pointer;color:var(--muted)}
 .gx-stop{font:inherit;font-size:13px;margin-top:auto;padding:6px 10px;border:1px solid #D6D3CE;border-radius:4px;background:#fff;cursor:pointer}
 .gx-picker{position:fixed;inset:0;z-index:2147483644;background:rgba(20,20,20,.35);display:flex;align-items:center;justify-content:center;padding:20px}
 .gx-picker-card{background:#fff;border-radius:8px;padding:16px;max-height:80vh;overflow-y:auto;width:min(560px,100%);display:grid;gap:8px}

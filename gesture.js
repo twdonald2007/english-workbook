@@ -12,7 +12,10 @@
 
   let running = false, video = null, stream = null, landmarker = null, raf = 0, lastVideoTime = -1;
   let ui = null, cursor = null, hoverEl = null;
-  const st = { x: innerWidth / 2, y: innerHeight / 2, hist: [], pinch: false, pinchFrames: 0, lastClick: 0, mode: 'none', lost: 0, picker: null };
+  const st = { x: innerWidth / 2, y: innerHeight / 2, hist: [], pinch: false, pinchFrames: 0, lastClick: 0, mode: 'none', lost: 0, picker: null,
+    openRun: 0, shutRun: 0, scrolling: false, palmY: null, vel: 0, coast: 0 };
+  const DIR_KEY = 'workbook.gesture-dir';
+  let dir = 1; try { dir = localStorage.getItem(DIR_KEY) === '-1' ? -1 : 1; } catch { /* 預設 */ }
 
   const save = v => { try { localStorage.setItem(KEY, v ? '1' : '0'); } catch { /* 不保存 */ } };
   const d2 = (a, b) => Math.hypot(a.x - b.x, a.y - b.y);
@@ -24,10 +27,15 @@
     ui = document.createElement('div'); ui.className = 'gx-panel';
     ui.innerHTML = `<div class="gx-cam"><video playsinline muted></video><canvas></canvas></div>
       <div class="gx-side"><p class="gx-status" aria-live="polite">啟動中…</p>
-      <p class="gx-help">☝️ 食指移動游標<br>🤏 拇指捏食指＝點擊<br>🖐 張開手掌放上方／下方＝捲動</p>
+      <p class="gx-help">☝️ 食指移動游標<br>🤏 拇指捏食指＝點擊<br>🖐 張開手掌上下移＝拖動頁面</p>
+      <button type="button" class="gx-dir"></button>
       <button type="button" class="gx-stop">關閉手勢</button></div>`;
     document.body.appendChild(ui);
     ui.querySelector('.gx-stop').addEventListener('click', () => stop(true));
+    const db = ui.querySelector('.gx-dir');
+    const paintDir = () => { db.textContent = dir === 1 ? '手往上＝看下面 ⇅' : '手往上＝看上面 ⇅'; };
+    db.addEventListener('click', () => { dir = -dir; try { localStorage.setItem(DIR_KEY, String(dir)); } catch { /* 不保存 */ } paintDir(); });
+    paintDir();
     video = ui.querySelector('video');
   }
   const status = t => { if (ui) ui.querySelector('.gx-status').textContent = t; };
@@ -89,6 +97,8 @@
   /* 核心判斷，獨立出來方便測試 */
   function handle(lm) {
     if (!lm) {
+      coast();
+      if (st.lost > 8) { st.scrolling = false; st.palmY = null; st.openRun = 0; }
       if (++st.lost > 8) { cursor && (cursor.hidden = true); setHover(null); st.mode = 'none'; status('把手舉到鏡頭前'); }
       return;
     }
@@ -98,7 +108,13 @@
     const pinchR = d2(lm[4], lm[8]) / size;
     const open = ext.every(Boolean) && pinchR > 0.55;
 
-    if (open && !st.pinch) { scrollMode(lm); return; }
+    // 張手／合手要連續幾格才切換，避免游標和捲動互相跳
+    if (open && !st.pinch) { st.openRun++; st.shutRun = 0; } else { st.shutRun++; st.openRun = 0; }
+    if (!st.scrolling && st.openRun >= 3) { st.scrolling = true; st.palmY = null; st.vel = 0; }
+    else if (st.scrolling && st.shutRun >= 3) { st.scrolling = false; st.coast = st.vel; st.hist = []; }
+    if (st.scrolling) { scrollMode(lm); return; }
+    if (st.openRun > 0) { showCursor(); return; }        // 正在張開手：先別移動游標
+    coast();
 
     st.mode = 'point';
     // 鏡頭畫面左右相反；只用畫面中間一塊，手不用伸到邊緣
@@ -126,14 +142,26 @@
 
   function scrollMode(lm) {
     st.mode = 'scroll'; st.pinch = false;
-    const y = (lm[0].y + lm[9].y) / 2;
-    let v = 0;
-    if (y < 0.4) v = -(0.4 - y) / 0.3; else if (y > 0.6) v = (y - 0.6) / 0.3;
-    v = clamp(v, -1, 1);
-    const px = Math.sign(v) * Math.pow(Math.abs(v), 1.4) * 34;
+    // 手掌中心（腕、四指根部平均），再平滑一次
+    const raw = [0, 5, 9, 13, 17].reduce((a, i) => a + lm[i].y, 0) / 5;
+    if (st.palmY === null) { st.palmY = raw; st.vel = 0; }
+    const prev = st.palmY;
+    st.palmY += (raw - st.palmY) * 0.55;
+    let dy = st.palmY - prev;
+    if (Math.abs(dy) < 0.0025) dy = 0;                 // 手輕微抖動不捲
+    const px = -dy * innerHeight * 2.4 * dir;          // 手移動畫面高度的 1/2.4 ≈ 捲一整頁
+    st.vel = st.vel * 0.6 + px * 0.4;
     if (px) scrollTarget().scrollBy({ top: px, behavior: 'instant' });
-    if (cursor) { cursor.hidden = false; cursor.className = 'gx-cursor gx-scroll'; cursor.dataset.dir = v < 0 ? 'up' : v > 0 ? 'down' : ''; cursor.style.transform = `translate(${st.x}px,${st.y}px)`; }
-    status(v < 0 ? '往上捲' : v > 0 ? '往下捲' : '手掌放上方或下方來捲動');
+    if (cursor) { cursor.hidden = false; cursor.className = 'gx-cursor gx-scroll'; cursor.dataset.dir = px < 0 ? 'up' : px > 0 ? 'down' : ''; cursor.style.transform = `translate(${st.x}px,${st.y}px)`; }
+    setHover(null);
+    status(px ? (px > 0 ? '往下捲' : '往上捲') : '拖動頁面中（握拳或伸食指停止）');
+  }
+
+  /* 放開手掌後順勢滑一小段 */
+  function coast() {
+    if (Math.abs(st.coast) < 1) { st.coast = 0; return; }
+    scrollTarget().scrollBy({ top: st.coast, behavior: 'instant' });
+    st.coast *= 0.82;
   }
 
   function scrollTarget() {
