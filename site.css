@@ -157,3 +157,33 @@ body.has-submit .to-top{bottom:92px}
   .to-top{right:12px;width:42px;height:42px;font-size:18px}
   body.has-submit .to-top{bottom:86px}
 }
+
+/* ---------- 單元頁：練習模式 ---------- */
+#pmToggle b{font-weight:700;margin-left:2px}
+#pmToggle.pm-on{background:var(--accent,#7A1F3D)!important;color:#fff!important;border-color:var(--accent,#7A1F3D)!important}
+.pm-gloss{border:1px solid #E2E0DC;border-left:4px solid var(--accent,#7A1F3D);background:#fff;padding:14px 18px;margin:0 0 16px}
+.pm-head{display:flex;gap:10px;align-items:flex-start}
+.pm-head p{margin:0;font-size:14px;color:var(--muted);line-height:1.6}
+.pm-tag{flex-shrink:0;font-size:12px;font-weight:700;color:#fff;background:var(--accent,#7A1F3D);padding:2px 8px;border-radius:3px;margin-top:2px}
+.pm-words{margin-top:10px}
+.pm-words>summary{cursor:pointer;font-weight:700;font-size:15px;padding:4px 0}
+.pm-words dl{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:2px 18px;margin:8px 0 0}
+.pm-words dl>div{display:flex;gap:10px;align-items:baseline;padding:6px 0;border-bottom:1px dashed #E2E0DC}
+.pm-words dt{font-family:var(--serif,Georgia,serif);font-weight:700;font-size:16px;min-width:7.5em;color:var(--ink)}
+.pm-words dd{margin:0;font-size:14px;color:var(--ink)}
+.pm-pos{display:inline-block;font-size:12px;color:var(--accent,#7A1F3D);font-weight:700;margin-right:6px;font-style:italic}
+.pm-hints{margin-top:12px;border-top:1px dashed #E2E0DC;padding-top:10px}
+.pm-hints ol{list-style:none;margin:0 0 8px;padding:0;display:grid;gap:6px}
+.pm-hints li{font-size:14px;line-height:1.65;background:#FBF6F8;border-left:3px solid var(--accent,#7A1F3D);padding:7px 12px}
+.pm-num{display:inline-block;font-size:12px;font-weight:700;color:var(--accent,#7A1F3D);margin-right:8px}
+.pm-cand{display:block;margin-top:4px}
+.pm-cand b{display:inline-block;min-width:1.4em;font-family:var(--serif,Georgia,serif);color:var(--accent,#7A1F3D)}
+.pm-more,.pm-reset{font:inherit;font-size:14px!important;font-weight:600;background:none!important;border:1px solid #D6D3CE!important;color:var(--accent,#7A1F3D)!important;padding:6px 14px!important;min-height:36px;border-radius:4px;cursor:pointer;box-shadow:none!important}
+.pm-reset{color:var(--muted)!important}
+.radio-options label.pm-drop{opacity:.45;text-decoration:line-through}
+@media(max-width:760px){
+  .pm-gloss{padding:12px 14px}
+  .pm-words dl{grid-template-columns:1fr}
+  .pm-words dt{min-width:6.5em;font-size:15px}
+}
+@media print{.pm-gloss,.pm-hints,#pmToggle{display:none!important}}
