@@ -193,10 +193,7 @@
       "accepted": [
         "depressed"
       ],
-      "options": [
-        "depressed",
-        "distressed"
-      ],
+      "options": ["depressed", "distressed"],
       "why": "a depressed economy 是經濟低迷；distressed 多形容人或企業陷入困境。",
       "tip": "economy 的固定搭配是 depressed。",
       "guess": "先找句子裡的意思、詞性或搭配線索：economy 的固定搭配是 depressed。"
@@ -210,10 +207,7 @@
       "accepted": [
         "obsolete"
       ],
-      "options": [
-        "obsolete",
-        "antique"
-      ],
+      "options": ["antique", "obsolete"],
       "why": "obsolete 是過時、被淘汰；antique 是有收藏價值的古董。",
       "tip": "新技術出現 → 舊設備 obsolete。",
       "guess": "先找句子裡的意思、詞性或搭配線索：新技術出現 → 舊設備 obsolete。"
@@ -227,10 +221,7 @@
       "accepted": [
         "odour"
       ],
-      "options": [
-        "odour",
-        "fragrance"
-      ],
+      "options": ["odour", "fragrance"],
       "why": "odour 是中性或不好聞的氣味；fragrance 指香氣，不適合氯味。",
       "tip": "氯的味道不是香味 → odour。",
       "guess": "先找句子裡的意思、詞性或搭配線索：氯的味道不是香味 → odour。"
@@ -244,10 +235,7 @@
       "accepted": [
         "refute"
       ],
-      "options": [
-        "refute",
-        "contradict"
-      ],
+      "options": ["refute", "contradict"],
       "why": "按答案表選 refute，指否定、駁斥某理論；contradict 較偏「與……相矛盾」或反駁某人說法。",
       "tip": "refute a theory／an argument。",
       "guess": "先找句子裡的意思、詞性或搭配線索：refute a theory／an argument。"
@@ -261,10 +249,7 @@
       "accepted": [
         "texture"
       ],
-      "options": [
-        "touch",
-        "texture"
-      ],
+      "options": ["touch", "texture"],
       "why": "texture 是材質的質地、手感，是描述布料的正式名詞。",
       "tip": "colour and texture 是描述布料的常見組合。",
       "guess": "先找句子裡的意思、詞性或搭配線索：colour and texture 是描述布料的常見組合。"
@@ -278,10 +263,7 @@
       "accepted": [
         "pragmatic"
       ],
-      "options": [
-        "dogmatic",
-        "pragmatic"
-      ],
+      "options": ["pragmatic", "dogmatic"],
       "why": "pragmatic 是務實的；rather than rigid 表示與死板相反，dogmatic（教條的）反而和 rigid 同義。",
       "tip": "rather than 提示反義：pragmatic ↔ rigid。",
       "guess": "先找句子裡的意思、詞性或搭配線索：rather than 提示反義：pragmatic ↔ rigid。"
@@ -295,10 +277,7 @@
       "accepted": [
         "incessant"
       ],
-      "options": [
-        "incessant",
-        "eternal"
-      ],
+      "options": ["incessant", "eternal"],
       "why": "incessant 是不停的（多指令人煩的聲音）；eternal 是永恆的，語氣過重。",
       "tip": "noise 常配 incessant。",
       "guess": "先找句子裡的意思、詞性或搭配線索：noise 常配 incessant。"
@@ -312,10 +291,7 @@
       "accepted": [
         "scores"
       ],
-      "options": [
-        "scores",
-        "results"
-      ],
+      "options": ["results", "scores"],
       "why": "higher scores 是分數更高；results 較少直接用 high／higher 比較。",
       "tip": "get a high score＝取得高分。",
       "guess": "先找句子裡的意思、詞性或搭配線索：get a high score＝取得高分。"
@@ -329,10 +305,7 @@
       "accepted": [
         "creditors"
       ],
-      "options": [
-        "creditors",
-        "debtors"
-      ],
+      "options": ["creditors", "debtors"],
       "why": "creditors 是債權人，即公司欠錢的對象；debtors 是欠錢的一方。",
       "tip": "to whom the company owes money → 對方是 creditor。",
       "guess": "先找句子裡的意思、詞性或搭配線索：to whom the company owes money → 對方是 creditor。"
@@ -346,10 +319,7 @@
       "accepted": [
         "confer"
       ],
-      "options": [
-        "discuss",
-        "confer"
-      ],
+      "options": ["discuss", "confer"],
       "why": "confer with someone 是與某人商議；discuss 是及物動詞，通常直接接討論的事情。",
       "tip": "空格後 with → confer with。",
       "guess": "先找句子裡的意思、詞性或搭配線索：空格後 with → confer with。"
@@ -363,10 +333,7 @@
       "accepted": [
         "policy"
       ],
-      "options": [
-        "policy",
-        "line"
-      ],
+      "options": ["line", "policy"],
       "why": "policy 是政策，政黨向選民解釋主要政策。",
       "tip": "political parties + explain → policy。",
       "guess": "先找句子裡的意思、詞性或搭配線索：political parties + explain → policy。"
@@ -380,10 +347,7 @@
       "accepted": [
         "migrate"
       ],
-      "options": [
-        "migrate",
-        "commute"
-      ],
+      "options": ["migrate", "commute"],
       "why": "migrate 是候鳥遷徙；commute 指人每天通勤。",
       "tip": "birds + from…to… → migrate。",
       "guess": "先找句子裡的意思、詞性或搭配線索：birds + from…to… → migrate。"
@@ -397,10 +361,7 @@
       "accepted": [
         "configuration"
       ],
-      "options": [
-        "pattern",
-        "configuration"
-      ],
+      "options": ["pattern", "configuration"],
       "why": "configuration 是零件或儀表的排列配置；pattern 偏圖案、模式。",
       "tip": "control panel 的配置 → configuration。",
       "guess": "先找句子裡的意思、詞性或搭配線索：control panel 的配置 → configuration。"
@@ -764,11 +725,7 @@
       "accepted": [
         "Finance"
       ],
-      "options": [
-        "Finance",
-        "Monetary",
-        "Economic"
-      ],
+      "options": ["Monetary", "Economic", "Finance"],
       "why": "Finance Department 是財務部；monetary 多指貨幣政策，economic 指經濟層面。",
       "tip": "公司部門名稱：Finance Department。",
       "guess": "先找句子裡的意思、詞性或搭配線索：公司部門名稱：Finance Department。"
@@ -782,11 +739,7 @@
       "accepted": [
         "reform"
       ],
-      "options": [
-        "rewrite",
-        "redraw",
-        "reform"
-      ],
+      "options": ["rewrite", "redraw", "reform"],
       "why": "reform 是改革制度；選舉制度改革用 reform。",
       "tip": "reform the voting system。",
       "guess": "先找句子裡的意思、詞性或搭配線索：reform the voting system。"
@@ -800,11 +753,7 @@
       "accepted": [
         "continent"
       ],
-      "options": [
-        "region",
-        "continent",
-        "area"
-      ],
+      "options": ["continent", "area", "region"],
       "why": "the continent of Asia 是亞洲大陸；Asia 本身是洲，region、area 用在更小的範圍。",
       "tip": "the continent of + 洲名。",
       "guess": "先找句子裡的意思、詞性或搭配線索：the continent of + 洲名。"
@@ -818,11 +767,7 @@
       "accepted": [
         "tissue"
       ],
-      "options": [
-        "tissue",
-        "flesh",
-        "matter"
-      ],
+      "options": ["matter", "flesh", "tissue"],
       "why": "nerve tissue 是神經組織，醫學用語。",
       "tip": "nerve／muscle／brain tissue。",
       "guess": "先找句子裡的意思、詞性或搭配線索：nerve／muscle／brain tissue。"
@@ -836,11 +781,7 @@
       "accepted": [
         "stereotype"
       ],
-      "options": [
-        "icon",
-        "stereotype",
-        "symbol"
-      ],
+      "options": ["symbol", "stereotype", "icon"],
       "why": "stereotype 是刻板印象；現實已改變，但對雙親家庭的固定想像仍在。",
       "tip": "and yet 提示現實與觀念不符 → stereotype。",
       "guess": "先找句子裡的意思、詞性或搭配線索：and yet 提示現實與觀念不符 → stereotype。"
@@ -854,11 +795,7 @@
       "accepted": [
         "astronomy"
       ],
-      "options": [
-        "astronomy",
-        "astrology",
-        "astronomer"
-      ],
+      "options": ["astrology", "astronomy", "astronomer"],
       "why": "astronomy 是天文學；astrology 是占星術，astronomer 是天文學家（人）。",
       "tip": "the study of + 學科名稱。",
       "guess": "先找句子裡的意思、詞性或搭配線索：the study of + 學科名稱。"
@@ -872,11 +809,7 @@
       "accepted": [
         "neutral"
       ],
-      "options": [
-        "neutral",
-        "disinterested",
-        "impartial"
-      ],
+      "options": ["impartial", "disinterested", "neutral"],
       "why": "remain neutral 是在戰爭中保持中立的固定說法。",
       "tip": "國家不參戰 → neutral。",
       "guess": "先找句子裡的意思、詞性或搭配線索：國家不參戰 → neutral。"
@@ -890,11 +823,7 @@
       "accepted": [
         "nutrients"
       ],
-      "options": [
-        "food",
-        "nutrition",
-        "nutrients"
-      ],
+      "options": ["nutrition", "nutrients", "food"],
       "why": "nutrients 是養分（可數）；nutrition 是營養作用或營養學。",
       "tip": "absorb water and nutrients。",
       "guess": "先找句子裡的意思、詞性或搭配線索：absorb water and nutrients。"
@@ -908,11 +837,7 @@
       "accepted": [
         "transact"
       ],
-      "options": [
-        "perform",
-        "transact",
-        "make"
-      ],
+      "options": ["transact", "make", "perform"],
       "why": "transact business 是進行交易、處理業務的正式搭配。",
       "tip": "transact business＝做生意。",
       "guess": "先找句子裡的意思、詞性或搭配線索：transact business＝做生意。"
@@ -926,11 +851,7 @@
       "accepted": [
         "schedule"
       ],
-      "options": [
-        "timing",
-        "schedule",
-        "time"
-      ],
+      "options": ["schedule", "time", "timing"],
       "why": "according to the schedule 是按照進度表。",
       "tip": "according to the schedule／plan。",
       "guess": "先找句子裡的意思、詞性或搭配線索：according to the schedule／plan。"
@@ -944,11 +865,7 @@
       "accepted": [
         "degrade"
       ],
-      "options": [
-        "degrade",
-        "degenerate",
-        "corrupt"
-      ],
+      "options": ["degrade", "corrupt", "degenerate"],
       "why": "degrade 指物質隨時間分解變質；degenerate 多指情況或身體惡化。",
       "tip": "over time + become unusable → degrade。",
       "guess": "先找句子裡的意思、詞性或搭配線索：over time + become unusable → degrade。"
@@ -962,11 +879,7 @@
       "accepted": [
         "rectangle"
       ],
-      "options": [
-        "triangle",
-        "square",
-        "rectangle"
-      ],
+      "options": ["triangle", "rectangle", "square"],
       "why": "明信片是長方形，rectangle 是長方形。",
       "tip": "postcard 的形狀 → rectangle。",
       "guess": "先找句子裡的意思、詞性或搭配線索：postcard 的形狀 → rectangle。"

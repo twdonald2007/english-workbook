@@ -166,10 +166,7 @@
       "accepted": [
         "fund"
       ],
-      "options": [
-        "fund",
-        "finance"
-      ],
+      "options": ["finance", "fund"],
       "why": "fund 是一筆專款、基金，可數；finance 指財務、資金管理，通常不說 a special finance。",
       "tip": "a special + 可數名詞 → fund。",
       "guess": "先找句子裡的意思、詞性或搭配線索：a special + 可數名詞 → fund。"
@@ -183,10 +180,7 @@
       "accepted": [
         "exhaust"
       ],
-      "options": [
-        "tire",
-        "exhaust"
-      ],
+      "options": ["tire", "exhaust"],
       "why": "exhaust reserves 是耗盡資源；tire 指使人疲倦。",
       "tip": "exhaust resources／reserves。",
       "guess": "先找句子裡的意思、詞性或搭配線索：exhaust resources／reserves。"
@@ -200,10 +194,7 @@
       "accepted": [
         "mistress"
       ],
-      "options": [
-        "girlfriend",
-        "mistress"
-      ],
+      "options": ["mistress", "girlfriend"],
       "why": "mistress 是已婚男人的情婦；句中提到 marriage，表示他已婚。",
       "tip": "已婚 + 隱瞞的情人 → mistress。",
       "guess": "先找句子裡的意思、詞性或搭配線索：已婚 + 隱瞞的情人 → mistress。"
@@ -217,10 +208,7 @@
       "accepted": [
         "penal"
       ],
-      "options": [
-        "penal",
-        "punishment"
-      ],
+      "options": ["punishment", "penal"],
       "why": "penal system 是刑罰／監獄制度；penal 是形容詞，放在名詞前。",
       "tip": "形容詞 + system → penal system。",
       "guess": "先找句子裡的意思、詞性或搭配線索：形容詞 + system → penal system。"
@@ -234,10 +222,7 @@
       "accepted": [
         "liberated"
       ],
-      "options": [
-        "emancipated",
-        "liberated"
-      ],
+      "options": ["emancipated", "liberated"],
       "why": "liberate 是解救、使獲得自由（人質、被占領地）；emancipate 多指從法律或社會束縛中解放，如奴隸、婦女。",
       "tip": "hostages → liberated。",
       "guess": "先找句子裡的意思、詞性或搭配線索：hostages → liberated。"
@@ -251,10 +236,7 @@
       "accepted": [
         "evoke"
       ],
-      "options": [
-        "evoke",
-        "provoke"
-      ],
+      "options": ["evoke", "provoke"],
       "why": "evoke 是喚起（回憶、感覺）；provoke 是激起（反應、憤怒）。",
       "tip": "evoke memories。",
       "guess": "先找句子裡的意思、詞性或搭配線索：evoke memories。"
@@ -268,10 +250,7 @@
       "accepted": [
         "diverge"
       ],
-      "options": [
-        "divide",
-        "diverge"
-      ],
+      "options": ["diverge", "divide"],
       "why": "diverge 是（意見、路線）分歧；divide 通常需要受詞或 divide on 指人群分裂。",
       "tip": "policies diverge on an issue。",
       "guess": "先找句子裡的意思、詞性或搭配線索：policies diverge on an issue。"
@@ -285,10 +264,7 @@
       "accepted": [
         "torture"
       ],
-      "options": [
-        "torture",
-        "torment"
-      ],
+      "options": ["torment", "torture"],
       "why": "torture 是刑求、酷刑，用來逼供；torment 指持續的精神或肉體折磨。",
       "tip": "逼供 → torture。",
       "guess": "先找句子裡的意思、詞性或搭配線索：逼供 → torture。"
@@ -302,10 +278,7 @@
       "accepted": [
         "intrinsic"
       ],
-      "options": [
-        "integral",
-        "intrinsic"
-      ],
+      "options": ["intrinsic", "integral"],
       "why": "intrinsic interest 是內在的興趣，與只為學位（外在動機）相對；integral 是不可或缺的。",
       "tip": "intrinsic ↔ extrinsic。",
       "guess": "先找句子裡的意思、詞性或搭配線索：intrinsic ↔ extrinsic。"
@@ -319,10 +292,7 @@
       "accepted": [
         "accumulated"
       ],
-      "options": [
-        "accumulated",
-        "collected"
-      ],
+      "options": ["accumulated", "collected"],
       "why": "accumulate 是逐漸累積（財富）；vast sums 常和 accumulate 搭配。",
       "tip": "accumulate wealth／money。",
       "guess": "先找句子裡的意思、詞性或搭配線索：accumulate wealth／money。"
@@ -644,11 +614,7 @@
       "accepted": [
         "violate"
       ],
-      "options": [
-        "break",
-        "violate",
-        "breach"
-      ],
+      "options": ["breach", "break", "violate"],
       "why": "violate human rights 是侵犯人權的固定搭配；breach 多接 contract、rules。",
       "tip": "violate human rights。",
       "guess": "先找句子裡的意思、詞性或搭配線索：violate human rights。"
@@ -662,11 +628,7 @@
       "accepted": [
         "evaporates"
       ],
-      "options": [
-        "evaporates",
-        "dehydrates",
-        "dries"
-      ],
+      "options": ["evaporates", "dehydrates", "dries"],
       "why": "evaporate 是蒸發，液體變成氣體進入大氣。",
       "tip": "into the atmosphere → evaporates。",
       "guess": "先找句子裡的意思、詞性或搭配線索：into the atmosphere → evaporates。"
@@ -680,11 +642,7 @@
       "accepted": [
         "condense"
       ],
-      "options": [
-        "condense",
-        "shrink",
-        "collapse"
-      ],
+      "options": ["shrink", "collapse", "condense"],
       "why": "condense into 是把內容濃縮成；shrink 多指實物縮小。",
       "tip": "summary → condense。",
       "guess": "先找句子裡的意思、詞性或搭配線索：summary → condense。"
@@ -698,11 +656,7 @@
       "accepted": [
         "asset"
       ],
-      "options": [
-        "asset",
-        "benefit",
-        "liability"
-      ],
+      "options": ["benefit", "asset", "liability"],
       "why": "asset 是資產；liability 是負債。",
       "tip": "property → asset。",
       "guess": "先找句子裡的意思、詞性或搭配線索：property → asset。"
@@ -716,11 +670,7 @@
       "accepted": [
         "miracle"
       ],
-      "options": [
-        "wonder",
-        "miracle",
-        "marvel"
-      ],
+      "options": ["wonder", "miracle", "marvel"],
       "why": "it will be a miracle if … 是「如果……那就是奇蹟了」的固定說法。",
       "tip": "it's a miracle if／that …。",
       "guess": "先找句子裡的意思、詞性或搭配線索：it's a miracle if／that …。"
@@ -734,11 +684,7 @@
       "accepted": [
         "vibrate"
       ],
-      "options": [
-        "reverberate",
-        "vibrate",
-        "shake"
-      ],
+      "options": ["reverberate", "vibrate", "shake"],
       "why": "vibrate 是振動；空氣分子振動形成聲音。",
       "tip": "molecules vibrate → sound。",
       "guess": "先找句子裡的意思、詞性或搭配線索：molecules vibrate → sound。"
@@ -752,11 +698,7 @@
       "accepted": [
         "odd"
       ],
-      "options": [
-        "conventional",
-        "odd",
-        "bizarre"
-      ],
+      "options": ["odd", "bizarre", "conventional"],
       "why": "odd 是古怪的；Although 表示轉折，somewhat odd 語氣較輕，bizarre 太強烈。",
       "tip": "Although + 負面特質 → odd。",
       "guess": "先找句子裡的意思、詞性或搭配線索：Although + 負面特質 → odd。"
@@ -770,11 +712,7 @@
       "accepted": [
         "enumerated"
       ],
-      "options": [
-        "numbered",
-        "enumerated",
-        "named"
-      ],
+      "options": ["enumerated", "numbered", "named"],
       "why": "enumerate 是逐一列舉。",
       "tip": "several explanations → enumerated。",
       "guess": "先找句子裡的意思、詞性或搭配線索：several explanations → enumerated。"
@@ -788,11 +726,7 @@
       "accepted": [
         "unduly"
       ],
-      "options": [
-        "unduly",
-        "absolutely",
-        "highly"
-      ],
+      "options": ["absolutely", "highly", "unduly"],
       "why": "not unduly concerned 是「不太過擔心」的固定說法。",
       "tip": "not unduly + 形容詞。",
       "guess": "先找句子裡的意思、詞性或搭配線索：not unduly + 形容詞。"
@@ -806,11 +740,7 @@
       "accepted": [
         "attach"
       ],
-      "options": [
-        "link",
-        "attach",
-        "fix"
-      ],
+      "options": ["attach", "link", "fix"],
       "why": "attach A to B 是把照片附在表格上。",
       "tip": "attach … to the form。",
       "guess": "先找句子裡的意思、詞性或搭配線索：attach … to the form。"

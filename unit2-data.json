@@ -221,10 +221,7 @@
       "accepted": [
         "occurs"
       ],
-      "options": [
-        "occurs",
-        "takes place"
-      ],
+      "options": ["occurs", "takes place"],
       "why": "occur 適合自然現象的發生；take place 較常描述活動或事件。本題按原句選較自然的動詞。",
       "tip": "自然現象常用 occur；安排好的會議、活動常用 take place。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：自然現象常用 occur；安排好的會議、活動常用 take place。"
@@ -238,10 +235,7 @@
       "accepted": [
         "passive"
       ],
-      "options": [
-        "inert",
-        "passive"
-      ],
+      "options": ["inert", "passive"],
       "why": "passive 是被動、不積極參與，與主動在討論中發言相反；inert 偏無活動力或化學惰性。",
       "tip": "passive participation 與 actively contribute 對照。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：passive participation 與 actively contribute 對照。"
@@ -255,10 +249,7 @@
       "accepted": [
         "respective"
       ],
-      "options": [
-        "respective",
-        "single"
-      ],
+      "options": ["single", "respective"],
       "why": "respective roles 是各自的職責，指兩個不同角色分別作解釋。single 不能表達各自。",
       "tip": "their respective + 複數名詞＝他們各自的……。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：their respective + 複數名詞＝他們各自的……。"
@@ -272,10 +263,7 @@
       "accepted": [
         "infer"
       ],
-      "options": [
-        "infer",
-        "imply"
-      ],
+      "options": ["infer", "imply"],
       "why": "本題句型是從證據推斷關聯，用 infer；imply 是暗示。這是在辨認教材用字，句子本身不構成該關聯的科學證據。",
       "tip": "讀者／研究者 infer；說話者／證據 imply；方向分別是推斷與暗示。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：讀者／研究者 infer；說話者／證據 imply；方向分別是推斷與暗示。"
@@ -289,10 +277,7 @@
       "accepted": [
         "accelerating"
       ],
-      "options": [
-        "accelerating",
-        "catching up"
-      ],
+      "options": ["accelerating", "catching up"],
       "why": "accelerate 是加速，描述人口成長速度增加；catch up 通常要有追上的對象或進度。",
       "tip": "growth is accelerating；catch up with someone／something。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：growth is accelerating；catch up with someone／something。"
@@ -306,10 +291,7 @@
       "accepted": [
         "major"
       ],
-      "options": [
-        "important",
-        "major"
-      ],
+      "options": ["major", "important"],
       "why": "the major part 是主要、大部分，題目在比較資金來源比例；important 是重要程度。",
       "tip": "major part／proportion 表份量；important 表價值或重要性。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：major part／proportion 表份量；important 表價值或重要性。"
@@ -323,10 +305,7 @@
       "accepted": [
         "portion"
       ],
-      "options": [
-        "piece",
-        "portion"
-      ],
+      "options": ["piece", "portion"],
       "why": "portion 是總量的一部分，適合抽象的國家財富；piece 偏一塊或一件。",
       "tip": "a large portion of + 總量／資源。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：a large portion of + 總量／資源。"
@@ -340,10 +319,7 @@
       "accepted": [
         "fluctuate"
       ],
-      "options": [
-        "ebb and flow",
-        "fluctuate"
-      ],
+      "options": ["fluctuate", "ebb and flow"],
       "why": "fluctuate 是上下波動，精確描述匯率；ebb and flow 較形象化，常談潮汐或興衰。",
       "tip": "prices／rates fluctuate。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：prices／rates fluctuate。"
@@ -357,10 +333,7 @@
       "accepted": [
         "contribute"
       ],
-      "options": [
-        "award",
-        "contribute"
-      ],
+      "options": ["award", "contribute"],
       "why": "contribute money to 是提供經費；award 是頒發獎項或授予款項，與會員分擔營運費不合。",
       "tip": "contribute money to an organisation／cause。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：contribute money to an organisation／cause。"
@@ -374,10 +347,7 @@
       "accepted": [
         "focus"
       ],
-      "options": [
-        "concentration",
-        "focus"
-      ],
+      "options": ["concentration", "focus"],
       "why": "the focus is on 是重點在於；concentration 常指專注力或濃度。",
       "tip": "the main focus of A is on B。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：the main focus of A is on B。"
@@ -391,10 +361,7 @@
       "accepted": [
         "design"
       ],
-      "options": [
-        "plan",
-        "design"
-      ],
+      "options": ["plan", "design"],
       "why": "design 指汽車設計，與製造品質形成對比；plan 通常是行動計劃。",
       "tip": "car design 與 manufacturing quality 是不同面向。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：car design 與 manufacturing quality 是不同面向。"
@@ -408,10 +375,7 @@
       "accepted": [
         "convert"
       ],
-      "options": [
-        "convert",
-        "exchange"
-      ],
+      "options": ["exchange", "convert"],
       "why": "convert A into B 是把 A 轉化成 B；exchange 是交換，常搭 for。",
       "tip": "convert A into B；exchange A for B。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：convert A into B；exchange A for B。"
@@ -425,10 +389,7 @@
       "accepted": [
         "comprehend"
       ],
-      "options": [
-        "think",
-        "comprehend"
-      ],
+      "options": ["comprehend", "think"],
       "why": "comprehend 是理解，可直接接 why 子句；think 一般不能在此表達「理解為甚麼」。",
       "tip": "comprehend why／how／what；think about 才表示思考某事。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：comprehend why／how／what；think about 才表示思考某事。"
@@ -443,10 +404,7 @@
         "authorise",
         "authorize"
       ],
-      "options": [
-        "authorise",
-        "let"
-      ],
+      "options": ["authorise", "let"],
       "why": "authorise someone to do 符合印好的 to enter；let someone do 不加 to。",
       "tip": "靠句型選：authorise + 人 + to do；let + 人 + 原形。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：靠句型選：authorise + 人 + to do；let + 人 + 原形。"
@@ -867,11 +825,7 @@
       "accepted": [
         "external"
       ],
-      "options": [
-        "outside",
-        "external",
-        "outlying"
-      ],
+      "options": ["external", "outlying", "outside"],
       "why": "external 是外部的，與 internal 形成直接對比；outside 和 outlying 不如 external injuries 精確自然。",
       "tip": "external／internal injuries；Although 提示外表與內部不同。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：external／internal injuries；Although 提示外表與內部不同。"
@@ -885,11 +839,7 @@
       "accepted": [
         "contrast"
       ],
-      "options": [
-        "opposite",
-        "contrast",
-        "variation"
-      ],
+      "options": ["opposite", "contrast", "variation"],
       "why": "a marked contrast between A and B 是 A、B 有鮮明對比；貧窮與富裕正好相反。opposite 一般不這樣搭 between。",
       "tip": "a marked／sharp contrast between A and B。",
       "guess": "看到 between… and… 以及 poverty／affluence 反義，優先選 contrast；不能只用中文「相反」選 opposite。"
@@ -903,11 +853,7 @@
       "accepted": [
         "simultaneous"
       ],
-      "options": [
-        "simultaneous",
-        "contemporary",
-        "coincidental"
-      ],
+      "options": ["simultaneous", "contemporary", "coincidental"],
       "why": "simultaneous 是同時發生的，描述協調進行的多處轟炸；coincidental 是碰巧，contemporary 是同時代。",
       "tip": "simultaneous attacks／events；contemporary artists 指同時代藝術家。",
       "guess": "軍隊主動 launched 多處襲擊，較像安排同時進行，並非偶然巧合，先排除 coincidental。"
@@ -921,11 +867,7 @@
       "accepted": [
         "chapters"
       ],
-      "options": [
-        "headings",
-        "chapters",
-        "titles"
-      ],
+      "options": ["chapters", "titles", "headings"],
       "why": "chapters 是章，先讀書的首章末章可了解大意；一本書的 title 通常不是首尾多個。",
       "tip": "the first and last chapters of a book。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：the first and last chapters of a book。"
@@ -939,11 +881,7 @@
       "accepted": [
         "approximate"
       ],
-      "options": [
-        "approximate",
-        "general",
-        "rough"
-      ],
+      "options": ["rough", "general", "approximate"],
       "why": "approximate 是大約的，符合 far from certain 和 about。原題數值保留作閱卷對照，這裡只評單字選擇。",
       "tip": "approximate age／number／value；rough estimate 也常見，但本題 age 配 approximate 更合適。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：approximate age／number／value；rough estimate 也常見，但本題 age 配 approximate 更合適。"
@@ -957,11 +895,7 @@
       "accepted": [
         "technology"
       ],
-      "options": [
-        "science",
-        "engineering",
-        "technology"
-      ],
+      "options": ["engineering", "technology", "science"],
       "why": "technology 是技術，能取代部分工作，也可能創造職位；最符合此處對產業就業的影響。",
       "tip": "new technology；while others 提示兩種相反觀點。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：new technology；while others 提示兩種相反觀點。"
@@ -975,11 +909,7 @@
       "accepted": [
         "verify"
       ],
-      "options": [
-        "verify",
-        "certify",
-        "investigate"
-      ],
+      "options": ["verify", "certify", "investigate"],
       "why": "verify 是核實資訊是否正確；certify 偏正式證明，investigate 偏調查事情。",
       "tip": "verify that information is correct；用後半句釋義確認。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：verify that information is correct；用後半句釋義確認。"
@@ -993,11 +923,7 @@
       "accepted": [
         "phase"
       ],
-      "options": [
-        "process",
-        "phase",
-        "transition"
-      ],
+      "options": ["transition", "process", "phase"],
       "why": "phase 是發展中的某個階段，符合孩子某段時間愛模仿的行為。process 是整個過程，transition 是轉變。",
       "tip": "go through a phase；a phase in development。",
       "guess": "when they copy everything 描述一個暫時階段，選 phase；不是描述從頭到尾的成長過程。"
@@ -1011,11 +937,7 @@
       "accepted": [
         "principle"
       ],
-      "options": [
-        "principle",
-        "idea",
-        "concept"
-      ],
+      "options": ["principle", "concept", "idea"],
       "why": "on the principle that 是基於某原則，教育不應被課稅是這項做法的原則。原題的 In the some countries 有多餘的 the，不影響作答。",
       "tip": "on the principle that + 子句。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：on the principle that + 子句。"
@@ -1029,11 +951,7 @@
       "accepted": [
         "obtained"
       ],
-      "options": [
-        "obtained",
-        "found",
-        "got"
-      ],
+      "options": ["found", "got", "obtained"],
       "why": "information can be obtained from 是可從某機構取得資訊，正式且貼合提供資訊的來源。found 是找到，並非所有語境都錯，但本題最佳搭配為 obtained。",
       "tip": "obtain information from an office／source。",
       "guess": "正式通知語體可先降低口語 got 的可能；from an office 強調領取資訊，obtained 比 found 精確。"
@@ -1047,11 +965,7 @@
       "accepted": [
         "magnetic"
       ],
-      "options": [
-        "electrical",
-        "magnetic",
-        "chemical"
-      ],
+      "options": ["chemical", "magnetic", "electrical"],
       "why": "magnetic field 是磁場，iron 和 steel 提供磁性語境。此題按教材簡化敘述選詞。",
       "tip": "magnetic field 是固定科學搭配。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：magnetic field 是固定科學搭配。"
@@ -1065,11 +979,7 @@
       "accepted": [
         "segments"
       ],
-      "options": [
-        "segments",
-        "pieces",
-        "sections"
-      ],
+      "options": ["sections", "segments", "pieces"],
       "why": "segments 精確指橙子的瓣；pieces 是一般碎塊，也能形成可理解的句子，但原書在最佳詞題選天然分瓣的 segments。",
       "tip": "orange segments；piece 是泛稱，segment 指分節的一部分。",
       "guess": "想像剝橙後自然分出的瓣，選 segments；如果只是隨意切碎，pieces 才是較泛的描述，文法本身無法排除。"
@@ -1083,11 +993,7 @@
       "accepted": [
         "individual"
       ],
-      "options": [
-        "separate",
-        "individual",
-        "distinctive"
-      ],
+      "options": ["separate", "distinctive", "individual"],
       "why": "individual needs 是每個人的個別需要，呼應 each student 和 own。",
       "tip": "meet students' individual needs；each／own 是線索。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：meet students' individual needs；each／own 是線索。"
@@ -1101,11 +1007,7 @@
       "accepted": [
         "empirical"
       ],
-      "options": [
-        "empirical",
-        "true",
-        "realistic"
-      ],
+      "options": ["true", "empirical", "realistic"],
       "why": "empirical evidence 是從觀察或實驗得到的實證，能支持理論。realistic 是切合現實或逼真的，不能精確表達證據來源。",
       "tip": "theory 與 empirical evidence 配對；empirical＝基於觀察／實驗。",
       "guess": "先把句意縮成「不能只有理論，要有實際觀察資料」；realistic 常修飾目標、計劃或描寫，evidence 優先配 empirical。"

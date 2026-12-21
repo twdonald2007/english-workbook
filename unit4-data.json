@@ -179,10 +179,7 @@
       "accepted": [
         "sphere"
       ],
-      "options": [
-        "sphere",
-        "globe"
-      ],
+      "options": ["sphere", "globe"],
       "why": "sphere 可比喻活動或知識領域；globe 通常指地球或球體。",
       "tip": "in the sphere of + 學科／活動領域。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：in the sphere of + 學科／活動領域。"
@@ -196,10 +193,7 @@
       "accepted": [
         "psychology"
       ],
-      "options": [
-        "Psychology",
-        "Biology"
-      ],
+      "options": ["Biology", "Psychology"],
       "why": "心理學研究思維與行為，對應 how criminals think。",
       "tip": "think、behaviour、mind 提示 psychology；life 提示 biology。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：think、behaviour、mind 提示 psychology；life 提示 biology。"
@@ -213,10 +207,7 @@
       "accepted": [
         "investigate"
       ],
-      "options": [
-        "assess",
-        "investigate"
-      ],
+      "options": ["investigate", "assess"],
       "why": "investigate the cause 是調查事故成因；assess 偏向評估程度、價值或風險。",
       "tip": "investigate a cause；assess damage／risk。",
       "guess": "看到 cause 而非 damage，選「查明原因」；評估損失才更常用 assess。"
@@ -230,10 +221,7 @@
       "accepted": [
         "axis"
       ],
-      "options": [
-        "axis",
-        "axle"
-      ],
+      "options": ["axis", "axle"],
       "why": "axis 是地球自轉的假想軸；axle 是車輪等機械的實體輪軸。",
       "tip": "地理／座標用 axis；車輪機件用 axle。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：地理／座標用 axis；車輪機件用 axle。"
@@ -247,10 +235,7 @@
       "accepted": [
         "appraises"
       ],
-      "options": [
-        "praises",
-        "appraises"
-      ],
+      "options": ["appraises", "praises"],
       "why": "appraise 是評核表現，評核全員後才獎勵最佳員工；praise 只是讚揚。",
       "tip": "staff appraisal 是員工考核；best performers 提示先評分比較。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：staff appraisal 是員工考核；best performers 提示先評分比較。"
@@ -264,10 +249,7 @@
       "accepted": [
         "symbols"
       ],
-      "options": [
-        "shapes",
-        "symbols"
-      ],
+      "options": ["shapes", "symbols"],
       "why": "+ 和 = 是代表意思的符號，即 symbols；shapes 只指形狀。",
       "tip": "such as 後的具體例子可直接反推類別。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：such as 後的具體例子可直接反推類別。"
@@ -281,10 +263,7 @@
       "accepted": [
         "heredity"
       ],
-      "options": [
-        "heredity",
-        "inheritance"
-      ],
+      "options": ["inheritance", "heredity"],
       "why": "heredity 指生物遺傳，解釋孩子像父母。inheritance 也有遺傳義，但本題以 heredity 作原理名稱更直接。",
       "tip": "the principle of heredity；遺產繼承則常見 inheritance。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：the principle of heredity；遺產繼承則常見 inheritance。"
@@ -298,10 +277,7 @@
       "accepted": [
         "discourse"
       ],
-      "options": [
-        "discourse",
-        "chat"
-      ],
+      "options": ["discourse", "chat"],
       "why": "正式、長時間的武器議題討論以 discourse 較合適；chat 偏輕鬆閒談。",
       "tip": "依語體選字：正式議題 discourse；日常閒談 chat。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：依語體選字：正式議題 discourse；日常閒談 chat。"
@@ -315,10 +291,7 @@
       "accepted": [
         "acquire"
       ],
-      "options": [
-        "acquire",
-        "obtain"
-      ],
+      "options": ["obtain", "acquire"],
       "why": "acquire an accent 是逐漸習得口音；obtain 常是取得具體物品或結果。",
       "tip": "acquire a language／accent／skill。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：acquire a language／accent／skill。"
@@ -332,10 +305,7 @@
       "accepted": [
         "tentative"
       ],
-      "options": [
-        "approximate",
-        "tentative"
-      ],
+      "options": ["approximate", "tentative"],
       "why": "tentative 是暫定、尚待驗證；工作未完成，結論只是初步的。approximate 偏約略數量。",
       "tip": "tentative conclusions；approximate figures。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：tentative conclusions；approximate figures。"
@@ -349,10 +319,7 @@
       "accepted": [
         "emotion"
       ],
-      "options": [
-        "emotion",
-        "sympathy"
-      ],
+      "options": ["emotion", "sympathy"],
       "why": "恐懼是情緒，這裡對比有人恐慌、有人毫無情緒表現；sympathy 是同情。",
       "tip": "while 提示對照；panic／frightened 都是 emotion 的例子。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：while 提示對照；panic／frightened 都是 emotion 的例子。"
@@ -688,11 +655,7 @@
       "accepted": [
         "superimpose"
       ],
-      "options": [
-        "imprint",
-        "enforce",
-        "superimpose"
-      ],
+      "options": ["superimpose", "enforce", "imprint"],
       "why": "superimpose A onto B 是把一套模式加在另一者之上，符合把商業方式套用到東德。",
       "tip": "superimpose…on／onto…；保留的 onto 是重要線索。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：superimpose…on／onto…；保留的 onto 是重要線索。"
@@ -706,11 +669,7 @@
       "accepted": [
         "atoms"
       ],
-      "options": [
-        "atoms",
-        "chunks",
-        "elements"
-      ],
+      "options": ["atoms", "elements", "chunks"],
       "why": "題目以簡化方式描述鈾的核裂變，選原子 atoms，而非大塊 chunks 或元素種類 elements。",
       "tip": "uranium、nuclear、particles 提示原子尺度；精確物理上裂開的是原子核。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：uranium、nuclear、particles 提示原子尺度；精確物理上裂開的是原子核。"
@@ -724,11 +683,7 @@
       "accepted": [
         "revolt"
       ],
-      "options": [
-        "revolt",
-        "policy",
-        "way"
-      ],
+      "options": ["policy", "way", "revolt"],
       "why": "revolt 是叛亂，能解釋軍官以暴力推翻政府。",
       "tip": "violent revolt；brought down the government 提示政治反叛。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：violent revolt；brought down the government 提示政治反叛。"
@@ -742,11 +697,7 @@
       "accepted": [
         "attributed to"
       ],
-      "options": [
-        "credited to",
-        "led to",
-        "attributed to"
-      ],
+      "options": ["attributed to", "credited to", "led to"],
       "why": "be attributed to 是被歸因於；疾病增加被歸因於輻射。credited to 常表功勞歸屬，led to 的因果方向也不合。",
       "tip": "結果 is attributed to 原因；原因 leads to 結果。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：結果 is attributed to 原因；原因 leads to 結果。"
@@ -760,11 +711,7 @@
       "accepted": [
         "research"
       ],
-      "options": [
-        "experiments",
-        "research",
-        "trials"
-      ],
+      "options": ["experiments", "trials", "research"],
       "why": "research and development 是研發，為固定搭配，常縮寫 R&D。",
       "tip": "research and development 整組記。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：research and development 整組記。"
@@ -778,11 +725,7 @@
       "accepted": [
         "project"
       ],
-      "options": [
-        "project",
-        "development",
-        "attempt"
-      ],
+      "options": ["development", "project", "attempt"],
       "why": "engineering project 是工程項目，適合描述隧道建設。",
       "tip": "大型建設常用 project；attempt 偏向一次嘗試。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：大型建設常用 project；attempt 偏向一次嘗試。"
@@ -796,11 +739,7 @@
       "accepted": [
         "internal"
       ],
-      "options": [
-        "inside",
-        "internal",
-        "indoors"
-      ],
+      "options": ["indoors", "inside", "internal"],
       "why": "internal use 是內部使用，與聯絡校外人士相對。",
       "tip": "internal／external use；indoors 是在室內，不能這樣修飾 use。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：internal／external use；indoors 是在室內，不能這樣修飾 use。"
@@ -814,11 +753,7 @@
       "accepted": [
         "eliminated"
       ],
-      "options": [
-        "eliminated",
-        "eradicated",
-        "exterminated"
-      ],
+      "options": ["eradicated", "eliminated", "exterminated"],
       "why": "eliminate someone from an investigation 是把某人從嫌疑對象中排除；另外兩詞是根除或消滅。",
       "tip": "eliminate…from…；innocent 提示排除嫌疑。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：eliminate…from…；innocent 提示排除嫌疑。"
@@ -832,11 +767,7 @@
       "accepted": [
         "logic"
       ],
-      "options": [
-        "logic",
-        "thought",
-        "understanding"
-      ],
+      "options": ["logic", "thought", "understanding"],
       "why": "依此教材對電腦運算的描述，operations 依邏輯規則執行，因此選 logic。",
       "tip": "computer operations 與 logic 搭配；題目與 blindly guess 對照。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：computer operations 與 logic 搭配；題目與 blindly guess 對照。"
@@ -850,11 +781,7 @@
       "accepted": [
         "goal"
       ],
-      "options": [
-        "ambition",
-        "point",
-        "goal"
-      ],
+      "options": ["ambition", "point", "goal"],
       "why": "goal 是明確目標，後面給出在期限前登月的具體目標。",
       "tip": "the goal of…is to do；期限與具體成果提示 goal。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：the goal of…is to do；期限與具體成果提示 goal。"
@@ -868,11 +795,7 @@
       "accepted": [
         "integrate"
       ],
-      "options": [
-        "integrate",
-        "unite",
-        "combine"
-      ],
+      "options": ["combine", "integrate", "unite"],
       "why": "integrate services 指整合不同服務，使其協調運作；unite 偏團結或結合成一體。combine 也有結合義，但 integrate 最精確表達系統協作。",
       "tip": "integrate services／systems，重點是各部分協同運作。",
       "guess": "後面 work together 是釋義線索；unite 常用於人或群體，先排除，再選更強調系統整合的 integrate。"
@@ -886,11 +809,7 @@
       "accepted": [
         "constitute"
       ],
-      "options": [
-        "constitute",
-        "comprise",
-        "are composed of"
-      ],
+      "options": ["comprise", "constitute", "are composed of"],
       "why": "constituent countries constitute the organisation：成員國組成組織。are composed of 會把整體與部分倒轉；本題答案表選 constitute。",
       "tip": "部分 constitute 整體；整體 is composed of 部分。comprise 的現代用法較廣，不宜說其他方向一律不成立。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：部分 constitute 整體；整體 is composed of 部分。comprise 的現代用法較廣，不宜說其他方向一律不成立。"

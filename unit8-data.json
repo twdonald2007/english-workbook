@@ -165,10 +165,7 @@
       "accepted": [
         "allies"
       ],
-      "options": [
-        "allies",
-        "friends"
-      ],
+      "options": ["allies", "friends"],
       "why": "allies 是盟國，與 enemies 相對，是國際關係的正式用語。",
       "tip": "國家之間：enemies ↔ allies。",
       "guess": "先找句子裡的意思、詞性或搭配線索：國家之間：enemies ↔ allies。"
@@ -182,10 +179,7 @@
       "accepted": [
         "adhere"
       ],
-      "options": [
-        "follow",
-        "adhere"
-      ],
+      "options": ["adhere", "follow"],
       "why": "adhere to the regulations 是遵守規定；follow 直接接受詞，不加 to。",
       "tip": "空格後有 to → adhere to。",
       "guess": "先找句子裡的意思、詞性或搭配線索：空格後有 to → adhere to。"
@@ -199,10 +193,7 @@
       "accepted": [
         "metaphor"
       ],
-      "options": [
-        "metaphor",
-        "simile"
-      ],
+      "options": ["simile", "metaphor"],
       "why": "metaphor 是隱喻，以疾病代表法西斯；simile 是明喻，要用 like／as 直接比較。",
       "tip": "use X as a metaphor for／to represent Y。",
       "guess": "先找句子裡的意思、詞性或搭配線索：use X as a metaphor for／to represent Y。"
@@ -216,10 +207,7 @@
       "accepted": [
         "coincided"
       ],
-      "options": [
-        "coincided",
-        "synchronised"
-      ],
+      "options": ["synchronised", "coincided"],
       "why": "coincide with 是時間撞期；synchronise 指刻意讓步調一致。",
       "tip": "撞期 → coincide with。",
       "guess": "先找句子裡的意思、詞性或搭配線索：撞期 → coincide with。"
@@ -233,10 +221,7 @@
       "accepted": [
         "pervaded"
       ],
-      "options": [
-        "invaded",
-        "pervaded"
-      ],
+      "options": ["pervaded", "invaded"],
       "why": "pervade 是瀰漫、遍及；per- 表示 throughout。invade 指入侵。",
       "tip": "influence pervades every aspect＝影響遍及各方面。",
       "guess": "先找句子裡的意思、詞性或搭配線索：influence pervades every aspect＝影響遍及各方面。"
@@ -250,10 +235,7 @@
       "accepted": [
         "reluctant"
       ],
-      "options": [
-        "reluctant",
-        "unhappy"
-      ],
+      "options": ["unhappy", "reluctant"],
       "why": "be reluctant to do 是不願意做；unhappy 不接 to do 表達這個意思。",
       "tip": "be reluctant to + 原形動詞。",
       "guess": "先找句子裡的意思、詞性或搭配線索：be reluctant to + 原形動詞。"
@@ -267,10 +249,7 @@
       "accepted": [
         "index"
       ],
-      "options": [
-        "contents",
-        "index"
-      ],
+      "options": ["contents", "index"],
       "why": "index 是書後索引；contents 是書前目錄。",
       "tip": "at the back of a book → index。",
       "guess": "先找句子裡的意思、詞性或搭配線索：at the back of a book → index。"
@@ -284,10 +263,7 @@
       "accepted": [
         "detriment"
       ],
-      "options": [
-        "detriment",
-        "expense"
-      ],
+      "options": ["expense", "detriment"],
       "why": "to the detriment of 是對……有害；at the expense of 才用 at。",
       "tip": "空格前是 to the → detriment。",
       "guess": "先找句子裡的意思、詞性或搭配線索：空格前是 to the → detriment。"
@@ -301,10 +277,7 @@
       "accepted": [
         "fallacy"
       ],
-      "options": [
-        "error",
-        "fallacy"
-      ],
+      "options": ["fallacy", "error"],
       "why": "fallacy 是普遍但錯誤的觀念；題句正是在指出這是一個錯誤迷思。",
       "tip": "錯誤的想法／迷思 → fallacy。",
       "guess": "先找句子裡的意思、詞性或搭配線索：錯誤的想法／迷思 → fallacy。"
@@ -318,10 +291,7 @@
       "accepted": [
         "trend"
       ],
-      "options": [
-        "trend",
-        "pattern"
-      ],
+      "options": ["trend", "pattern"],
       "why": "on an upward trend 是呈上升趨勢的固定搭配。",
       "tip": "upward／downward trend。",
       "guess": "先找句子裡的意思、詞性或搭配線索：upward／downward trend。"
@@ -335,10 +305,7 @@
       "accepted": [
         "finite"
       ],
-      "options": [
-        "fixed",
-        "finite"
-      ],
+      "options": ["finite", "fixed"],
       "why": "finite 是有限的，與 never end 對照。",
       "tip": "finite ↔ never end（無限）。",
       "guess": "先找句子裡的意思、詞性或搭配線索：finite ↔ never end（無限）。"
@@ -661,11 +628,7 @@
       "accepted": [
         "exude"
       ],
-      "options": [
-        "exude",
-        "leak",
-        "drip"
-      ],
+      "options": ["exude", "leak", "drip"],
       "why": "exude 是滲出（液體或氣味），常用於植物分泌；leak 多指意外漏出。",
       "tip": "plants exude sap／liquid。",
       "guess": "先找句子裡的意思、詞性或搭配線索：plants exude sap／liquid。"
@@ -679,11 +642,7 @@
       "accepted": [
         "allocates"
       ],
-      "options": [
-        "allots",
-        "gives",
-        "allocates"
-      ],
+      "options": ["allots", "allocates", "gives"],
       "why": "按答案表選 allocates，指有計劃地分配資源。allots 意思相近，但本練習依原書最佳詞計分。",
       "tip": "allocate resources／a limit。",
       "guess": "先找句子裡的意思、詞性或搭配線索：allocate resources／a limit。"
@@ -697,11 +656,7 @@
       "accepted": [
         "deprived"
       ],
-      "options": [
-        "stripped",
-        "deprived",
-        "denied"
-      ],
+      "options": ["deprived", "stripped", "denied"],
       "why": "be deprived of 是被剝奪、缺乏；denied 不接 of 這種結構。",
       "tip": "空格後 of → deprived of。",
       "guess": "先找句子裡的意思、詞性或搭配線索：空格後 of → deprived of。"
@@ -715,11 +670,7 @@
       "accepted": [
         "provoked"
       ],
-      "options": [
-        "created",
-        "provoked",
-        "stimulated"
-      ],
+      "options": ["created", "stimulated", "provoked"],
       "why": "provoke a reaction 是激起反應（特別是負面情緒）。",
       "tip": "provoke anger／an angry reaction。",
       "guess": "先找句子裡的意思、詞性或搭配線索：provoke anger／an angry reaction。"
@@ -733,11 +684,7 @@
       "accepted": [
         "frustrated"
       ],
-      "options": [
-        "despondent",
-        "frustrated",
-        "sad"
-      ],
+      "options": ["sad", "frustrated", "despondent"],
       "why": "frustrated at 是因受阻而沮喪、懊惱，符合找不到合適書本的情境。",
       "tip": "lack of… → frustrated at。",
       "guess": "先找句子裡的意思、詞性或搭配線索：lack of… → frustrated at。"
@@ -751,11 +698,7 @@
       "accepted": [
         "circulates"
       ],
-      "options": [
-        "flows",
-        "circulates",
-        "pours"
-      ],
+      "options": ["pours", "flows", "circulates"],
       "why": "blood circulates 是血液循環；around the body、continuous 指循環。",
       "tip": "blood circulation → circulates。",
       "guess": "先找句子裡的意思、詞性或搭配線索：blood circulation → circulates。"
@@ -769,11 +712,7 @@
       "accepted": [
         "league"
       ],
-      "options": [
-        "division",
-        "club",
-        "league"
-      ],
+      "options": ["division", "league", "club"],
       "why": "按答案表選 league，指國家或團體的聯盟；G8 的組成是教材出版時的情況。",
       "tip": "a league of countries。",
       "guess": "先找句子裡的意思、詞性或搭配線索：a league of countries。"
@@ -787,11 +726,7 @@
       "accepted": [
         "magic"
       ],
-      "options": [
-        "trickery",
-        "magic",
-        "miracle"
-      ],
+      "options": ["magic", "trickery", "miracle"],
       "why": "as if by magic 是「彷彿變魔術一樣」的固定說法；這是轉述目擊者的說法。",
       "tip": "as if by magic＝突然、神奇地。",
       "guess": "先找句子裡的意思、詞性或搭配線索：as if by magic＝突然、神奇地。"
@@ -805,11 +740,7 @@
       "accepted": [
         "currency"
       ],
-      "options": [
-        "money",
-        "finance",
-        "currency"
-      ],
+      "options": ["currency", "money", "finance"],
       "why": "common currency 是共同貨幣，如歐元。",
       "tip": "a common／single currency。",
       "guess": "先找句子裡的意思、詞性或搭配線索：a common／single currency。"
@@ -823,11 +754,7 @@
       "accepted": [
         "partisan"
       ],
-      "options": [
-        "partisan",
-        "factional",
-        "biased"
-      ],
+      "options": ["factional", "biased", "partisan"],
       "why": "vote along partisan lines 是按黨派立場投票。",
       "tip": "vote along party／partisan lines。",
       "guess": "先找句子裡的意思、詞性或搭配線索：vote along party／partisan lines。"
