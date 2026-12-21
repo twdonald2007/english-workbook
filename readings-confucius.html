@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Confucius 文章練習 · 英文練習室</title>
+<link rel="stylesheet" href="tablet.css?v=514a04f2">
+<style>
+body{margin:0;font:16px/1.75 system-ui,"Microsoft JhengHei","PingFang TC",sans-serif}
+header.page,main{max-width:980px;margin:0 auto;padding:28px 22px}
+header.page h1{margin:.2em 0 .3em;font-size:clamp(26px,4vw,36px)}
+.top-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}
+.toc{display:flex;flex-wrap:wrap;gap:14px;margin:0 0 30px}
+.rd{margin-bottom:56px}
+.rd-head h2{margin:.15em 0;font-size:clamp(22px,3.2vw,30px);line-height:1.3}
+.meta{color:var(--muted)}
+.rd-block{border-radius:var(--r-lg);box-shadow:var(--raise-md);padding:20px 24px;margin:22px 0}
+.rd-block h3{margin:0 0 12px}
+.rd-block h4{margin:26px 0 8px;color:var(--accent-ink)}
+.thesis p{margin:0;font-size:17px}
+.rd-sec{border-radius:var(--r-md);box-shadow:var(--raise-sm);padding:10px 16px;margin:12px 0}
+.rd-sec[open]{box-shadow:var(--press)}
+.rd-sec summary{cursor:pointer;font-weight:700;min-height:40px;display:flex;align-items:center;gap:10px}
+.rd-sec p{margin:.4em 0 .6em}
+.num{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;box-shadow:var(--raise-sm);font-size:14px;color:var(--accent-ink);flex:none}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border-bottom:1px solid #4A4A4A;padding:8px 10px;text-align:left;vertical-align:top}
+tbody th{white-space:nowrap;color:var(--accent-ink)}
+td.pos{color:var(--muted);white-space:nowrap}
+td.ctx{color:var(--muted)}
+.hint{color:var(--muted);margin-top:0}
+.bankline{border-radius:var(--r-sm);box-shadow:var(--well);padding:10px 14px}
+.rd-list{padding-left:1.6em}
+.rd-q{margin:14px 0;padding:6px 10px;border-radius:12px}
+.rd-q p{margin:.2em 0}
+.rd-q.wrong{border-left:5px solid var(--err)}
+.rd-q.right{border-left:5px solid var(--accent)}
+.opts{display:flex;flex-wrap:wrap;gap:8px 22px}
+.opts.col{flex-direction:column;gap:4px}
+.opts label{cursor:pointer;min-height:36px;display:flex;align-items:center;gap:6px}
+.gap{letter-spacing:1px;color:var(--accent-ink)}
+.why{color:var(--muted);font-size:15px}
+input.blank{width:11em;max-width:60vw;font:inherit;padding:2px 10px;border-radius:10px;border:0;box-shadow:var(--well);background:var(--bg);color:var(--ink)}
+.rd-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:20px}
+.btn{font:inherit;padding:8px 20px;min-height:44px;border-radius:var(--r-sm);cursor:pointer}
+.rd-score{font-weight:700;color:var(--accent-ink)}
+.tq-part{margin-top:30px}
+.tq-q{margin:14px 0;padding:8px 12px;border-radius:4px}
+.tq-q.right{border-left:5px solid var(--ok,#1F6B45)}
+.tq-q.wrong{border-left:5px solid var(--err)}
+.tq-q p{margin:.2em 0}
+.tq-q .sent{font-size:19px;line-height:1.8}
+.tq-q u{text-underline-offset:4px;text-decoration-thickness:2px}
+.tq-q .check{padding:2px 14px;min-height:36px;font-size:14px;margin-left:6px}
+.opts.col label{align-items:flex-start}
+@media print{.practice,.tq-actions{display:none}}
+</style>
+<link rel="stylesheet" href="book.css?v=c1dc5ece"><link rel="stylesheet" href="site.css?v=d92867d2">
+</head>
+<body>
+<header class="page">
+<div class="eyebrow">ENGLISH WORKBOOK / READINGS · 1</div>
+<h1>Confucius 文章練習</h1>
+<p>For East Asian students, ‘Confucius made me do it’ is no excuse：關鍵字彙和期中考格式練習。作答會存在這台電腦的瀏覽器。</p>
+<nav class="top-links" aria-label="其他頁面"><a href="sources/Confucius-made-me-do-it.pdf" target="_blank" rel="noopener">原文 PDF</a></nav>
+</header>
+<main>
+<div id="articles"></div>
+</main>
+<script src="readings.js?v=5af491fa"></script>
+<script src="site.js?v=c50965fd"></script></body>
+</html>

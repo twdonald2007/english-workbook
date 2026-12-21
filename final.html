@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>期末考範圍 · 英文練習室</title>
+<link rel="stylesheet" href="tablet.css?v=514a04f2">
+<style>
+body{margin:0;font:16px/1.75 system-ui,"Microsoft JhengHei","PingFang TC",sans-serif}
+header.page,main{max-width:1040px;margin:0 auto;padding:28px 22px}
+header.page h1{margin:.2em 0 .3em;font-size:clamp(28px,4.4vw,40px)}
+.top-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}
+h2{margin:44px 0 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:22px}
+.tile{border-radius:var(--r-lg);box-shadow:var(--raise-md);padding:18px 20px;display:flex;flex-direction:column;gap:8px}
+.tile h3{margin:0;font-size:20px}
+.tile .sub{color:var(--muted);font-size:14px;margin:0}
+.tile .tscore{font-weight:700;color:var(--accent-ink);min-height:1.6em}
+.tile .tscore.none{color:var(--muted);font-weight:500}
+.bar{height:8px;border-radius:8px;box-shadow:var(--well);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);border-radius:8px}
+.links{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:auto;padding-top:6px}
+.links a{font-size:15px}
+.links a.main{font-weight:700}
+.panel{border-radius:var(--r-lg);box-shadow:var(--raise-md);padding:20px 24px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border-bottom:1px solid #4A4A4A;padding:8px 10px;text-align:left;vertical-align:top}
+.tbl{overflow-x:auto}
+code{font-size:14px;padding:1px 6px;border-radius:6px;box-shadow:var(--well)}
+ol.plan li{margin:6px 0}
+.fnote{color:var(--muted);font-size:15px}
+</style>
+<link rel="stylesheet" href="book.css?v=c1dc5ece"><link rel="stylesheet" href="site.css?v=d92867d2">
+</head>
+<body>
+<header class="page">
+<div class="eyebrow">ENGLISH WORKBOOK / FINAL EXAM</div>
+<h1>期末考範圍</h1>
+<p>CYV Unit 6–11、Word Parts I 與 II、閱讀文章 <span lang="en">“For East Asian students, ‘Confucius made me do it’ is no excuse”</span>。教材與答案都已從 NTU COOL 下載到本機。</p>
+<nav class="top-links" aria-label="其他頁面"><a href="index.html">← 英文練習室</a><a href="analysis.html">學習分析</a><a href="readings-confucius.html">Confucius 文章</a><a href="readings-teacher.html">As a teacher 文章</a><a href="confucius-quiz.html">期中對比與 Confucius 小測</a></nav>
+</header>
+<main>
+<h2>CYV 單元 · 互動答題</h2>
+<p class="fnote">分數讀取各單元在這台電腦上最近一次交卷。尚未交卷的單元顯示「未交卷」。</p>
+<div class="grid" id="units"></div>
+
+<h2>Word Parts 拆字</h2>
+<div class="grid">
+<div class="tile"><h3>Word Parts I</h3><p class="sub">Academic Vocabulary 第 39–44 頁 · 10 組構詞字卡、練習和字典探索</p><div class="links"><a class="main" href="word-parts.html">開始練習</a><a href="sources/Word-Parts-I.pdf" target="_blank" rel="noopener">原書頁面</a><a href="sources/Word-Parts-I-AK.pdf" target="_blank" rel="noopener">答案卷</a></div></div>
+<div class="tile"><h3>Word Parts II</h3><p class="sub">Chapter 11 · 10 組字卡和 5 個自我測驗（50 題）</p><div class="links"><a class="main" href="word-parts-2.html">開始練習</a><a href="sources/Word-Parts-II.pdf" target="_blank" rel="noopener">講義</a><a href="sources/Word-Parts-II-AK.pdf" target="_blank" rel="noopener">答案卷</a></div></div>
+</div>
+
+<h2>期中對比與 Confucius 小測</h2>
+<div class="grid">
+<div class="tile" id="cq-tile"><h3>期中對比與 Confucius 小測</h3><p class="sub">期中 50 題的來源對照與出卷思路 · 預測 40 字、原文片語 47 個、自己畫的 26 個字詞 · 分題型練習 40 題 · 片語練習 30 題 · 模擬卷兩份（手寫 PDF）</p><p class="tscore none">練習未交卷</p><div class="links"><a class="main" href="confucius-quiz.html#vocab">單字與片語</a><a href="confucius-quiz.html#practice">分題型練習</a><a href="confucius-quiz.html#phrase">片語練習</a><a href="confucius-quiz.html#mocks">模擬卷 PDF</a><a href="confucius-quiz.html#midterm">期中對比</a></div></div>
+</div>
+
+<h2>閱讀文章</h2>
+<div class="grid" id="readings">
+<div class="tile" data-read="confucius"><h3 lang="en">Confucius made me do it is no excuse</h3><p class="sub">Shaun O’Dwyer · The Japan Times · 2017 · 第 12–14 週</p><p class="tscore none">練習未批改</p><div class="links"><a class="main" href="readings-confucius.html">摘要與練習</a><a href="confucius-quiz.html#mocks">小測模擬卷 PDF</a><a href="sources/Confucius-made-me-do-it.pdf" target="_blank" rel="noopener">原文 PDF</a></div></div>
+</div>
+
+<h2>考試形式（依本學期期中考答案卷）</h2>
+<div class="panel tbl">
+<table>
+<thead><tr><th>部分</th><th>題型</th><th>題數／配分</th><th>對應練習</th></tr></thead>
+<tbody>
+<tr><td>Part A</td><td>Choose the best word（兩個粗體字選一）</td><td>14 題／28 分</td><td>各單元 B 部分、閱讀頁 Part A</td></tr>
+<tr><td>Part B</td><td>字庫填空，可能要改字形</td><td>11 題／22 分</td><td>各單元 A 部分、閱讀頁 Part B</td></tr>
+<tr><td>Part C</td><td>a／b／c 三選一</td><td>15 題／30 分</td><td>各單元 E 部分</td></tr>
+<tr><td>Part D</td><td>Word substitution（用字庫的字替換粗體字）</td><td>10 題／20 分</td><td>各單元 D 部分</td></tr>
+</tbody>
+</table>
+<p class="fnote">期中考把 Mother Tongue 和 Cassandra Hsiao 文章的原句混進 A、B、D 部分，所以期末很可能也會用閱讀文章的句子出題。期中考沒有 Word Parts 題，期末題型請以老師公告為準。</p>
+</div>
+
+<h2>建議複習順序</h2>
+<div class="panel">
+<ol class="plan">
+<li>每個單元先用互動答題做一輪，交卷後到「學習分析」看錯題集中在哪個部分。</li>
+<li>A、D 部分最常錯在字形（複數、過去分詞、第三人稱 -s），訂正時特別注意。</li>
+<li>Word Parts I、II 先看字卡，再做自我測驗；字首字根可以幫忙猜 CYV 的生字。</li>
+<li>讀文章的段落重點和字彙表，再做閱讀頁的練習。</li>
+<li>考前把各單元錯題再做一次，目標是每單元都過 90%。</li>
+</ol>
+</div>
+
+<h2>本機檔案位置</h2>
+<div class="panel tbl">
+<table>
+<tbody>
+<tr><th>CYV 課本 Unit 1–11</th><td><code>English\教材\1_CYV 課本\</code></td></tr>
+<tr><th>CYV 答案 Unit 5–11</th><td><code>English\教材\2_CYV 答案\</code></td></tr>
+<tr><th>Word Parts I、II 與答案</th><td><code>English\教材\3_Word Parts\</code></td></tr>
+<tr><th>閱讀文章</th><td><code>English\教材\4_閱讀文章\</code></td></tr>
+<tr><th>期中考答案卷</th><td><code>English\考試\</code></td></tr>
+<tr><th>手寫作答 Unit 2–5</th><td><code>English\我的作答\</code></td></tr>
+</tbody>
+</table>
+</div>
+</main>
+<script>
+(function(){
+  const UNITS=[[6,71,'Unit 6'],[7,75,'Unit 7'],[8,64,'Unit 8'],[9,64,'Unit 9'],[10,64,'Unit 10'],[11,68,'Unit 11']];
+  const read=k=>{try{return JSON.parse(localStorage.getItem(k)||'null')}catch{return null}};
+  const draftText=rec=>{const a=rec&&rec.draft&&rec.draft.answers||{},n=Object.values(a).filter(v=>Array.isArray(v)?v.some(t=>String(t).trim()):String(v??'').trim()).length;return n?`草稿已填 ${n} 題，還沒交卷`:'還沒開始'};
+  const fmt=s=>new Date(s).toLocaleDateString('zh-TW',{month:'numeric',day:'numeric'});
+  document.getElementById('units').innerHTML=UNITS.map(([u,n,label])=>{
+    const rec=read(`cyv-unit${u}-records-v1`),list=rec&&Array.isArray(rec.attempts)?rec.attempts:[],last=list[list.length-1];
+    const best=list.reduce((m,a)=>Math.max(m,a.score||0),0);
+    const score=last?`<p class="tscore">最近 ${last.score}／${last.total}（${fmt(last.submittedAt)}）· 最佳 ${best}</p><div class="bar"><i style="width:${Math.round(100*last.score/last.total)}%"></i></div>`:`<p class="tscore none">${draftText(rec)}</p>`;
+    return `<div class="tile"><h3>${label}</h3><p class="sub">${n} 題 · A 填空、B 選字、C 句尾配對、D 替換、E 三選一、F 搭配詞</p>${score}<div class="links"><a class="main" href="unit${u}.html">互動答題</a><a href="sources/CYV - Unit${u}.pdf" target="_blank" rel="noopener">課本 PDF</a><a href="sources/CYV - Unit${u} - Answer Key.png" target="_blank" rel="noopener">答案圖</a></div></div>`;
+  }).join('');
+  const r=read('workbook.readings.answers')||{};
+  const cq=read('workbook.confucius-quiz.v1')||{},cqp=[['practice','分題型',n=>`${n}／40`],['phrase','片語',n=>`${n}／30`]].filter(([k])=>cq[k]&&cq[k].last).map(([k,l,f])=>`${l} ${f(cq[k].last.got)}`);
+  if(cqp.length){const p=document.querySelector('#cq-tile .tscore');p.textContent=cqp.join(' · ');p.classList.remove('none')}
+  document.querySelectorAll('[data-read]').forEach(t=>{const s=r[`${t.dataset.read}-score`];if(s){const p=t.querySelector(".tscore");p.textContent=`練習得分 ${s.got}／${s.total}（${fmt(s.at)}）`;p.classList.remove('none')}});
+})();
+</script>
+<script src="site.js?v=c50965fd"></script></body>
+</html>

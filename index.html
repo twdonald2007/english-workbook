@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>英文練習室</title>
+<link rel="stylesheet" href="tablet.css?v=514a04f2">
+<style>
+body{margin:0;font:16px/1.7 system-ui,"Microsoft JhengHei","PingFang TC",sans-serif}
+header.page,main{max-width:1100px;margin:0 auto;padding:22px 22px}
+header.page h1{margin:.1em 0 .2em;font-size:clamp(28px,4.4vw,40px)}
+header.page p{margin:0;color:var(--muted)}
+h2{margin:40px 0 14px;font-size:22px}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.card{border-radius:var(--r-lg);box-shadow:var(--raise-md);padding:18px 22px;display:flex;flex-direction:column;gap:6px}
+.card h3{margin:0;font-size:18px}
+.card .big{font-size:30px;font-weight:800;color:var(--accent-ink);line-height:1.2}
+.card .sub{color:var(--muted);font-size:14px;margin:0}
+.card .go{margin-top:auto;padding-top:8px;display:flex;flex-wrap:wrap;gap:10px}
+.card .go a{display:inline-flex;align-items:center;min-height:42px;padding:6px 16px;border-radius:var(--r-sm);box-shadow:var(--raise-sm);text-decoration:none;color:var(--ink)!important;font-weight:650}
+.card .go a.primary{box-shadow:none}
+.card .go a:hover{color:var(--accent-ink)!important}
+.date-set{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:14px;color:var(--muted)}
+.date-set input{font:inherit;color:var(--ink);background:var(--bg);border:0;border-radius:10px;box-shadow:var(--well);padding:6px 10px;color-scheme:light}
+.units{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:16px}
+.unit{border-radius:var(--r-md);box-shadow:var(--raise-sm);padding:12px 16px;text-decoration:none;color:var(--ink)!important;display:flex;flex-direction:column;gap:4px;min-height:96px}
+.unit:hover{box-shadow:var(--raise-md)}
+.unit b{font-size:17px}
+.unit .tag{font-size:12px;color:var(--accent-ink);margin-left:6px;font-weight:600}
+.unit span{font-size:14px;color:var(--muted)}
+.unit span.ok{color:var(--accent-ink);font-weight:700}
+.bar{height:7px;border-radius:7px;box-shadow:var(--well);overflow:hidden;margin-top:auto}
+.bar i{display:block;height:100%;background:var(--accent);border-radius:7px}
+.tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn{font:inherit;padding:8px 20px;min-height:44px;border-radius:var(--r-sm);cursor:pointer}
+.status{color:var(--muted);font-size:14px}
+.confirm{display:none;gap:10px;align-items:center;flex-wrap:wrap;margin-top:10px;padding:12px 16px;border-radius:var(--r-sm);box-shadow:var(--well)}
+.confirm.show{display:flex}
+.weak{border-left:5px solid var(--accent)}
+</style>
+<link rel="stylesheet" href="book.css?v=c1dc5ece">
+<link rel="stylesheet" href="site.css?v=d92867d2">
+</head>
+<body>
+<header class="page">
+<div class="eyebrow">ENGLISH WORKBOOK</div>
+<h1>英文練習室</h1>
+<p>期末考範圍是 Unit 6–11、Word Parts I–II 和 Confucius 閱讀文章。下面是你在這台電腦上的進度，作答紀錄都存在這個瀏覽器裡。</p>
+</header>
+<main>
+<div class="row">
+  <section class="card" id="quiz-card">
+    <h3>Confucius 閱讀小測</h3>
+    <div class="big" id="quiz-count">—</div>
+    <div class="date-set"><label for="quiz-date">日期</label><input type="date" id="quiz-date"></div>
+    <p class="sub" id="quiz-sub">40 個單字，題型跟期中一樣。</p>
+    <div class="go"><a class="primary" href="confucius-quiz.html#practice">練習題</a><a href="confucius-quiz.html#vocab">單字表</a></div>
+  </section>
+  <section class="card" id="final-card">
+    <h3>期末考</h3>
+    <div class="big" id="final-count">—</div>
+    <div class="date-set"><label for="final-date">日期</label><input type="date" id="final-date"></div>
+    <p class="sub" id="final-sub">Unit 6–11 已交卷 0／6。</p>
+    <div class="go"><a class="primary" href="final.html">期末範圍</a><a href="readings-confucius.html">閱讀文章</a></div>
+  </section>
+  <section class="card" id="continue-card">
+    <h3>繼續上次</h3>
+    <div class="big" id="cont-title" style="font-size:22px">還沒有紀錄</div>
+    <p class="sub" id="cont-sub">從期末範圍挑一個單元開始。</p>
+    <div class="go" id="cont-go"><a class="primary" href="unit6.html">開始 Unit 6</a></div>
+  </section>
+</div>
+
+<h2>現在最該補強</h2>
+<div class="row">
+  <section class="card weak" id="weak-card">
+    <h3 id="weak-title">先交一份卷</h3>
+    <p class="sub" id="weak-sub">交卷後，這裡會顯示錯最多的題型。</p>
+    <div class="go"><a class="primary" href="mistakes.html" id="weak-go">錯題重練</a><a href="analysis.html">學習分析</a></div>
+  </section>
+  <section class="card">
+    <h3>錯題重練</h3>
+    <div class="big" id="mistake-count">0</div>
+    <p class="sub">各單元最近一次交卷的錯題，Unit 2–5 沒交卷時用紙本批改。重做答對就會移出。</p>
+    <div class="go"><a class="primary" href="mistakes.html">開始重練</a></div>
+  </section>
+</div>
+
+<h2>CYV 單元</h2>
+<div class="units" id="units"></div>
+
+<h2>其他練習</h2>
+<div class="row">
+  <section class="card"><h3>Word Parts</h3><p class="sub">字首、字根、字尾字卡和自我測驗。</p><div class="go"><a href="word-parts.html">Word Parts I</a><a href="word-parts-2.html">Word Parts II</a></div></section>
+  <section class="card"><h3>閱讀文章</h3><p class="sub" id="read-sub">Confucius made me do it：摘要、字彙和練習。</p><div class="go"><a href="readings-confucius.html">Confucius</a><a href="readings-teacher.html">As a teacher</a></div></section>
+  <section class="card"><h3>紙本閱卷室</h3><p class="sub">Unit 2–5 手寫卷的批改、解析和錯題。</p><div class="go"><a href="review.html">打開閱卷室</a></div></section>
+</div>
+
+<h2>備份與還原</h2>
+<section class="card">
+  <p class="sub">一次匯出全站的作答、草稿、交卷紀錄和筆記，換電腦或換瀏覽器時再匯入。</p>
+  <div class="tools"><button type="button" class="btn" id="exportAll">匯出全部紀錄</button><label class="btn" for="importAll" tabindex="0">匯入備份檔</label><input type="file" id="importAll" accept=".json,application/json" hidden><span class="status" id="backup-status" role="status" aria-live="polite"></span></div>
+  <div class="confirm" id="import-confirm"><span id="import-msg"></span><button type="button" class="btn primary" id="import-yes">確定匯入</button><button type="button" class="btn" id="import-no">取消</button></div>
+</section>
+</main>
+<script>const HOME={"totals": {"1": 79, "2": 85, "3": 73, "4": 68, "5": 70, "6": 71, "7": 75, "8": 64, "9": 64, "10": 64, "11": 68}, "paper": {"2": {"score": 63, "total": 85, "rows": [{"id": "2a-1", "ok": true, "user": "manipulate"}, {"id": "2a-2", "ok": true, "user": "creating"}, {"id": "2a-3", "ok": false, "user": "innovative"}, {"id": "2a-4", "ok": true, "user": "ensued"}, {"id": "2a-5", "ok": false, "user": "conceived"}, {"id": "2a-6", "ok": true, "user": "automatic"}, {"id": "2a-7", "ok": true, "user": "mathematics"}, {"id": "2a-8", "ok": false, "user": "achieved"}, {"id": "2a-9", "ok": true, "user": "period"}, {"id": "2a-10", "ok": true, "user": "equilibrium"}, {"id": "2a-11", "ok": true, "user": "tradition"}, {"id": "2a-12", "ok": true, "user": "series"}, {"id": "2a-13", "ok": true, "user": "preceded"}, {"id": "2a-14", "ok": false, "user": "section"}, {"id": "2a-15", "ok": true, "user": "stable"}, {"id": "2b-1", "ok": true, "user": "occurs"}, {"id": "2b-2", "ok": true, "user": "passive"}, {"id": "2b-3", "ok": true, "user": "respective"}, {"id": "2b-4", "ok": true, "user": "infer"}, {"id": "2b-5", "ok": true, "user": "accelerating"}, {"id": "2b-6", "ok": true, "user": "major"}, {"id": "2b-7", "ok": true, "user": "portion"}, {"id": "2b-8", "ok": true, "user": "fluctuate"}, {"id": "2b-9", "ok": true, "user": "contribute"}, {"id": "2b-10", "ok": true, "user": "focus"}, {"id": "2b-11", "ok": true, "user": "design"}, {"id": "2b-12", "ok": true, "user": "convert"}, {"id": "2b-13", "ok": true, "user": "comprehend"}, {"id": "2b-14", "ok": true, "user": "authorise"}, {"id": "2c-1", "ok": true, "user": "h"}, {"id": "2c-2", "ok": true, "user": "d"}, {"id": "2c-3", "ok": true, "user": "k"}, {"id": "2c-4", "ok": true, "user": "f"}, {"id": "2c-5", "ok": true, "user": "a"}, {"id": "2c-6", "ok": true, "user": "l"}, {"id": "2c-7", "ok": true, "user": "c"}, {"id": "2c-8", "ok": true, "user": "j"}, {"id": "2c-9", "ok": false, "user": "未作答"}, {"id": "2c-10", "ok": true, "user": "m"}, {"id": "2c-11", "ok": true, "user": "e"}, {"id": "2c-12", "ok": true, "user": "n"}, {"id": "2c-13", "ok": true, "user": "g"}, {"id": "2c-14", "ok": true, "user": "i"}, {"id": "2c-15", "ok": true, "user": "o"}, {"id": "2d-1", "ok": true, "user": "decade"}, {"id": "2d-2", "ok": false, "user": "signify"}, {"id": "2d-3", "ok": false, "user": "emphasise"}, {"id": "2d-4", "ok": true, "user": "structure"}, {"id": "2d-5", "ok": false, "user": "exposed"}, {"id": "2d-6", "ok": true, "user": "generated"}, {"id": "2d-7", "ok": true, "user": "consequent"}, {"id": "2d-8", "ok": true, "user": "capillaries"}, {"id": "2d-9", "ok": true, "user": "notion"}, {"id": "2d-10", "ok": false, "user": "affecting"}, {"id": "2d-11", "ok": true, "user": "predict"}, {"id": "2d-12", "ok": true, "user": "pertinent"}, {"id": "2d-13", "ok": false, "user": "undergoed"}, {"id": "2d-14", "ok": true, "user": "select"}, {"id": "2e-1", "ok": true, "user": "b — external"}, {"id": "2e-2", "ok": false, "user": "a — opposite"}, {"id": "2e-3", "ok": false, "user": "c — coincidental"}, {"id": "2e-4", "ok": true, "user": "b — chapters"}, {"id": "2e-5", "ok": true, "user": "a — approximate"}, {"id": "2e-6", "ok": true, "user": "c — technology"}, {"id": "2e-7", "ok": true, "user": "a — verify"}, {"id": "2e-8", "ok": false, "user": "a — process"}, {"id": "2e-9", "ok": true, "user": "a — principle"}, {"id": "2e-10", "ok": false, "user": "b — found"}, {"id": "2e-11", "ok": true, "user": "b — magnetic"}, {"id": "2e-12", "ok": false, "user": "b — pieces"}, {"id": "2e-13", "ok": true, "user": "b — individual"}, {"id": "2e-14", "ok": false, "user": "c — realistic"}, {"id": "2f-1", "ok": true, "user": "natural phenomena"}, {"id": "2f-2", "ok": false, "user": "asserted angrily"}, {"id": "2f-3", "ok": true, "user": "sequence of events"}, {"id": "2f-4", "ok": false, "user": "economically sophisticated"}, {"id": "2f-5", "ok": false, "user": "highly feasible"}, {"id": "2f-6", "ok": true, "user": "endangered species"}, {"id": "2f-7", "ok": false, "user": "devote the right"}, {"id": "2f-8", "ok": true, "user": "verbal agreement"}, {"id": "2f-9", "ok": true, "user": "precise details"}, {"id": "2f-10", "ok": false, "user": "inhibit time and money"}, {"id": "2f-11", "ok": false, "user": "reacted growth"}, {"id": "2f-12", "ok": true, "user": "transmit signals"}, {"id": "2f-13", "ok": true, "user": "separate entities"}]}, "3": {"score": 43, "total": 73, "rows": [{"id": "3a-1", "ok": true, "user": "norm"}, {"id": "3a-2", "ok": true, "user": "discrete"}, {"id": "3a-3", "ok": false, "user": "estimate"}, {"id": "3a-4", "ok": true, "user": "geography"}, {"id": "3a-5", "ok": false, "user": "pole"}, {"id": "3a-6", "ok": true, "user": "preposition"}, {"id": "3a-7", "ok": false, "user": "rational"}, {"id": "3a-8", "ok": false, "user": "source"}, {"id": "3a-9", "ok": false, "user": "underlie"}, {"id": "3a-10", "ok": false, "user": "co-ordinate"}, {"id": "3a-11", "ok": true, "user": "scheme"}, {"id": "3a-12", "ok": true, "user": "task"}, {"id": "3b-1", "ok": false, "user": "inadequate"}, {"id": "3b-2", "ok": false, "user": "tale"}, {"id": "3b-3", "ok": true, "user": "transition"}, {"id": "3b-4", "ok": true, "user": "appropriate"}, {"id": "3b-5", "ok": true, "user": "proprietor"}, {"id": "3b-6", "ok": false, "user": "societies"}, {"id": "3b-7", "ok": true, "user": "convened"}, {"id": "3b-8", "ok": true, "user": "satellites"}, {"id": "3b-9", "ok": true, "user": "issue"}, {"id": "3b-10", "ok": true, "user": "deviate"}, {"id": "3b-11", "ok": true, "user": "factor"}, {"id": "3b-12", "ok": true, "user": "abandoned"}, {"id": "3c-1", "ok": true, "user": "c"}, {"id": "3c-2", "ok": false, "user": "b"}, {"id": "3c-3", "ok": true, "user": "f"}, {"id": "3c-4", "ok": true, "user": "d"}, {"id": "3c-5", "ok": false, "user": "j"}, {"id": "3c-6", "ok": true, "user": "g"}, {"id": "3c-7", "ok": true, "user": "e"}, {"id": "3c-8", "ok": true, "user": "k"}, {"id": "3c-9", "ok": true, "user": "i"}, {"id": "3c-10", "ok": true, "user": "h"}, {"id": "3c-11", "ok": false, "user": "l"}, {"id": "3c-12", "ok": true, "user": "a"}, {"id": "3d-1", "ok": false, "user": "exerted"}, {"id": "3d-2", "ok": false, "user": "chemical"}, {"id": "3d-3", "ok": false, "user": "adequate"}, {"id": "3d-4", "ok": true, "user": "rely on"}, {"id": "3d-5", "ok": false, "user": "credible"}, {"id": "3d-6", "ok": true, "user": "consume"}, {"id": "3d-7", "ok": true, "user": "accomplished"}, {"id": "3d-8", "ok": false, "user": "manifested in"}, {"id": "3d-9", "ok": false, "user": "occupies"}, {"id": "3d-10", "ok": false, "user": "dispose of"}, {"id": "3d-11", "ok": true, "user": "conduct"}, {"id": "3d-12", "ok": false, "user": "area"}, {"id": "3e-1", "ok": true, "user": "a — adjust"}, {"id": "3e-2", "ok": false, "user": "a — microscopic"}, {"id": "3e-3", "ok": true, "user": "a — maximum"}, {"id": "3e-4", "ok": true, "user": "c — circumstances"}, {"id": "3e-5", "ok": true, "user": "b — revealed"}, {"id": "3e-6", "ok": true, "user": "a — image"}, {"id": "3e-7", "ok": false, "user": "b — acting"}, {"id": "3e-8", "ok": true, "user": "b — motive"}, {"id": "3e-9", "ok": false, "user": "c — introduce"}, {"id": "3e-10", "ok": false, "user": "c — complete"}, {"id": "3e-11", "ok": true, "user": "c — contaminated"}, {"id": "3e-12", "ok": true, "user": "c — contact"}, {"id": "3e-13", "ok": true, "user": "a — appreciate"}, {"id": "3f-1", "ok": true, "user": "labour shortage"}, {"id": "3f-2", "ok": false, "user": "positive personality"}, {"id": "3f-3", "ok": true, "user": "physical exercise"}, {"id": "3f-4", "ok": false, "user": "power and aspects"}, {"id": "3f-5", "ok": true, "user": "final decision"}, {"id": "3f-6", "ok": false, "user": "global economy"}, {"id": "3f-7", "ok": false, "user": "dynamic prestige"}, {"id": "3f-8", "ok": false, "user": "previous experience"}, {"id": "3f-9", "ok": true, "user": "outspoken critic"}, {"id": "3f-10", "ok": true, "user": "common feature"}, {"id": "3f-11", "ok": true, "user": "computer network"}, {"id": "3f-12", "ok": false, "user": "classic example"}]}, "4": {"score": 48, "total": 68, "rows": [{"id": "4a-1", "ok": false, "user": "impresses"}, {"id": "4a-2", "ok": false, "user": "administered"}, {"id": "4a-3", "ok": true, "user": "analogy"}, {"id": "4a-4", "ok": true, "user": "energy"}, {"id": "4a-5", "ok": true, "user": "perpendicular"}, {"id": "4a-6", "ok": true, "user": "speculate"}, {"id": "4a-7", "ok": true, "user": "text"}, {"id": "4a-8", "ok": false, "user": "intervene"}, {"id": "4a-9", "ok": true, "user": "rejected"}, {"id": "4a-10", "ok": true, "user": "spontaneous"}, {"id": "4a-11", "ok": false, "user": "assemble"}, {"id": "4a-12", "ok": false, "user": "distribute"}, {"id": "4b-1", "ok": true, "user": "sphere"}, {"id": "4b-2", "ok": true, "user": "Psychology"}, {"id": "4b-3", "ok": false, "user": "assess"}, {"id": "4b-4", "ok": true, "user": "axis"}, {"id": "4b-5", "ok": true, "user": "appraises"}, {"id": "4b-6", "ok": true, "user": "symbols"}, {"id": "4b-7", "ok": true, "user": "heredity"}, {"id": "4b-8", "ok": true, "user": "discourse"}, {"id": "4b-9", "ok": true, "user": "acquire"}, {"id": "4b-10", "ok": true, "user": "tentative"}, {"id": "4b-11", "ok": true, "user": "emotion"}, {"id": "4c-1", "ok": true, "user": "d"}, {"id": "4c-2", "ok": true, "user": "k"}, {"id": "4c-3", "ok": true, "user": "e"}, {"id": "4c-4", "ok": false, "user": "未作答"}, {"id": "4c-5", "ok": false, "user": "i"}, {"id": "4c-6", "ok": true, "user": "j"}, {"id": "4c-7", "ok": true, "user": "f"}, {"id": "4c-8", "ok": true, "user": "b"}, {"id": "4c-9", "ok": false, "user": "g"}, {"id": "4c-10", "ok": false, "user": "未作答"}, {"id": "4c-11", "ok": false, "user": "a"}, {"id": "4c-12", "ok": true, "user": "h"}, {"id": "4d-1", "ok": false, "user": "induced"}, {"id": "4d-2", "ok": false, "user": "subsided"}, {"id": "4d-3", "ok": true, "user": "elaborate"}, {"id": "4d-4", "ok": true, "user": "alter"}, {"id": "4d-5", "ok": true, "user": "fragment"}, {"id": "4d-6", "ok": true, "user": "philosophy"}, {"id": "4d-7", "ok": true, "user": "upsurge"}, {"id": "4d-8", "ok": false, "user": "alleged"}, {"id": "4d-9", "ok": false, "user": "ceased"}, {"id": "4d-10", "ok": true, "user": "reservoir"}, {"id": "4d-11", "ok": true, "user": "litigation"}, {"id": "4e-1", "ok": true, "user": "c — superimpose"}, {"id": "4e-2", "ok": true, "user": "a — atoms"}, {"id": "4e-3", "ok": true, "user": "a — revolt"}, {"id": "4e-4", "ok": true, "user": "c — attributed to"}, {"id": "4e-5", "ok": true, "user": "b — research"}, {"id": "4e-6", "ok": true, "user": "a — project"}, {"id": "4e-7", "ok": true, "user": "b — internal"}, {"id": "4e-8", "ok": true, "user": "a — eliminated"}, {"id": "4e-9", "ok": true, "user": "a — logic"}, {"id": "4e-10", "ok": true, "user": "c — goal"}, {"id": "4e-11", "ok": false, "user": "b — unite"}, {"id": "4e-12", "ok": true, "user": "a — constitute"}, {"id": "4f-1", "ok": true, "user": "flatly contradicted"}, {"id": "4f-2", "ok": false, "user": "military bombs"}, {"id": "4f-3", "ok": true, "user": "high proportion"}, {"id": "4f-4", "ok": true, "user": "Western culture"}, {"id": "4f-5", "ok": true, "user": "judicial system"}, {"id": "4f-6", "ok": false, "user": "embodies his life"}, {"id": "4f-7", "ok": true, "user": "dense fog"}, {"id": "4f-8", "ok": false, "user": "dedicated the principle"}, {"id": "4f-9", "ok": true, "user": "mobile phones"}, {"id": "4f-10", "ok": false, "user": "atom service"}]}, "5": {"score": 43, "total": 70, "rows": [{"id": "5a-1", "ok": true, "user": "X-rays"}, {"id": "5a-2", "ok": true, "user": "edit"}, {"id": "5a-3", "ok": true, "user": "version"}, {"id": "5a-4", "ok": true, "user": "trivial"}, {"id": "5a-5", "ok": true, "user": "homogeneous"}, {"id": "5a-6", "ok": true, "user": "stress"}, {"id": "5a-7", "ok": false, "user": "biology"}, {"id": "5a-8", "ok": true, "user": "symptom"}, {"id": "5a-9", "ok": false, "user": "trait"}, {"id": "5a-10", "ok": false, "user": "overlap"}, {"id": "5a-11", "ok": false, "user": "Aid"}, {"id": "5a-12", "ok": true, "user": "enlighten"}, {"id": "5b-1", "ok": true, "user": "absorb"}, {"id": "5b-2", "ok": true, "user": "contrary"}, {"id": "5b-3", "ok": false, "user": "acquire"}, {"id": "5b-4", "ok": true, "user": "respond"}, {"id": "5b-5", "ok": true, "user": "categories"}, {"id": "5b-6", "ok": true, "user": "objective"}, {"id": "5b-7", "ok": true, "user": "stimulated"}, {"id": "5b-8", "ok": true, "user": "implement"}, {"id": "5b-9", "ok": true, "user": "suppress"}, {"id": "5b-10", "ok": true, "user": "duration"}, {"id": "5b-11", "ok": true, "user": "expel"}, {"id": "5b-12", "ok": true, "user": "transformed"}, {"id": "5c-1", "ok": false, "user": "未作答"}, {"id": "5c-2", "ok": true, "user": "g"}, {"id": "5c-3", "ok": false, "user": "f"}, {"id": "5c-4", "ok": true, "user": "c"}, {"id": "5c-5", "ok": true, "user": "h"}, {"id": "5c-6", "ok": true, "user": "l"}, {"id": "5c-7", "ok": true, "user": "a"}, {"id": "5c-8", "ok": true, "user": "b"}, {"id": "5c-9", "ok": false, "user": "e"}, {"id": "5c-10", "ok": true, "user": "j"}, {"id": "5c-11", "ok": true, "user": "k"}, {"id": "5c-12", "ok": true, "user": "d"}, {"id": "5d-1", "ok": false, "user": "insist"}, {"id": "5d-2", "ok": false, "user": "subtle"}, {"id": "5d-3", "ok": true, "user": "preliminary"}, {"id": "5d-4", "ok": true, "user": "tiny"}, {"id": "5d-5", "ok": true, "user": "graph"}, {"id": "5d-6", "ok": false, "user": "transfer"}, {"id": "5d-7", "ok": false, "user": "dictate"}, {"id": "5d-8", "ok": false, "user": "contract"}, {"id": "5d-9", "ok": true, "user": "retard"}, {"id": "5d-10", "ok": true, "user": "compound"}, {"id": "5d-11", "ok": false, "user": "advocate"}, {"id": "5e-1", "ok": true, "user": "c — disputes"}, {"id": "5e-2", "ok": false, "user": "a — manage"}, {"id": "5e-3", "ok": false, "user": "a — reinstate"}, {"id": "5e-4", "ok": true, "user": "b — supplement"}, {"id": "5e-5", "ok": true, "user": "a — confronted"}, {"id": "5e-6", "ok": false, "user": "c — disseminate"}, {"id": "5e-7", "ok": false, "user": "b — inferior"}, {"id": "5e-8", "ok": false, "user": "c — uncomplicated"}, {"id": "5e-9", "ok": false, "user": "c — inform"}, {"id": "5e-10", "ok": true, "user": "a — label"}, {"id": "5e-11", "ok": true, "user": "c — client"}, {"id": "5e-12", "ok": true, "user": "b — fraud"}, {"id": "5f-1", "ok": false, "user": "with an intervals"}, {"id": "5f-2", "ok": false, "user": "research concern"}, {"id": "5f-3", "ok": true, "user": "force of gravity"}, {"id": "5f-4", "ok": true, "user": "crisis of confidence"}, {"id": "5f-5", "ok": false, "user": "at regular thought"}, {"id": "5f-6", "ok": false, "user": "err on radius"}, {"id": "5f-7", "ok": false, "user": "abstract the side of caution"}, {"id": "5f-8", "ok": true, "user": "lines intersect"}, {"id": "5f-9", "ok": true, "user": "imposed a ban"}, {"id": "5f-10", "ok": false, "user": "perpetrated institutes"}, {"id": "5f-11", "ok": false, "user": "legitimates crime"}]}}};</script>
+<script src="progress.js?v=de0be510"></script>
+<script src="home.js?v=717ce239"></script>
+<script src="site.js?v=c50965fd"></script>
+</body>
+</html>

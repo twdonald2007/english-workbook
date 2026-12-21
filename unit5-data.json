@@ -1,0 +1,1146 @@
+{
+  "unit": 5,
+  "version": 1,
+  "questions": [
+    {
+      "id": "5a-1",
+      "part": "a",
+      "number": 1,
+      "prompt": "____ are not simply used to photograph broken bones but also to fight against cancers within the body.",
+      "answer": "X-rays",
+      "accepted": [
+        "X-rays"
+      ],
+      "options": [],
+      "why": "X-rays 是 X 光，可用於骨骼造影；本題所指也包括放射治療的用途。",
+      "tip": "看到 broken bones、photograph，聯想到 X-rays；are 對應複數。",
+      "guess": "先利用句子中的搭配或文法線索排除不合適選項：看到 broken bones、photograph，聯想到 X-rays；are 對應複數。"
+    },
+    {
+      "id": "5a-2",
+      "part": "a",
+      "number": 2,
+      "prompt": "One big advantage of a word processor is that it allows you to check and then ____ your work easily.",
+      "answer": "edit",
+      "accepted": [
+        "edit"
+      ],
+      "options": [],
+      "why": "文字處理器讓你檢查並編輯作品，edit 就是修改文字。",
+      "tip": "check and then edit：and 連接兩個原形動詞，共用 to。",
+      "guess": "先利用句子中的搭配或文法線索排除不合適選項：check and then edit：and 連接兩個原形動詞，共用 to。"
+    },
+    {
+      "id": "5a-3",
+      "part": "a",
+      "number": 3,
+      "prompt": "The first witness accused the defendant of murder, but the second witness gave a very different ____ of events.",
+      "answer": "version",
+      "accepted": [
+        "version"
+      ],
+      "options": [],
+      "why": "version of events 指對事件的說法或版本，兩名證人的描述不同。",
+      "tip": "記住 give a different version of events 這個搭配。",
+      "guess": "先利用句子中的搭配或文法線索排除不合適選項：記住 give a different version of events 這個搭配。"
+    },
+    {
+      "id": "5a-4",
+      "part": "a",
+      "number": 4,
+      "prompt": "These experiments may seem ____ but they are in fact extremely important.",
+      "answer": "trivial",
+      "accepted": [
+        "trivial"
+      ],
+      "options": [],
+      "why": "trivial 指微不足道，與後半句 extremely important 形成反差。",
+      "tip": "but 提示前後反義；seem 後接形容詞。",
+      "guess": "先利用句子中的搭配或文法線索排除不合適選項：but 提示前後反義；seem 後接形容詞。"
+    },
+    {
+      "id": "5a-5",
+      "part": "a",
+      "number": 5,
+      "prompt": "Of all the countries in the world, Japan may well be the most ____ as the great majority of its people are from the same race.",
+      "answer": "homogeneous",
+      "accepted": [
+        "homogeneous"
+      ],
+      "options": [],
+      "why": "依題目自身的描述，same race 提示構成相似，homogeneous 表示同質的。",
+      "tip": "as 後面是理由；same 可提示 homo-（相同）。",
+      "guess": "先利用句子中的搭配或文法線索排除不合適選項：as 後面是理由；same 可提示 homo-（相同）。"
+    },
+    {
+      "id": "5a-6",
+      "part": "a",
+      "number": 6,
+      "prompt": "Heart disease can be caused by a bad diet (especially too much fat), inadequate exercise and too much ____.",
+      "answer": "stress",
+      "accepted": [
+        "stress"
+      ],
+      "options": [],
+      "why": "stress 是壓力，在這個意思下是不可數名詞，符合 too much。",
+      "tip": "much 後選不可數名詞；many 才接可數複數。",
+      "guess": "先利用句子中的搭配或文法線索排除不合適選項：much 後選不可數名詞；many 才接可數複數。"
+    },
+    {
+      "id": "5a-7",
+      "part": "a",
+      "number": 7,
+      "prompt": "With the ____ of new medical techniques, couples who were previously unable to have children may now be able to start a family.",
+      "answer": "aid",
+      "accepted": [
+        "aid"
+      ],
+      "options": [],
+      "why": "with the aid of 意為「在……幫助下」。biology 是生物學，不能構成這個意思。",
+      "tip": "整組記 with the aid of，而非只背 aid。",
+      "guess": "先把空格翻成「藉助」，在名詞中選「幫助」；biology 可留給 study of life。"
+    },
+    {
+      "id": "5a-8",
+      "part": "a",
+      "number": 8,
+      "prompt": "Headaches may just be the result of tiredness but can be a ____ of a more serious problem.",
+      "answer": "symptom",
+      "accepted": [
+        "symptom"
+      ],
+      "options": [],
+      "why": "頭痛可能是更嚴重問題的症狀，symptom 正是症狀。",
+      "tip": "記住 a symptom of + 疾病／問題。",
+      "guess": "先利用句子中的搭配或文法線索排除不合適選項：記住 a symptom of + 疾病／問題。"
+    },
+    {
+      "id": "5a-9",
+      "part": "a",
+      "number": 9,
+      "prompt": "Jealousy is one of the most unpleasant human ____.",
+      "answer": "traits",
+      "accepted": [
+        "traits"
+      ],
+      "options": [],
+      "why": "trait 是特質；one of 指一群特質中的一種，後面必須是複數 traits。",
+      "tip": "one of the + 最高級 + 複數名詞。",
+      "guess": "即使不懂 trait，看到 one of 也先替可數名詞加 s；本題詞義已選對。"
+    },
+    {
+      "id": "5a-10",
+      "part": "a",
+      "number": 10,
+      "prompt": "She found physics easy because some of the course ____ with the maths she had studied at school.",
+      "answer": "overlapped",
+      "accepted": [
+        "overlapped"
+      ],
+      "options": [],
+      "why": "物理課與她以前學的數學有重疊；主句 found 和過去背景要求 overlapped。",
+      "tip": "先選 overlap with，再依整句的過去敘述改成 overlapped。",
+      "guess": "不熟單字也可抓 found、had studied 判斷過去；而且單數 some of the course 不能配現在式原形 overlap。"
+    },
+    {
+      "id": "5a-11",
+      "part": "a",
+      "number": 11,
+      "prompt": "____ can be defined simply as the study of life.",
+      "answer": "biology",
+      "accepted": [
+        "biology"
+      ],
+      "options": [],
+      "why": "biology 是研究生命的學科；aid 是幫助，不能定義為 study of life。",
+      "tip": "bio- 與生命有關，-logy 常指學科。",
+      "guess": "題目明講 study of life；詞庫中 biology 是學科名稱；也可先把 aid 放回 with the aid of，再用剩餘選項推測。"
+    },
+    {
+      "id": "5a-12",
+      "part": "a",
+      "number": 12,
+      "prompt": "Two students had great difficulty in solving the equation, but luckily their tutor was able to ____ them.",
+      "answer": "enlighten",
+      "accepted": [
+        "enlighten"
+      ],
+      "options": [],
+      "why": "enlighten 表示使人明白；導師幫學生理解方程式。",
+      "tip": "be able to 後接動詞原形；enlighten someone 是讓某人明白。",
+      "guess": "先利用句子中的搭配或文法線索排除不合適選項：be able to 後接動詞原形；enlighten someone 是讓某人明白。"
+    },
+    {
+      "id": "5b-1",
+      "part": "b",
+      "number": 1,
+      "prompt": "During the process known as photosynthesis, plants ____ CO₂ and release oxygen.",
+      "answer": "absorb",
+      "accepted": [
+        "absorb"
+      ],
+      "options": [
+        "soak up",
+        "absorb"
+      ],
+      "why": "absorb 是吸收，適合正式的光合作用敘述；soak up 雖也可指吸收，但語體較口語。",
+      "tip": "兩個選項近義時，科學敘述優先選正式精確的詞。",
+      "guess": "先利用句子中的搭配或文法線索排除不合適選項：兩個選項近義時，科學敘述優先選正式精確的詞。"
+    },
+    {
+      "id": "5b-2",
+      "part": "b",
+      "number": 2,
+      "prompt": "So many ____ opinions were expressed that no agreement was possible.",
+      "answer": "contrary",
+      "accepted": [
+        "contrary"
+      ],
+      "options": [
+        "contrary",
+        "unlike"
+      ],
+      "why": "contrary opinions 是互相對立的意見，符合無法達成共識。",
+      "tip": "unlike 常用於 unlike something（不像……），contrary 可直接修飾 opinions。",
+      "guess": "先利用句子中的搭配或文法線索排除不合適選項：unlike 常用於 unlike something（不像……），contrary 可直接修飾 opinions。"
+    },
+    {
+      "id": "5b-3",
+      "part": "b",
+      "number": 3,
+      "prompt": "The United Nations representative managed to ____ agreement between the two sides who had been fighting over an area of land rich in oil.",
+      "answer": "secure",
+      "accepted": [
+        "secure"
+      ],
+      "options": [
+        "secure",
+        "acquire"
+      ],
+      "why": "secure agreement 指設法取得協議；acquire 多用於獲得財產、技能或知識，這裡搭配不自然。",
+      "tip": "記住 secure agreement／support／a deal。",
+      "guess": "用替換法：acquire 常是買到或學到某物；兩方談妥協議，選有「確保取得」意思的 secure。"
+    },
+    {
+      "id": "5b-4",
+      "part": "b",
+      "number": 4,
+      "prompt": "Although one of the prisoners refused to ____ to any questions, each of the others made a full confession.",
+      "answer": "respond",
+      "accepted": [
+        "respond"
+      ],
+      "options": [
+        "respond",
+        "answer"
+      ],
+      "why": "respond to questions 正確；一般說 answer questions，這個意思下不加 to。",
+      "tip": "先看題目保留的介系詞：respond to，answer + 受詞。",
+      "guess": "先利用句子中的搭配或文法線索排除不合適選項：先看題目保留的介系詞：respond to，answer + 受詞。"
+    },
+    {
+      "id": "5b-5",
+      "part": "b",
+      "number": 5,
+      "prompt": "Adjectives (big, green), verbs (come, go), conjunctions (and, but) and prepositions (to, in, for) are all ____ of words.",
+      "answer": "categories",
+      "accepted": [
+        "categories"
+      ],
+      "options": [
+        "categories",
+        "groups"
+      ],
+      "why": "這些是按語法功能分類的詞類，因此 categories 比一般的 groups 精確。",
+      "tip": "看到按功能分類的例子，選 category（類別）。",
+      "guess": "先利用句子中的搭配或文法線索排除不合適選項：看到按功能分類的例子，選 category（類別）。"
+    },
+    {
+      "id": "5b-6",
+      "part": "b",
+      "number": 6,
+      "prompt": "Divorce arouses such strong feelings that it is difficult to remain ____ and logical about the best way to tackle this problem.",
+      "answer": "objective",
+      "accepted": [
+        "objective"
+      ],
+      "options": [
+        "honest",
+        "objective"
+      ],
+      "why": "強烈情緒會妨礙客觀和理性；objective 表示不受個人情緒左右。",
+      "tip": "objective and logical 為並列的理性態度。",
+      "guess": "先利用句子中的搭配或文法線索排除不合適選項：objective and logical 為並列的理性態度。"
+    },
+    {
+      "id": "5b-7",
+      "part": "b",
+      "number": 7,
+      "prompt": "The opening of a new car factory ____ the local economy and improved employment possibilities.",
+      "answer": "stimulated",
+      "accepted": [
+        "stimulated"
+      ],
+      "options": [
+        "stimulated",
+        "aroused"
+      ],
+      "why": "stimulate the economy 是刺激經濟；arouse 常接 interest、anger 等感受。",
+      "tip": "用受詞分辨：economy 配 stimulate；feelings 配 arouse。",
+      "guess": "先利用句子中的搭配或文法線索排除不合適選項：用受詞分辨：economy 配 stimulate；feelings 配 arouse。"
+    },
+    {
+      "id": "5b-8",
+      "part": "b",
+      "number": 8,
+      "prompt": "When the government tried to ____ new employment legislation, there was a general strike.",
+      "answer": "implement",
+      "accepted": [
+        "implement"
+      ],
+      "options": [
+        "implement",
+        "start"
+      ],
+      "why": "implement legislation 是實施法律，精確表達把法律付諸行動。",
+      "tip": "記住 implement a law／policy／plan。",
+      "guess": "先利用句子中的搭配或文法線索排除不合適選項：記住 implement a law／policy／plan。"
+    },
+    {
+      "id": "5b-9",
+      "part": "b",
+      "number": 9,
+      "prompt": "During times of war, governments usually ____ any newspaper reports which contain bad news.",
+      "answer": "suppress",
+      "accepted": [
+        "suppress"
+      ],
+      "options": [
+        "stop",
+        "suppress"
+      ],
+      "why": "suppress reports 指壓制或禁止報道，符合政府控制資訊的語境。",
+      "tip": "報道、資訊、反對聲音被壓下去，用 suppress。",
+      "guess": "先利用句子中的搭配或文法線索排除不合適選項：報道、資訊、反對聲音被壓下去，用 suppress。"
+    },
+    {
+      "id": "5b-10",
+      "part": "b",
+      "number": 10,
+      "prompt": "Examination candidates are not allowed to eat, drink, smoke or talk for the ____ of the examination.",
+      "answer": "duration",
+      "accepted": [
+        "duration"
+      ],
+      "options": [
+        "time",
+        "duration"
+      ],
+      "why": "for the duration of 表示在整段期間，這裡是考試全程。",
+      "tip": "整組記 for the duration of。",
+      "guess": "先利用句子中的搭配或文法線索排除不合適選項：整組記 for the duration of。"
+    },
+    {
+      "id": "5b-11",
+      "part": "b",
+      "number": 11,
+      "prompt": "The UK Government can decide to ____ an overseas student who does not have a visa and refuse permission for the student to return.",
+      "answer": "expel",
+      "accepted": [
+        "expel"
+      ],
+      "options": [
+        "suspend",
+        "expel"
+      ],
+      "why": "依題目語境，expel 是驅逐出境；suspend 是暫停某項資格或活動，不能表達驅離。",
+      "tip": "refuse permission to return 提示被逐出，而非暫時停學。",
+      "guess": "先利用句子中的搭配或文法線索排除不合適選項：refuse permission to return 提示被逐出，而非暫時停學。"
+    },
+    {
+      "id": "5b-12",
+      "part": "b",
+      "number": 12,
+      "prompt": "Of all recent inventions, it is perhaps the motor car which has ____ our lives more than anything else.",
+      "answer": "transformed",
+      "accepted": [
+        "transformed"
+      ],
+      "options": [
+        "transformed",
+        "modified"
+      ],
+      "why": "transform 是徹底改變；modify 通常是局部調整。題目強調汽車帶來的重大變化。",
+      "tip": "用改變幅度判斷：根本變化 transform；小改動 modify。",
+      "guess": "先利用句子中的搭配或文法線索排除不合適選項：用改變幅度判斷：根本變化 transform；小改動 modify。"
+    },
+    {
+      "id": "5c-1",
+      "part": "c",
+      "number": 1,
+      "prompt": "The European Union has insisted that all new aircraft incorporate…",
+      "answer": "f",
+      "accepted": [
+        "f"
+      ],
+      "options": [],
+      "why": "incorporate 是納入、包含；新飛機納入額外安全功能，語法和意思都完整。",
+      "tip": "incorporate 是及物動詞，後面找可被納入的名詞受詞。",
+      "guess": "先做熟悉的配對，剩下的 f 是安全功能，與 aircraft 有直接關聯；空白沒有分，最後應嘗試排除法。"
+    },
+    {
+      "id": "5c-2",
+      "part": "c",
+      "number": 2,
+      "prompt": "In today's economy, full-time permanent jobs…",
+      "answer": "g",
+      "accepted": [
+        "g"
+      ],
+      "options": [],
+      "why": "全職長工正在消失，並被兼職臨時工作取代，前後形成對照。",
+      "tip": "jobs 是複數主詞，找 are 開頭的述語；full-time 與 part-time 互相提示。",
+      "guess": "先利用句子中的搭配或文法線索排除不合適選項：jobs 是複數主詞，找 are 開頭的述語；full-time 與 part-time 互相提示。"
+    },
+    {
+      "id": "5c-3",
+      "part": "c",
+      "number": 3,
+      "prompt": "Most British students used to receive a grant…",
+      "answer": "e",
+      "accepted": [
+        "e"
+      ],
+      "options": [],
+      "why": "grant 是助學金；政府發放以支付租金、食物和書籍的後半句最合適。f 的安全功能與助學金無關。",
+      "tip": "grant + from 資助來源；to pay for 說明用途。",
+      "guess": "看到 rent、food、books 都要花錢，便可把它們連到一筆資助；安全功能留給 aircraft。"
+    },
+    {
+      "id": "5c-4",
+      "part": "c",
+      "number": 4,
+      "prompt": "The police officer denied…",
+      "answer": "c",
+      "accepted": [
+        "c"
+      ],
+      "options": [],
+      "why": "deny that 引出否認的內容，即否認收受犯罪集團的錢。",
+      "tip": "deny + that 子句，或 deny doing；本題找 that。",
+      "guess": "先利用句子中的搭配或文法線索排除不合適選項：deny + that 子句，或 deny doing；本題找 that。"
+    },
+    {
+      "id": "5c-5",
+      "part": "c",
+      "number": 5,
+      "prompt": "At the end of a quotation, remember to put in parentheses…",
+      "answer": "h",
+      "accepted": [
+        "h"
+      ],
+      "options": [],
+      "why": "parentheses 是括號；作者、年份、頁碼的例子正好放在括號裡。",
+      "tip": "不用懂整句也可看 (Brown 1996:76) 的標點形狀。",
+      "guess": "先利用句子中的搭配或文法線索排除不合適選項：不用懂整句也可看 (Brown 1996:76) 的標點形狀。"
+    },
+    {
+      "id": "5c-6",
+      "part": "c",
+      "number": 6,
+      "prompt": "Because the universe is so vast,…",
+      "answer": "l",
+      "accepted": [
+        "l"
+      ],
+      "options": [],
+      "why": "vast 表示廣大，宇宙太大所以難以到其他星系，因果合理。",
+      "tip": "Because 前半句給原因；universe 和 galaxies 是同一主題。",
+      "guess": "先利用句子中的搭配或文法線索排除不合適選項：Because 前半句給原因；universe 和 galaxies 是同一主題。"
+    },
+    {
+      "id": "5c-7",
+      "part": "c",
+      "number": 7,
+      "prompt": "The measurements taken by researchers must be accurate…",
+      "answer": "a",
+      "accepted": [
+        "a"
+      ],
+      "options": [],
+      "why": "測量必須準確，否則結論無用；otherwise 表示不滿足前述條件的後果。",
+      "tip": "must… otherwise… 是要求與後果的組合。",
+      "guess": "先利用句子中的搭配或文法線索排除不合適選項：must… otherwise… 是要求與後果的組合。"
+    },
+    {
+      "id": "5c-8",
+      "part": "c",
+      "number": 8,
+      "prompt": "Religion has many aspects, one of which is to provide a code…",
+      "answer": "b",
+      "accepted": [
+        "b"
+      ],
+      "options": [],
+      "why": "a code of conduct 是行為準則，後面 behave 進一步說明。",
+      "tip": "把 code of conduct 當固定片語。",
+      "guess": "先利用句子中的搭配或文法線索排除不合適選項：把 code of conduct 當固定片語。"
+    },
+    {
+      "id": "5c-9",
+      "part": "c",
+      "number": 9,
+      "prompt": "Although many elderly people retain…",
+      "answer": "i",
+      "accepted": [
+        "i"
+      ],
+      "options": [],
+      "why": "retain 是保留；保留童年清晰記憶卻忘記近期事件，符合 Although 的讓步對比。e 不能完整接在 retain 後面。",
+      "tip": "retain + 名詞受詞；Although 提示 childhood 與 recent events 的對照。",
+      "guess": "不懂 retain 時，先用 elderly、childhood、forget、memories 這組同主題字配對；別把 Although 子句接成不完整句。"
+    },
+    {
+      "id": "5c-10",
+      "part": "c",
+      "number": 10,
+      "prompt": "At university, it is best to use a formal, impersonal style…",
+      "answer": "j",
+      "accepted": [
+        "j"
+      ],
+      "options": [],
+      "why": "正式、非個人化的文體適用於學術寫作，避免縮寫也是同一要求。",
+      "tip": "formal style 與 writing、avoid contractions 一起記。",
+      "guess": "先利用句子中的搭配或文法線索排除不合適選項：formal style 與 writing、avoid contractions 一起記。"
+    },
+    {
+      "id": "5c-11",
+      "part": "c",
+      "number": 11,
+      "prompt": "Some clothes can be made from synthetic…",
+      "answer": "k",
+      "accepted": [
+        "k"
+      ],
+      "options": [],
+      "why": "synthetic 是人造的，修飾 materials；nylon 與天然棉形成對照。",
+      "tip": "形容詞後找名詞，並用 nylon／cotton 的例子判斷。",
+      "guess": "先利用句子中的搭配或文法線索排除不合適選項：形容詞後找名詞，並用 nylon／cotton 的例子判斷。"
+    },
+    {
+      "id": "5c-12",
+      "part": "c",
+      "number": 12,
+      "prompt": "Inside the hydrogen atom, there is one electron…",
+      "answer": "d",
+      "accepted": [
+        "d"
+      ],
+      "options": [],
+      "why": "依本題的簡化原子模型，electron 後接 moving around the proton 描述其運動。",
+      "tip": "electron 與 proton 是同一主題；moving 短語可修飾前面的名詞。",
+      "guess": "先利用句子中的搭配或文法線索排除不合適選項：electron 與 proton 是同一主題；moving 短語可修飾前面的名詞。"
+    },
+    {
+      "id": "5d-1",
+      "part": "d",
+      "number": 1,
+      "prompt": "Those who [support] military service claim that it promotes discipline, while opponents argue that such service disrupts young people's education.",
+      "answer": "advocate",
+      "accepted": [
+        "advocate"
+      ],
+      "options": [],
+      "why": "advocate military service 是支持或提倡兵役。insist 通常接 on 或 that，不能直接替換這裡的 support。",
+      "tip": "advocate + 名詞／doing；insist on + 名詞／doing。",
+      "guess": "看看 support 後面直接跟 military service；需要可直接接受詞的動詞，insist 的句型先排除。"
+    },
+    {
+      "id": "5d-2",
+      "part": "d",
+      "number": 2,
+      "prompt": "Most metals [shrink] as they become cooler.",
+      "answer": "contract",
+      "accepted": [
+        "contract"
+      ],
+      "options": [],
+      "why": "contract 作動詞是收縮，與 shrink 同義；subtle 是微妙的，屬形容詞。",
+      "tip": "替換前先對詞性：metals 後面需要動詞。",
+      "guess": "不懂 contract 的收縮義，也可先排除形容詞 subtle、tiny、preliminary；cooler 提示體積縮小。"
+    },
+    {
+      "id": "5d-3",
+      "part": "d",
+      "number": 3,
+      "prompt": "Although not all the votes have been counted, [initial] results suggest that the President has won the election.",
+      "answer": "preliminary",
+      "accepted": [
+        "preliminary"
+      ],
+      "options": [],
+      "why": "initial results 是初步結果，preliminary 同樣表示正式結果前的初步階段。",
+      "tip": "initial／preliminary 都可修飾 results、findings。",
+      "guess": "先利用句子中的搭配或文法線索排除不合適選項：initial／preliminary 都可修飾 results、findings。"
+    },
+    {
+      "id": "5d-4",
+      "part": "d",
+      "number": 4,
+      "prompt": "In spite of a massive advertising campaign, only a [very small] proportion of consumers made a permanent change in their buying habits.",
+      "answer": "tiny",
+      "accepted": [
+        "tiny"
+      ],
+      "options": [],
+      "why": "tiny 表示非常小，直接替換 very small，修飾 proportion。",
+      "tip": "把 tiny 記成 very small，而不只是 small。",
+      "guess": "先利用句子中的搭配或文法線索排除不合適選項：把 tiny 記成 very small，而不只是 small。"
+    },
+    {
+      "id": "5d-5",
+      "part": "d",
+      "number": 5,
+      "prompt": "If you look at this second [chart], you can see that unemployment has been in decline for the past six years.",
+      "answer": "graph",
+      "accepted": [
+        "graph"
+      ],
+      "options": [],
+      "why": "graph 是圖表，可顯示失業率隨時間的變化，符合此處 chart。",
+      "tip": "時間變化、上升下降常出現在 graph 的語境。",
+      "guess": "先利用句子中的搭配或文法線索排除不合適選項：時間變化、上升下降常出現在 graph 的語境。"
+    },
+    {
+      "id": "5d-6",
+      "part": "d",
+      "number": 6,
+      "prompt": "Although the factory had to be closed, all the employees were [relocated] to another factory belonging to the same company.",
+      "answer": "transferred",
+      "accepted": [
+        "transferred"
+      ],
+      "options": [],
+      "why": "工人被調到另一工廠，transfer 的意思對，但 were 後須用過去分詞 transferred 形成被動。",
+      "tip": "were + 過去分詞；transfer → transferred，字尾雙寫 r 再加 ed。",
+      "guess": "不用懂 relocated，were 和 to another factory 已提示「被調往」；最少先把動詞改成被動形式。"
+    },
+    {
+      "id": "5d-7",
+      "part": "d",
+      "number": 7,
+      "prompt": "Some organisations have a dress code which [lays down] what their employees should wear.",
+      "answer": "dictates",
+      "accepted": [
+        "dictates"
+      ],
+      "options": [],
+      "why": "dictate 是規定，語意正確；which 指單數 dress code，現在式要用 dictates。",
+      "tip": "找關係代名詞 which 的先行詞；a dress code dictates。",
+      "guess": "直接把 which 換回 the dress code 讀一次；單數主詞的現在式動詞加 s。"
+    },
+    {
+      "id": "5d-8",
+      "part": "d",
+      "number": 8,
+      "prompt": "Although the two cases seemed to be identical, one lawyer showed that there were some [slight] differences between them.",
+      "answer": "subtle",
+      "accepted": [
+        "subtle"
+      ],
+      "options": [],
+      "why": "subtle differences 指細微、不易察覺的差異，對應 slight；contract 是動詞或名詞，不合此處。",
+      "tip": "some ____ differences：空格需要形容詞。",
+      "guess": "先排除詞性不合的 contract；tiny 也有小的意思，但本題詞庫已用在 very small，剩下 subtle 更合適。"
+    },
+    {
+      "id": "5d-9",
+      "part": "d",
+      "number": 9,
+      "prompt": "One of the many effects of the hole in the ozone layer is that increased radiation will [delay] the growth of plants and lead to food shortages.",
+      "answer": "retard",
+      "accepted": [
+        "retard"
+      ],
+      "options": [],
+      "why": "retard 作及物動詞表示使進展減慢，這裡是延緩植物生長。",
+      "tip": "will 後用原形 retard；retard the growth 是延緩生長。",
+      "guess": "先利用句子中的搭配或文法線索排除不合適選項：will 後用原形 retard；retard the growth 是延緩生長。"
+    },
+    {
+      "id": "5d-10",
+      "part": "d",
+      "number": 10,
+      "prompt": "Water is a [combination] of hydrogen and oxygen.",
+      "answer": "compound",
+      "accepted": [
+        "compound"
+      ],
+      "options": [],
+      "why": "compound 是化合物，水由氫和氧化合而成，比一般 combination 更精確。",
+      "tip": "a 後需要單數名詞；化學語境用 compound。",
+      "guess": "先利用句子中的搭配或文法線索排除不合適選項：a 後需要單數名詞；化學語境用 compound。"
+    },
+    {
+      "id": "5d-11",
+      "part": "d",
+      "number": 11,
+      "prompt": "The prisoner [said repeatedly] that he was innocent until he was released.",
+      "answer": "insisted",
+      "accepted": [
+        "insisted"
+      ],
+      "options": [],
+      "why": "insisted that 表示堅稱某件事，符合一再聲稱無罪；整句是過去事件，所以用 insisted。",
+      "tip": "insist that + 子句；was、was released 提示過去式。",
+      "guess": "先把 support 題配給 advocate，再用 that 子句猜 insist；最後跟 was 一起改過去式。"
+    },
+    {
+      "id": "5e-1",
+      "part": "e",
+      "number": 1,
+      "prompt": "As trade union membership has declined, the number of ____ and strikes has also decreased.",
+      "answer": "disputes",
+      "accepted": [
+        "disputes"
+      ],
+      "options": [
+        "arguments",
+        "disagreements",
+        "disputes"
+      ],
+      "why": "disputes 可指正式的勞資爭議；trade union 和 strikes 都指向勞工關係。",
+      "tip": "記 labour／industrial disputes，並看同一領域的字。",
+      "guess": "先利用句子中的搭配或文法線索排除不合適選項：記 labour／industrial disputes，並看同一領域的字。"
+    },
+    {
+      "id": "5e-2",
+      "part": "e",
+      "number": 2,
+      "prompt": "The role of the middle manager is not to formulate new policies but to ____ them.",
+      "answer": "execute",
+      "accepted": [
+        "execute"
+      ],
+      "options": [
+        "manage",
+        "use",
+        "execute"
+      ],
+      "why": "execute policies 是執行政策；與 formulate（制定）相對。manage 是管理，沒有精確表達落實政策。",
+      "tip": "not formulate but execute：制定與執行的角色對照。",
+      "guess": "想像上司定計劃，中層把計劃做出來；use 太泛，manage 也不是「執行」，選 execute。"
+    },
+    {
+      "id": "5e-3",
+      "part": "e",
+      "number": 3,
+      "prompt": "Engineers worked throughout the night to ____ electricity to homes whose supplies had been cut off by heavy snow.",
+      "answer": "restore",
+      "accepted": [
+        "restore"
+      ],
+      "options": [
+        "reinstate",
+        "renew",
+        "restore"
+      ],
+      "why": "restore electricity 是恢復供電。reinstate 常指恢復職位或制度，renew 常指續期。",
+      "tip": "恢復服務或供應用 restore；恢復職位用 reinstate。",
+      "guess": "被切斷的是電力供應，選與「修復後恢復」相關的 restore；renew 聯想到更新／續訂可先排除。"
+    },
+    {
+      "id": "5e-4",
+      "part": "e",
+      "number": 4,
+      "prompt": "Many athletes take extra vitamins as a/an ____ to their diet when they are preparing for competition.",
+      "answer": "supplement",
+      "accepted": [
+        "supplement"
+      ],
+      "options": [
+        "reinforcement",
+        "supplement",
+        "extension"
+      ],
+      "why": "supplement 是補充物；額外維他命補充日常飲食。",
+      "tip": "a supplement to one's diet／dietary supplement。",
+      "guess": "先利用句子中的搭配或文法線索排除不合適選項：a supplement to one's diet／dietary supplement。"
+    },
+    {
+      "id": "5e-5",
+      "part": "e",
+      "number": 5,
+      "prompt": "Police officers face many dangers, especially when they are ____ by violent criminals carrying weapons.",
+      "answer": "confronted",
+      "accepted": [
+        "confronted"
+      ],
+      "options": [
+        "confronted",
+        "met",
+        "encountered"
+      ],
+      "why": "be confronted by 指面對來勢洶洶的人或事，符合持武器罪犯帶來的危險。",
+      "tip": "confronted by／with 常搭配困難或威脅。",
+      "guess": "先利用句子中的搭配或文法線索排除不合適選項：confronted by／with 常搭配困難或威脅。"
+    },
+    {
+      "id": "5e-6",
+      "part": "e",
+      "number": 6,
+      "prompt": "The invention of printing allowed ideas to ____ much more quickly than before.",
+      "answer": "diffuse",
+      "accepted": [
+        "diffuse"
+      ],
+      "options": [
+        "scatter",
+        "diffuse",
+        "disseminate"
+      ],
+      "why": "diffuse 在此可作不及物動詞，表示思想傳播開來；disseminate 在此通常需要受詞，或改成 ideas to be disseminated。",
+      "tip": "ideas 是傳播的內容；看空格後沒有受詞，應選可不及物的 diffuse。",
+      "guess": "做句型排除：disseminate ideas 要有人去傳播 ideas；這裡已把 ideas 放前面又沒有 be，先排除 c；scatter 較像實物四散。"
+    },
+    {
+      "id": "5e-7",
+      "part": "e",
+      "number": 7,
+      "prompt": "In many cultures, it was traditionally believed that men were ____ to women, but this attitude has been changing rapidly in recent years.",
+      "answer": "superior",
+      "accepted": [
+        "superior"
+      ],
+      "options": [
+        "better",
+        "inferior",
+        "superior"
+      ],
+      "why": "題目描述過去某些文化的性別階序觀念，預期答案是 superior to（優於）。這是在理解題句所述觀念。",
+      "tip": "superior／inferior 配 to；better 配 than。",
+      "guess": "先用 to 排除 better；inferior 和 superior 都合文法，仍須靠題意，單靠句型無法保證猜中。"
+    },
+    {
+      "id": "5e-8",
+      "part": "e",
+      "number": 8,
+      "prompt": "In the early years, facilities for tourists were rather ____, but now they are highly developed.",
+      "answer": "rudimentary",
+      "accepted": [
+        "rudimentary"
+      ],
+      "options": [
+        "crude",
+        "rudimentary",
+        "uncomplicated"
+      ],
+      "why": "rudimentary 指初步、簡陋而未充分發展，與 highly developed 對照。uncomplicated 只是不複雜，並不等於未發展。",
+      "tip": "early years + but now developed → rudimentary。",
+      "guess": "用反義猜：現在「高度發展」，以前應是「基礎階段」；crude 也近義，但 rudimentary 對設施的發展程度更精準。"
+    },
+    {
+      "id": "5e-9",
+      "part": "e",
+      "number": 9,
+      "prompt": "Increasingly, post-graduate students are asked to become teaching assistants in order to ____ undergraduates.",
+      "answer": "instruct",
+      "accepted": [
+        "instruct"
+      ],
+      "options": [
+        "instruct",
+        "drill",
+        "inform"
+      ],
+      "why": "instruct 是教導，符合 teaching assistants 的工作；inform 是告知資訊，常接 inform someone of／about something。",
+      "tip": "teaching assistants → instruct students；inform 偏向通知。",
+      "guess": "不用懂所有選項，從 teaching 猜同義的 instruct；drill 偏反覆操練，inform 只是告知。"
+    },
+    {
+      "id": "5e-10",
+      "part": "e",
+      "number": 10,
+      "prompt": "Cigarette packets on sale are required to carry a ____ clearly stating the dangers of smoking.",
+      "answer": "label",
+      "accepted": [
+        "label"
+      ],
+      "options": [
+        "label",
+        "message",
+        "tag"
+      ],
+      "why": "label 是包裝上標示資訊的標籤，符合煙盒上的警示標示。",
+      "tip": "包裝上貼印的文字通常叫 label；tag 常是吊牌。",
+      "guess": "先利用句子中的搭配或文法線索排除不合適選項：包裝上貼印的文字通常叫 label；tag 常是吊牌。"
+    },
+    {
+      "id": "5e-11",
+      "part": "e",
+      "number": 11,
+      "prompt": "A defence lawyer has a duty to try to establish the innocence of his/her ____.",
+      "answer": "client",
+      "accepted": [
+        "client"
+      ],
+      "options": [
+        "patient",
+        "customer",
+        "client"
+      ],
+      "why": "律師的委託人叫 client；patient 是病人，customer 常指商店顧客。",
+      "tip": "按專業角色配對：lawyer–client；doctor–patient；shop–customer。",
+      "guess": "先利用句子中的搭配或文法線索排除不合適選項：按專業角色配對：lawyer–client；doctor–patient；shop–customer。"
+    },
+    {
+      "id": "5e-12",
+      "part": "e",
+      "number": 12,
+      "prompt": "You can buy goods on the Internet with a credit card, but there is a danger of ____ if someone else obtains the number.",
+      "answer": "fraud",
+      "accepted": [
+        "fraud"
+      ],
+      "options": [
+        "corruption",
+        "fraud",
+        "embezzlement"
+      ],
+      "why": "fraud 是詐欺，符合盜用信用卡號；corruption 是貪腐，embezzlement 是侵吞受託財物。",
+      "tip": "credit card fraud 整組記。",
+      "guess": "先利用句子中的搭配或文法線索排除不合適選項：credit card fraud 整組記。"
+    },
+    {
+      "id": "5f-1",
+      "part": "f",
+      "number": 1,
+      "prompt": "Most academic journals are published ____, perhaps every month or every quarter.",
+      "answer": "at regular intervals",
+      "accepted": [
+        "at regular intervals"
+      ],
+      "options": [],
+      "why": "每月或每季表示定期出版，at regular intervals 是固定搭配。an 也不能放在複數 intervals 前。",
+      "tip": "at regular intervals＝每隔固定時間。",
+      "guess": "看到 every month／quarter 就猜「定期」；詞庫只有 at regular 能與 intervals 自然組合，an + 複數也可先排除。"
+    },
+    {
+      "id": "5f-2",
+      "part": "f",
+      "number": 2,
+      "prompt": "While it is probably true they are not capable of ____, most animals appear to experience a range of emotions.",
+      "answer": "abstract thought",
+      "accepted": [
+        "abstract thought"
+      ],
+      "options": [],
+      "why": "abstract thought 是抽象思考，與後半句情緒形成認知能力的對照。research concern 不是這裡的能力。",
+      "tip": "capable of + 名詞／doing；abstract thought＝抽象思維。",
+      "guess": "看到 animals、emotions，選心理能力；thought 比研究機構或禁令等詞更吻合，abstract 又能修飾 thought。"
+    },
+    {
+      "id": "5f-3",
+      "part": "f",
+      "number": 3,
+      "prompt": "There is a tradition that a falling apple helped Newton develop his theory about the ____.",
+      "answer": "force of gravity",
+      "accepted": [
+        "force of gravity"
+      ],
+      "options": [],
+      "why": "蘋果落下與牛頓提示重力，force of gravity 是重力。",
+      "tip": "Newton／falling apple → gravity；force of + 力的來源。",
+      "guess": "先利用句子中的搭配或文法線索排除不合適選項：Newton／falling apple → gravity；force of + 力的來源。"
+    },
+    {
+      "id": "5f-4",
+      "part": "f",
+      "number": 4,
+      "prompt": "In the 1970's, the price of oil increased dramatically, causing an international economic ____.",
+      "answer": "crisis of confidence",
+      "accepted": [
+        "crisis of confidence"
+      ],
+      "options": [],
+      "why": "crisis of confidence 是信心危機；題目用它描述油價大升帶來的經濟信心問題。",
+      "tip": "crisis of confidence 整組記；前面 economic 修飾這場危機。",
+      "guess": "先利用句子中的搭配或文法線索排除不合適選項：crisis of confidence 整組記；前面 economic 修飾這場危機。"
+    },
+    {
+      "id": "5f-5",
+      "part": "f",
+      "number": 5,
+      "prompt": "Most people accept that fighting against terrorism is a ____ of any government.",
+      "answer": "legitimate concern",
+      "accepted": [
+        "legitimate concern"
+      ],
+      "options": [],
+      "why": "legitimate concern 是合理、正當的關注事項；政府打擊恐怖主義是其應關注的事。",
+      "tip": "a + 形容詞 + 名詞；legitimate concern＝正當關切。",
+      "guess": "a 後不能自然接 at 這個介系詞；從名詞 concern（關心的事）猜起，再配能修飾它的 legitimate。"
+    },
+    {
+      "id": "5f-6",
+      "part": "f",
+      "number": 6,
+      "prompt": "Because of the danger of an explosion, everyone who was ____ of 500 metres of the bomb was evacuated.",
+      "answer": "within a radius",
+      "accepted": [
+        "within a radius"
+      ],
+      "options": [],
+      "why": "within a radius of 500 metres 表示半徑 500 米範圍內。err on 是動詞片語，不能放在 was 後表達位置。",
+      "tip": "within a radius of + 距離。",
+      "guess": "看到 500 metres 就找距離詞 radius；表示範圍要用 within a，而不是 err on。"
+    },
+    {
+      "id": "5f-7",
+      "part": "f",
+      "number": 7,
+      "prompt": "Before publishing the results of new research, it is better to ____ and recheck the results.",
+      "answer": "err on the side of caution",
+      "accepted": [
+        "err on the side of caution"
+      ],
+      "options": [],
+      "why": "err on the side of caution 表示寧可謹慎一點，符合發表研究前重新核對。abstract 不能組成這個片語。",
+      "tip": "整組記 err on the side of caution；err 是犯錯，這裡是寧可偏保守。",
+      "guess": "caution 和 recheck 都指小心；詞庫的 err on 恰好能接 the side of caution，先用拼接法配完整片語。"
+    },
+    {
+      "id": "5f-8",
+      "part": "f",
+      "number": 8,
+      "prompt": "On this graph, where the two ____ we find the ideal balance.",
+      "answer": "lines intersect",
+      "accepted": [
+        "lines intersect"
+      ],
+      "options": [],
+      "why": "lines intersect 表示線相交；圖上兩線交點可代表理想平衡。",
+      "tip": "the two lines 是複數主詞，intersect 用原形現在式。",
+      "guess": "先利用句子中的搭配或文法線索排除不合適選項：the two lines 是複數主詞，intersect 用原形現在式。"
+    },
+    {
+      "id": "5f-9",
+      "part": "f",
+      "number": 9,
+      "prompt": "Following the rise in violence, the government ____ on the private ownership of guns.",
+      "answer": "imposed a ban",
+      "accepted": [
+        "imposed a ban"
+      ],
+      "options": [],
+      "why": "impose a ban on 是對某事實施禁令，符合限制私人擁槍。",
+      "tip": "impose a ban on + 名詞／doing。",
+      "guess": "先利用句子中的搭配或文法線索排除不合適選項：impose a ban on + 名詞／doing。"
+    },
+    {
+      "id": "5f-10",
+      "part": "f",
+      "number": 10,
+      "prompt": "Because of the work of ____, there is increasing hope that effective treatments for AIDS will soon be available.",
+      "answer": "research institutes",
+      "accepted": [
+        "research institutes"
+      ],
+      "options": [],
+      "why": "research institutes 是研究機構，能研究治療方法；perpetrate 是犯下壞事，不能這樣修飾 institutes。",
+      "tip": "research 可作名詞修飾 institutes；work of 指做研究的機構。",
+      "guess": "看到 treatments 就找醫學研究；把 research 和 institutes 配一起，perpetrated 留給 crimes。"
+    },
+    {
+      "id": "5f-11",
+      "part": "f",
+      "number": 11,
+      "prompt": "He ____ which were so terrible that a massive manhunt was launched by the police to find him.",
+      "answer": "perpetrated crimes",
+      "accepted": [
+        "perpetrated crimes"
+      ],
+      "options": [],
+      "why": "perpetrated crimes 是犯下罪行；後面 were 和 which 指複數罪行，過去式也配合 was launched。",
+      "tip": "perpetrate crimes＝犯下罪行；which were 要有複數先行詞 crimes。",
+      "guess": "police、manhunt、terrible 都提示犯罪；先選 crimes（複數），再配表示做壞事的 perpetrated，並跟 was 對上過去式。"
+    }
+  ],
+  "banks": {
+    "a": [
+      [
+        "aid",
+        "biology",
+        "edit",
+        "enlighten",
+        "homogeneous",
+        "overlap",
+        "stress",
+        "symptom",
+        "trait",
+        "trivial",
+        "version",
+        "x-rays"
+      ]
+    ],
+    "d": [
+      [
+        "advocate",
+        "compound",
+        "contract",
+        "dictate",
+        "graph",
+        "insist",
+        "preliminary",
+        "retard",
+        "subtle",
+        "tiny",
+        "transfer"
+      ]
+    ],
+    "f": [
+      [
+        "force of",
+        "abstract",
+        "err on",
+        "at regular",
+        "imposed",
+        "within a",
+        "lines",
+        "crisis of",
+        "research",
+        "legitimate",
+        "perpetrated"
+      ],
+      [
+        "a ban",
+        "crimes",
+        "intersect",
+        "concern",
+        "gravity",
+        "institutes",
+        "thought",
+        "intervals",
+        "radius",
+        "confidence",
+        "the side of caution"
+      ]
+    ]
+  },
+  "endings": {
+    "a": "otherwise the conclusions they come to will be useless.",
+    "b": "of conduct to show people how they should behave.",
+    "c": "that he had accepted money from any criminal group.",
+    "d": "moving around the proton at the centre.",
+    "e": "from the government to pay for costs such as rent, food and books.",
+    "f": "additional safety features.",
+    "g": "are disappearing to be replaced by part-time temporary employment.",
+    "h": "the author's name, the date and the page number: (Brown 1996:76).",
+    "i": "clear memories of their childhood, they may completely forget recent events.",
+    "j": "in your writing, and to avoid contractions such as \"isn't\" and \"doesn't\".",
+    "k": "materials such as nylon as well as natural materials such as cotton.",
+    "l": "it is unlikely that man will be able to travel to other galaxies."
+  },
+  "notes": "每題 1 分，共 70 題。名詞複數與動詞變形計入答案要求，原形不一定可直接使用。B、E 按原書較適合／最佳詞計分；例如 5b-1 soak up 也可表示吸收，但本題科學敘述選 absorb。C 題已修正 5c-12 的 able travel 為 able to travel。"
+}

@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>期中對比與 Confucius 小測 · 英文練習室</title>
+<link rel="stylesheet" href="tablet.css?v=514a04f2">
+<style>
+body{margin:0;font:16px/1.75 system-ui,"Microsoft JhengHei","PingFang TC",sans-serif}
+header.page,main{max-width:980px;margin:0 auto;padding:28px 22px}
+header.page h1{margin:.2em 0 .3em;font-size:clamp(26px,4vw,36px)}
+.top-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}
+.toc{display:flex;flex-wrap:nowrap;overflow-x:auto;gap:12px;margin:0 -22px 30px;position:sticky;top:0;z-index:5;padding:10px 22px 14px;background:var(--bg)}
+.toc .btn{padding:6px 16px;min-height:40px;white-space:nowrap;flex:none}
+.rd-block{border-radius:var(--r-lg);box-shadow:var(--raise-md);padding:20px 24px;margin:26px 0;scroll-margin-top:90px}
+.rd-block h3{margin:0 0 12px;font-size:clamp(20px,2.8vw,26px)}
+.rd-block h4{margin:28px 0 6px;color:var(--accent-ink)}
+.meta,.hint,.fnote{color:var(--muted)}
+.hint{margin:0 0 8px}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border-bottom:1px solid #4A4A4A;padding:8px 10px;text-align:left;vertical-align:top}
+tbody th{white-space:nowrap;color:var(--accent-ink)}
+td.pos{color:var(--muted);white-space:nowrap}
+td.ctx{color:var(--muted)}
+body.hide-zh td.zh{color:transparent;text-shadow:none;border-radius:8px;box-shadow:var(--well);cursor:pointer}
+body.hide-zh td.zh:hover{color:var(--ink)}
+.vocab-tools{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;margin:0 0 12px}
+.vocab-tools label{display:flex;align-items:center;gap:8px;cursor:pointer;min-height:40px}
+input.search,input.blank{font:inherit;padding:2px 10px;border-radius:10px;border:0;box-shadow:var(--well);background:var(--bg);color:var(--ink)}
+input.search{width:14em;padding:6px 12px}
+input.blank{width:11em;max-width:60vw}
+.cq .check{padding:2px 14px;min-height:34px;font-size:14px;margin-left:6px}
+.bankline{border-radius:var(--r-sm);box-shadow:var(--well);padding:10px 14px;margin:8px 0}
+.cq-list{padding-left:1.9em}
+.cq{margin:14px 0;padding:6px 10px;border-radius:12px}
+.cq p{margin:.2em 0}
+.cq.wrong{border-left:5px solid var(--err)}
+.cq.right{border-left:5px solid var(--accent)}
+.opts{display:flex;flex-wrap:wrap;gap:6px 22px}
+.opts label{cursor:pointer;min-height:36px;display:flex;align-items:center;gap:6px}
+.gap{letter-spacing:1px;color:var(--accent-ink)}
+strong.bold{color:var(--accent-ink)}
+.repl{color:var(--muted)}
+.why{color:var(--muted);font-size:15px}
+.rd-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:24px}
+.btn{font:inherit;padding:8px 20px;min-height:44px;border-radius:var(--r-sm);cursor:pointer}
+.rd-score{font-weight:700;color:var(--accent-ink)}
+.set-head h3{margin-bottom:0}
+.timerbar{display:flex;flex-wrap:wrap;align-items:center;gap:16px;margin:12px 0 4px;position:sticky;top:66px;z-index:4;background:var(--bg);padding:6px 0}
+.clock{font:700 26px/1 ui-monospace,Consolas,monospace;padding:8px 16px;border-radius:var(--r-sm);box-shadow:var(--well);color:var(--accent-ink)}
+.clock.low{color:var(--err)}
+.analysis ol>li,.analysis ul>li{margin:6px 0}
+.analysis ul ul{margin:4px 0}
+.callout{border-radius:var(--r-sm);box-shadow:var(--well);padding:12px 16px;margin:14px 0}
+span.star{color:#FFD166}
+.dl-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin:14px 0}
+.dl-card{border-radius:var(--r-sm);box-shadow:var(--well);padding:14px 18px}
+.dl-card h4{margin:0 0 4px}
+.dl-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.dl-links .btn{text-decoration:none;display:inline-flex;align-items:center}
+.graded{margin-top:14px;padding-top:12px;border-top:1px solid var(--line,#ccc)}
+.graded p{margin:.2em 0}
+.graded-score{color:var(--accent-ink)}
+.mgroup{margin:22px 0 30px}
+.mgroup h4 .meta{font-weight:400;margin-left:4px}
+.mcols{display:grid;grid-template-columns:minmax(220px,1fr) minmax(0,2fr);gap:14px 28px;align-items:start}
+.mwords,.mdefs{list-style:none;margin:0;padding:0}
+.mrow{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:5px 10px;margin:4px 0;border-radius:8px;border-left:4px solid transparent}
+.mrow.right{border-left-color:#2E7D32}
+.mrow.wrong{border-left-color:var(--err);background:rgba(200,40,40,.07)}
+.mpick{display:flex;align-items:center;gap:8px}
+.match-select{min-width:4.2em;min-height:40px;font:inherit}
+.mkey{color:var(--err);font-weight:700}
+.mdefs li{display:flex;gap:10px;margin:7px 0;line-height:1.5}
+.ml{flex:none;width:1.6em;color:var(--accent-ink)}
+@media (max-width:760px){.mcols{grid-template-columns:1fr}}
+@media print{.toc,.timerbar,.rd-actions,.vocab-tools{display:none}.why{display:block!important}}
+</style>
+<link rel="stylesheet" href="book.css?v=c1dc5ece"><link rel="stylesheet" href="site.css?v=d92867d2">
+</head>
+<body>
+<header class="page">
+<div class="eyebrow">ENGLISH WORKBOOK / MIDTERM REVIEW · CONFUCIUS QUIZ</div>
+<h1>期中對比與 Confucius 模擬卷</h1>
+<p>先看期中考怎麼出：每題來自哪個單元或文章、老師的出卷習慣、你錯的題型。再用同樣的題型準備 Confucius 單字小測：預測 40 字、原文片語 47 個、你自己畫的 26 個字詞，分題型練習 40 題、片語練習 30 題，加上兩份可下載手寫的模擬卷 PDF。練習作答存在這台電腦的瀏覽器。</p>
+<nav class="top-links" aria-label="其他頁面"><a href="final.html">← 期末考範圍</a><a href="readings-confucius.html">Confucius 文章摘要</a><a href="sources/Confucius-made-me-do-it.pdf" target="_blank" rel="noopener">原文 PDF</a><a href="index.html">英文練習室</a></nav>
+</header>
+<main>
+<nav class="toc" aria-label="本頁段落"><a class="btn" href="#midterm">期中對比</a><a class="btn" href="#guide">小測說明</a><a class="btn" href="#vocab">單字與片語</a><a class="btn" href="#practice">分題型練習</a><a class="btn" href="#phrase">片語練習</a><a class="btn" href="#match">單字配對</a><a class="btn" href="#mocks">模擬卷 PDF</a></nav>
+
+<section class="rd-block analysis" id="midterm">
+<h3>期中考對比：老師怎麼出卷</h3>
+<p>Fall 2026 期中考你拿 90 分，錯 5 題。50 題全都對得到來源：41 題是 CYV 課本 Unit 1–5 的原句，9 題出自兩篇指定文章。</p>
+
+<h4>來源對照</h4>
+<div class="tbl"><table>
+<thead><tr><th>卷面</th><th>對應課本題型</th><th>課本題（單元）</th><th>文章題</th></tr></thead>
+<tbody>
+<tr><th>Part A 選字（1–14）</th><td>各單元 b 部分（二選一，粗體字選一個）</td><td>3–11（Unit 1／2／4／5）</td><td>1, 2, 12, 13, 14</td></tr>
+<tr><th>Part B 字庫填空（15–25）</th><td>a 部分（字庫填空）</td><td>17–25（Unit 1／2／3／5）</td><td>15, 16</td></tr>
+<tr><th>Part C 三選一（26–40）</th><td>e 部分（a／b／c 三選一）</td><td>全部（Unit 1–5）</td><td>沒有</td></tr>
+<tr><th>Part D 替換（41–50）</th><td>d 部分（替換粗體字）</td><td>41, 44–50</td><td>42, 43</td></tr>
+</tbody></table></div>
+<ul>
+<li><strong>各單元題數：</strong>Unit 1 有 9 題、Unit 2 有 10 題、Unit 3 有 9 題、Unit 4 有 6 題、Unit 5 有 7 題，另外 9 題出自文章。</li>
+<li><strong>沒考的部分：</strong>課本的 c（句子配對）和 f（片語搭配）一題都沒出。</li>
+<li><strong>文章來源：</strong>
+<ul>
+<li>Amy Tan〈Mother Tongue〉：<span lang="en">evoke、wrought、belies、wince、soundness、empirical、portfolio</span>。</li>
+<li>另一篇寫媽媽口音、「snake is snack」的學生散文：<span lang="en">glaring、failed</span>。</li>
+</ul></li>
+</ul>
+
+<h4>老師出卷的思路</h4>
+<ol>
+<li><strong>課本句子直接搬，換字不換句。</strong>課本題幾乎一字不改，每個 Part 剛好對應一種課本題型。把 Unit 1–5 的 a、b、d、e 四部分做熟，就拿得到 82% 的分數。</li>
+<li><strong>文章題考的是長得像的字。</strong>選項像 <span lang="en">glaring／blaring、evoke／invoke、wrought／brought、belies／betrays、failed／fooled</span>，都是拼法或發音相近、意思不同的字。老師挑的是文章裡比較文學性、比較細的字，不是一般學術單字。</li>
+<li><strong>文章題和課本題混在一起出。</strong>文章句子放在 Part A、B 開頭，也夾在 Part D 中間。42 題的 empirical 在文章和課本 2e-14 都有出現，算兩邊重疊的字。</li>
+<li><strong>有幾題刻意改了一點，專門抓死背的人：</strong>
+<ul>
+<li>17 題：課本挖空的是 similar，考卷改挖 identical。</li>
+<li>24 題：課本答案是 version，考卷改考同一句裡的 defendant。</li>
+<li>27 題：課本原句是「had been a deliberate attempt」，考卷改成「no deliberate attempt」，答案還是 revealed。</li>
+</ul></li>
+<li><strong>字庫沒有多給的字。</strong>Part B 是 11 個字配 11 格，Part D 是 10 個字配 10 格，刪去法很有用。真正的難點在字形變化。</li>
+<li><strong>大量重複去年的考題。</strong>跟 Fall 2025 期中考比對，有 12 題課本題完全一樣（<span lang="en">secure、acquire、implement、consists of、distinct、restore、revealed、motive、credible、dictates、conduct、consume</span>）。文章字 wrought、belies、empirical、glaring 去年也考過。</li>
+</ol>
+
+<h4>你錯的 5 題都是同一種問題</h4>
+<ul>
+<li>字形變化（3 題）：
+<ul>
+<li>15 題寫成 winced，但原句是現在式 when I say，應該是 wince。</li>
+<li>19 題 criterion 要改成複數 criteria。</li>
+<li>20 題 conceive 要改成被動的 conceived。</li>
+</ul></li>
+<li>搭配詞（2 題）：
+<ul>
+<li>29 題 be <strong lang="en">attributed to</strong>（歸因於）。</li>
+<li>30 題 <strong lang="en">eliminated</strong> them from the investigation（排除嫌疑）；exterminate 是「消滅、滅絕」。</li>
+</ul></li>
+</ul>
+
+<h4>用在期末考</h4>
+<div class="callout">
+<ul>
+<li>把 Unit 6–11 的 a、b、d、e 部分刷熟，c 和 f 先放後面。</li>
+<li>把 Confucius 文章裡偏文學性的字挑出來，每個字配一個長得像的字一起記。</li>
+<li>每做一題都順手確認單複數、時態、主被動，這是期中唯一丟分的地方。</li>
+</ul>
+</div>
+</section>
+
+<section class="rd-block" id="guide">
+<h3>Confucius 閱讀小測說明</h3>
+<p>小測只考 Shaun O’Dwyer〈<span lang="en">For East Asian students, ‘Confucius made me do it’ is no excuse</span>〉（The Japan Times, 2017）。Zaria 老師的通知：下週考文章裡的 40 個字，第一節一上課就考，遲到會少時間。老師沒公布是哪 40 個字，但之前請每人交 10 個覺得有趣或困難的字，所以清單很可能從全班交的字整理出來。</p><p>所有題目要你填或選的答案，都是文章出現過的字或片語。只有兩種文字不在文章裡：Part A、C 的錯誤選項（干擾字），以及 Part D 的粗體字（用普通英文寫，讓你換回文章原字）。</p>
+<div class="tbl"><table>
+<thead><tr><th>卷面</th><th>題型</th><th>期中考的例子</th><th>這裡怎麼考</th></tr></thead>
+<tbody>
+<tr><th>Part A</th><td>二選一（粗體字挑一個）</td><td lang="en">glaring / blaring、evoke / invoke</td><td>拼法或發音相近的字，例如 allusion / illusion、weather / whether</td></tr>
+<tr><th>Part B</th><td>字庫填空，需要變化字形</td><td lang="en">wince、soundness、criteria</td><td>字庫字數等於空格數，重點在時態、單複數、分詞</td></tr>
+<tr><th>Part C</th><td>a／b／c 三選一</td><td lang="en">maximum、motive、attributed to</td><td>三個意思相近的字，選放進句子最貼切的一個（看搭配和精確意思），例如 <span lang="en">acquired / obtained / earned a taste for</span></td></tr>
+<tr><th>Part D</th><td>用字庫的字替換粗體字</td><td lang="en">empirical → actual</td><td>文章的難字換成簡單同義字，常要改詞性</td></tr>
+</tbody></table></div>
+<p>兩份模擬卷各 25 題、每題 4 分，配分比例照期中（A 28、B 20、C 32、D 20），約 20 分鐘寫完。模擬卷做成 A4 PDF，下載到 iPad 用手寫作答，寫完再開答案 PDF 對答案。</p>
+<h4>建議順序</h4>
+<ol>
+<li>先看單字與片語表：40 字的「詞形變化」和「易混字」兩欄最重要，片語表要記介系詞。可以勾「遮住中文」自我測驗。</li>
+<li>做分題型練習和片語練習：選擇題選了就會顯示答案和解析，填空題打完按「對答案」或 Enter。最後可以按「交卷批改」看總分。</li>
+<li>下載模擬卷一、二的 PDF，在 iPad 上計時 20 分鐘手寫作答，寫完再開答案 PDF 對答案。</li>
+</ol>
+<p class="fnote">老師期中的陷阱這裡也照放：同一句換一個字挖空、字庫字要改形、重複考過的句子再考一次。所以模擬卷會出現練習題用過的句子，但空格位置不同。填空題對答案時不分大小寫。</p>
+</section>
+
+<section class="rd-block" id="vocab">
+<h3>單字與片語表</h3>
+<p class="hint">全部取自文章原文，照文章出現的順序排。可以勾「遮住中文」自我測驗，或用搜尋框找字。</p>
+<div class="vocab-tools"><label><input type="checkbox" id="hide-zh"> 遮住中文（滑過顯示）</label><input type="search" class="search" id="vocab-filter" placeholder="搜尋單字、片語或中文" aria-label="搜尋單字與片語表"></div>
+
+<h4>一、預測 40 字</h4>
+<p class="hint">標 <span class="star">★</span> 的是你自己交的 10 個字。「詞形變化」是 Part B、D 改字形時要用的形式，「易混字」是 Part A 可能拿來當陷阱的字（不在文章裡）。</p>
+<div class="tbl"><table>
+<thead><tr><th>單字</th><th>詞性</th><th>中文</th><th>詞形變化</th><th>原文搭配</th><th>易混字</th></tr></thead>
+<tbody id="vocab-main"></tbody>
+</table></div>
+
+<h4>二、備選字（18 個）</h4>
+<p class="hint">猜錯時老師可能改考這些，時間夠再看。</p>
+<div class="tbl"><table>
+<thead><tr><th>單字</th><th>詞性</th><th>中文</th><th>原文句子</th></tr></thead>
+<tbody id="vocab-extra"></tbody>
+</table></div>
+
+<h4>三、原文片語（47 個）</h4>
+<p class="hint">最常考的是介系詞（qualify for、distinct from、accuse of）和長得像的片語（fall flat／fall apart、come in for／come up with）。</p>
+<div class="tbl"><table>
+<thead><tr><th>片語</th><th>中文</th><th>原文句子（節錄）</th><th>注意</th></tr></thead>
+<tbody id="vocab-phrases"></tbody>
+</table></div>
+
+<h4>四、自己 highlight、原表沒有的（26 個）</h4>
+<p class="hint">你重讀文章時畫的字詞。deference to 和 denounce A as B 是固定搭配，所以收成片語；staff bureaucracies 是兩個獨立的字，分開收。</p>
+<div class="tbl"><table>
+<thead><tr><th>字詞</th><th>類別</th><th>中文</th><th>原文句子</th></tr></thead>
+<tbody id="vocab-mine"></tbody>
+</table></div>
+</section>
+
+<div id="sets"></div>
+<section class="rd-block" id="match">
+<h3>單字與英文解釋配對（52 題）</h3>
+<p>左邊每個字選一個字母，對到右邊的英文解釋。每組的解釋都是打亂的，一個字母只對一個字。選完按「對答案」，錯的會顯示正確字母；按「重新洗牌」會換一個順序再練。解釋寫的是這個字在文章裡的意思。</p>
+<p class="rd-score" id="match-total" role="status" aria-live="polite"></p>
+<div id="match-groups"></div>
+</section>
+<section class="rd-block" id="mocks">
+<h3>模擬卷 PDF（手寫用）</h3>
+<p>兩份模擬卷各 25 題、100 分，限時 20 分鐘。A4 版面留了手寫空間：Part A 圈出答案，Part B、D 寫在橫線上，Part C 圈 a／b／c。答案和解析另外放一個 PDF，寫完再打開。</p>
+<div class="dl-grid">
+<div class="dl-card"><h4>模擬卷一</h4><p class="hint">25 題 · 100 分 · 20 分鐘</p><div class="dl-links"><a class="btn" href="confucius-mocks/Confucius-Mock-1.pdf" download>下載試卷</a><a class="btn" href="confucius-mocks/Confucius-Mock-1-Answers.pdf" download>下載答案</a></div><div class="graded"><p class="graded-score"><strong>已批改（12/16）：72 分</strong>（18／25 題）· A 6/7、B 1/5、C 6/8、D 5/5</p><p class="hint">錯題：4 <span lang="en">constituent</span>（圈成 constitutional）；9 <span lang="en">Presumed</span>（寫成 Presuming）；10 <span lang="en">manifestations</span>（少了 -s）；11 <span lang="en">doctrine</span>、12 <span lang="en">flattered</span>（兩題填反）；17 <span lang="en">b. lively</span>；20 <span lang="en">b. diverse</span>。</p><div class="dl-links"><a class="btn" href="confucius-mocks/Confucius-Mock-1-Graded-2026-12-16.pdf" target="_blank" rel="noopener">查看批改卷</a></div></div></div>
+<div class="dl-card"><h4>模擬卷二</h4><p class="hint">25 題 · 100 分 · 20 分鐘</p><div class="dl-links"><a class="btn" href="confucius-mocks/Confucius-Mock-2.pdf" download>下載試卷</a><a class="btn" href="confucius-mocks/Confucius-Mock-2-Answers.pdf" download>下載答案</a></div></div>
+</div>
+<p class="fnote">在 iPad 上：點「下載試卷」後用「檔案」或 GoodNotes、Notability 開啟，就可以用 Apple Pencil 直接寫。出處對照：<a href="confucius-mocks/Confucius-Mock-1-Sources.pdf" target="_blank" rel="noopener">模擬卷一原句在文章哪裡</a>。</p>
+</section>
+
+</main>
+<script src="confucius-quiz.js?v=89667dd7"></script>
+<script src="site.js?v=c50965fd"></script></body>
+</html>

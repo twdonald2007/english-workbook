@@ -1,0 +1,104 @@
+/* 全站共用：頂部導覽、回到頂端、點擊範圍、字級。每頁在 neu.css 之後載入。 */
+/* 字級：各頁字體多用 px，用 zoom 一起放大；預設電腦 115%，手機 100%，頂部 A−／A+ 可調（存在瀏覽器）。 */
+:root{--site-zoom:1.15}
+@media(max-width:760px){:root{--site-zoom:1}}
+body{zoom:var(--site-zoom)}
+.text-size{display:inline-flex;align-items:center;gap:4px;margin-left:auto}
+.text-size button{font:inherit;font-weight:700;font-size:14px;min-width:44px;min-height:40px;padding:4px 10px;border-radius:var(--r-sm);cursor:pointer}
+.text-size span{font-size:13px;color:var(--muted);min-width:42px;text-align:center}
+.site-bar{display:flex;align-items:center;gap:6px 18px;flex-wrap:wrap;max-width:1224px;margin:0 auto;padding:14px 22px 6px;position:relative;z-index:30}
+.site-bar .brand{font-weight:800;letter-spacing:.04em;color:var(--ink)!important;text-decoration:none;margin-right:6px;min-height:44px;display:inline-flex;align-items:center}
+.site-links{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.site-links>a,.site-links>details>summary{display:inline-flex;align-items:center;gap:4px;min-height:42px;padding:6px 14px;border-radius:var(--r-sm);color:var(--ink)!important;text-decoration:none;font-weight:650;font-size:15px;cursor:pointer;list-style:none;white-space:nowrap}
+.site-links>details>summary::-webkit-details-marker{display:none}
+.site-links>details>summary::after{content:"▾";font-size:12px;color:var(--muted)}
+.site-links>a:hover,.site-links>details>summary:hover{box-shadow:var(--raise-sm);color:var(--accent-ink)!important}
+.site-links [aria-current=page],.site-links details.here>summary{box-shadow:var(--press);color:var(--accent-ink)!important}
+.site-links details{position:relative}
+.site-menu{position:absolute;top:calc(100% + 8px);left:0;min-width:200px;background:var(--bg);border-radius:var(--r-md);box-shadow:var(--raise-lg);padding:10px;display:grid;gap:4px;z-index:40}
+.site-menu.grid{grid-template-columns:repeat(3,minmax(84px,1fr));min-width:300px}
+.site-menu a{display:flex;align-items:center;min-height:42px;padding:6px 12px;border-radius:12px;color:var(--ink)!important;text-decoration:none;font-weight:600;white-space:nowrap}
+.site-menu a:hover{box-shadow:var(--raise-sm);color:var(--accent-ink)!important}
+.site-menu a[aria-current=page]{box-shadow:var(--press);color:var(--accent-ink)!important}
+.site-menu .sep{grid-column:1/-1;border-top:1px solid var(--line,#4A4A4A);margin:4px 0}
+.site-menu small{grid-column:1/-1;color:var(--muted);font-size:12px;padding:2px 12px}
+.to-top{position:fixed;right:18px;bottom:22px;z-index:20;width:48px;height:48px;border-radius:50%;border:0;background:var(--bg);color:var(--accent-ink);box-shadow:var(--raise-md);font-size:20px;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .2s}
+.to-top.show{opacity:1;pointer-events:auto}
+body.has-submit .to-top{bottom:92px}
+/* 單元頁的紀錄選單 */
+.rec-menu{position:relative;display:inline-block}
+.rec-menu>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:8px 16px;border-radius:var(--r-sm);box-shadow:var(--raise-sm);font-weight:650}
+.rec-menu>summary::-webkit-details-marker{display:none}
+.rec-menu>summary::after{content:"▾";font-size:12px;color:var(--muted)}
+.rec-menu[open]>summary{box-shadow:var(--press)}
+.rec-menu>div{position:absolute;top:calc(100% + 8px);left:0;z-index:25;display:grid;gap:8px;padding:12px;min-width:190px;background:var(--bg);border-radius:var(--r-md);box-shadow:var(--raise-lg)}
+.rec-menu>div>*{width:100%;justify-content:flex-start;text-align:left}
+/* 點擊範圍 */
+.links a,.tile .links a{display:inline-flex;align-items:center;min-height:40px}
+.opts label{min-height:44px}
+@media(max-width:760px){
+  .site-bar{flex-wrap:nowrap;padding:10px 14px 4px;gap:8px}
+  .site-bar .brand{display:none}
+  .site-links{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding:6px 4px 10px;margin:-6px 0 -10px}
+  .site-links{flex:1;min-width:0}
+  .text-size span{display:none}
+  .site-bar{padding:0 12px}
+  /* 單元頁：題型卡片改成一列橫向捲動，題目往上移 */
+  .sections{display:flex!important;overflow-x:auto;gap:10px!important;padding:6px 4px 12px;margin:8px -4px 6px!important;scrollbar-width:none}
+  .sections::-webkit-scrollbar{display:none}
+  .sections button{flex:0 0 auto;min-width:96px;padding:8px 12px!important}
+  .sections button span:not(:last-child){display:none}
+  .storage{margin:4px 0 8px!important}
+  .site-links::-webkit-scrollbar{display:none}
+  .site-links>a,.site-links>details>summary{padding:6px 11px;font-size:14px}
+  .site-menu{position:fixed;top:64px;left:12px;right:12px;min-width:0}
+  .site-menu.grid{grid-template-columns:repeat(3,1fr);min-width:0}
+  header h1{font-size:clamp(24px,7vw,30px)!important}
+}
+@media print{.site-bar,.to-top,.rec-menu,.book-toc{display:none!important}body{zoom:1}}
+
+/* ---------- 線上教科書：頂部列與左側目錄 ---------- */
+.site-bar{max-width:none;margin:0;padding:0 28px;min-height:60px;border-bottom:1px solid #E2E0DC;background:var(--bg)}
+.site-bar .brand{font-family:var(--serif-tc,serif);font-size:19px;letter-spacing:0}
+.site-links>a,.site-links>details>summary{border-radius:0;font-weight:500;color:var(--muted)!important;padding:6px 10px}
+.site-links>a:hover,.site-links>details>summary:hover{box-shadow:none;color:var(--accent)!important;text-decoration:underline;text-underline-offset:6px}
+.site-links [aria-current=page],.site-links details.here>summary{box-shadow:none!important;background:transparent!important;color:var(--ink)!important;font-weight:700}
+.site-menu{border:1px solid #E2E0DC;box-shadow:0 8px 24px rgba(30,30,30,.08);border-radius:4px}
+.site-menu a{border-radius:0}
+.site-menu a:hover{box-shadow:none;background:var(--tint)}
+.site-menu a[aria-current=page]{box-shadow:none;background:var(--tint)}
+.crumb{display:none;align-items:center;gap:12px;font-size:15px;color:var(--muted);min-width:0}
+.crumb .sep{color:#B3AEA8}
+.crumb b{color:var(--ink);font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:46vw}
+.text-size button{border-radius:4px;font-weight:600}
+.to-top{border:1px solid #D6D3CE;box-shadow:none;color:var(--accent)}
+.rec-menu>summary{border-radius:4px;box-shadow:0 0 0 1px #D6D3CE}
+.rec-menu>div{border:1px solid #E2E0DC;box-shadow:0 8px 24px rgba(30,30,30,.08);border-radius:4px}
+.book-toc{display:none}
+@media(min-width:1100px){
+  .site-links{display:none}
+  .crumb{display:flex}
+  .book-layout{display:flex;align-items:flex-start;gap:0}
+  .book-toc{display:flex;flex-direction:column;flex:0 0 250px;position:sticky;top:0;max-height:100vh;overflow-y:auto;padding:26px 18px 40px 28px;border-right:1px solid #E2E0DC;font-size:15px;box-sizing:border-box}
+  .book-main{flex:1;min-width:0}
+  .book-main .toc{display:none!important}
+  body.has-submit .book-toc{padding-bottom:110px}
+}
+.book-toc>*{flex-shrink:0}
+.book-toc .toc-h{font-size:12px;letter-spacing:.1em;color:#8A8580;margin:18px 0 6px;font-weight:700}
+.book-toc .toc-h:first-child{margin-top:0}
+.book-toc a,.book-toc button{min-height:0!important;line-height:1.5!important;padding:4px 0!important;margin:0!important;display:block!important;width:100%;text-align:left;font:inherit;color:var(--ink)!important;text-decoration:none;padding:6px 0;background:none!important;border:0!important;box-shadow:none!important;border-radius:0!important;cursor:pointer;font-weight:400;min-height:0}
+.book-toc a:hover,.book-toc button:hover{color:var(--accent)!important;text-decoration:underline;text-underline-offset:4px}
+.book-toc a.cur{font-weight:700}
+.book-toc .sub{display:flex;flex-direction:column;margin:2px 0 6px}
+.book-toc .sub a,.book-toc .sub button{min-height:0!important;line-height:1.5;padding:5px 0 5px 14px!important;color:var(--muted)!important;font-size:14px;border-left:3px solid transparent!important}
+.book-toc .sub .on{color:var(--accent)!important;border-left-color:var(--accent)!important;font-weight:600}
+.book-toc .sub:empty{display:none}
+.book-toc .toc-group{margin:0 0 6px}
+.book-toc .toc-group>summary{list-style:none;cursor:pointer;padding:4px 0;color:var(--ink);display:flex;align-items:center;gap:6px}
+.book-toc .toc-group>summary::-webkit-details-marker{display:none}
+.book-toc .toc-group>summary::before{content:"▸";color:var(--muted);font-size:12px;width:12px}
+.book-toc .toc-group[open]>summary::before{content:"▾"}
+.book-toc .toc-group>summary:hover{color:var(--accent)}
+.book-toc .toc-group>a{padding-left:18px!important}
+.book-toc .toc-label{font-size:13px;color:var(--muted);margin:8px 0 2px}

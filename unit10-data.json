@@ -1,0 +1,1051 @@
+{
+  "unit": 10,
+  "version": 1,
+  "questions": [
+    {
+      "id": "10a-1",
+      "part": "a",
+      "number": 1,
+      "prompt": "The costs were so enormous that they ____ the project impossible.",
+      "answer": "rendered",
+      "accepted": [
+        "rendered"
+      ],
+      "options": [],
+      "why": "render + 受詞 + 形容詞 是「使變得……」；過去事件用 rendered。",
+      "tip": "render sth impossible。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：render sth impossible。"
+    },
+    {
+      "id": "10a-2",
+      "part": "a",
+      "number": 2,
+      "prompt": "____ is the scientific study of man including such topics as religion and culture.",
+      "answer": "Anthropology",
+      "accepted": [
+        "Anthropology"
+      ],
+      "options": [],
+      "why": "anthropology 是人類學，anthrop- 表示人，-ology 表示學科；句首大寫。",
+      "tip": "study of man → anthropology。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：study of man → anthropology。"
+    },
+    {
+      "id": "10a-3",
+      "part": "a",
+      "number": 3,
+      "prompt": "One of the simplest but strongest shapes is the ____.",
+      "answer": "triangle",
+      "accepted": [
+        "triangle"
+      ],
+      "options": [],
+      "why": "triangle 是三角形，結構最穩固的形狀。",
+      "tip": "shapes → triangle。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：shapes → triangle。"
+    },
+    {
+      "id": "10a-4",
+      "part": "a",
+      "number": 4,
+      "prompt": "The ____ between a mother and a child is very important for the emotional development of the child.",
+      "answer": "intimacy",
+      "accepted": [
+        "intimacy"
+      ],
+      "options": [],
+      "why": "intimacy 是親密關係。",
+      "tip": "The + 名詞 + between A and B。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：The + 名詞 + between A and B。"
+    },
+    {
+      "id": "10a-5",
+      "part": "a",
+      "number": 5,
+      "prompt": "If you have made a plan for your writing, it becomes much easier to ____ through your notes and decide which ideas to include.",
+      "answer": "sift",
+      "accepted": [
+        "sift"
+      ],
+      "options": [],
+      "why": "sift through 是仔細篩選、過濾資料。",
+      "tip": "sift through notes。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：sift through notes。"
+    },
+    {
+      "id": "10a-6",
+      "part": "a",
+      "number": 6,
+      "prompt": "When there is a ____ of oil, the price on the world market falls.",
+      "answer": "surplus",
+      "accepted": [
+        "surplus"
+      ],
+      "options": [],
+      "why": "surplus 是過剩，供過於求所以價格下跌。",
+      "tip": "price falls → surplus。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：price falls → surplus。"
+    },
+    {
+      "id": "10a-7",
+      "part": "a",
+      "number": 7,
+      "prompt": "In nearly all parts of Eastern Europe, attempts to ____ movements for political change failed completely.",
+      "answer": "repress",
+      "accepted": [
+        "repress"
+      ],
+      "options": [],
+      "why": "repress 是鎮壓、壓制；attempts to 後用原形。",
+      "tip": "attempts to + 原形；鎮壓運動 → repress。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：attempts to + 原形；鎮壓運動 → repress。"
+    },
+    {
+      "id": "10a-8",
+      "part": "a",
+      "number": 8,
+      "prompt": "The Canadian capital Ottawa is in the ____ of Ontario.",
+      "answer": "province",
+      "accepted": [
+        "province"
+      ],
+      "options": [],
+      "why": "province 是省；加拿大的 Ontario 是一個省。",
+      "tip": "the province of + 地名。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：the province of + 地名。"
+    },
+    {
+      "id": "10a-9",
+      "part": "a",
+      "number": 9,
+      "prompt": "Recent research has shown that drinking heavily during pregnancy can harm the ____.",
+      "answer": "foetus",
+      "accepted": [
+        "foetus",
+        "fetus"
+      ],
+      "options": [],
+      "why": "foetus 是胎兒（美式 fetus）。",
+      "tip": "pregnancy → foetus。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：pregnancy → foetus。"
+    },
+    {
+      "id": "10a-10",
+      "part": "a",
+      "number": 10,
+      "prompt": "When you want to ____ something, make sure that the words you write are exactly the same as those in your source.",
+      "answer": "quote",
+      "accepted": [
+        "quote"
+      ],
+      "options": [],
+      "why": "quote 是引用原文，字句要和來源完全相同。",
+      "tip": "exactly the same words → quote。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：exactly the same words → quote。"
+    },
+    {
+      "id": "10b-1",
+      "part": "b",
+      "number": 1,
+      "prompt": "Although many drugs are illegal, it appears to be increasingly easy for teenagers to ____ drugs if they want them.",
+      "answer": "procure",
+      "accepted": [
+        "procure"
+      ],
+      "options": [
+        "procure",
+        "secure"
+      ],
+      "why": "procure 是設法取得，常用於取得違禁品；secure 多指爭取到（協議、資金、位置）。",
+      "tip": "procure drugs。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：procure drugs。"
+    },
+    {
+      "id": "10b-2",
+      "part": "b",
+      "number": 2,
+      "prompt": "If you have a lot of data which you want to include, an ____ at the end of the report or essay is the best place for it.",
+      "answer": "appendix",
+      "accepted": [
+        "appendix"
+      ],
+      "options": [
+        "appendix",
+        "index"
+      ],
+      "why": "appendix 是附錄，放補充資料；index 是索引。",
+      "tip": "放資料 → appendix。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：放資料 → appendix。"
+    },
+    {
+      "id": "10b-3",
+      "part": "b",
+      "number": 3,
+      "prompt": "Before they take their examinations, students should revise thoroughly and try to ____ what they have been studying.",
+      "answer": "assimilate",
+      "accepted": [
+        "assimilate"
+      ],
+      "options": [
+        "assimilate",
+        "ingest"
+      ],
+      "why": "assimilate 是吸收、理解（知識）；ingest 是吞食。",
+      "tip": "吸收知識 → assimilate。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：吸收知識 → assimilate。"
+    },
+    {
+      "id": "10b-4",
+      "part": "b",
+      "number": 4,
+      "prompt": "A huge trench was dug to ____ excess water away from farming areas.",
+      "answer": "channel",
+      "accepted": [
+        "channel"
+      ],
+      "options": [
+        "channel",
+        "deviate"
+      ],
+      "why": "channel 當動詞是引導（水、資源）；deviate 是偏離，不及物。",
+      "tip": "channel water away。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：channel water away。"
+    },
+    {
+      "id": "10b-5",
+      "part": "b",
+      "number": 5,
+      "prompt": "According to opponents of the death penalty, the idea that executions help to prevent murder is a complete ____.",
+      "answer": "myth",
+      "accepted": [
+        "myth"
+      ],
+      "options": [
+        "myth",
+        "legend"
+      ],
+      "why": "myth 是錯誤的普遍看法、迷思；legend 是傳說故事。",
+      "tip": "錯誤觀念 → a myth。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：錯誤觀念 → a myth。"
+    },
+    {
+      "id": "10b-6",
+      "part": "b",
+      "number": 6,
+      "prompt": "For health reasons, smoking is restricted if not completely ____ in many public places.",
+      "answer": "prohibited",
+      "accepted": [
+        "prohibited"
+      ],
+      "options": [
+        "embargoed",
+        "prohibited"
+      ],
+      "why": "prohibit 是禁止；embargo 指禁止貿易。",
+      "tip": "禁菸 → prohibited。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：禁菸 → prohibited。"
+    },
+    {
+      "id": "10b-7",
+      "part": "b",
+      "number": 7,
+      "prompt": "At the end of an essay, students should always ____ a bibliography, giving details of the sources of information they have used.",
+      "answer": "append",
+      "accepted": [
+        "append"
+      ],
+      "options": [
+        "append",
+        "affix"
+      ],
+      "why": "append 是附加在文件末尾；affix 是黏貼（郵票、標籤）。",
+      "tip": "append a bibliography。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：append a bibliography。"
+    },
+    {
+      "id": "10b-8",
+      "part": "b",
+      "number": 8,
+      "prompt": "France's road and rail networks ____ on Paris because it is the capital.",
+      "answer": "converge",
+      "accepted": [
+        "converge"
+      ],
+      "options": [
+        "diverge",
+        "converge"
+      ],
+      "why": "converge on 是匯集到同一點；diverge 是分岔。",
+      "tip": "converge on Paris。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：converge on Paris。"
+    },
+    {
+      "id": "10b-9",
+      "part": "b",
+      "number": 9,
+      "prompt": "The influence of television is so great that actors can be ____ to superstar status almost overnight.",
+      "answer": "elevated",
+      "accepted": [
+        "elevated"
+      ],
+      "options": [
+        "elevated",
+        "lifted"
+      ],
+      "why": "be elevated to … status 是被提升到某地位。",
+      "tip": "elevated to status。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：elevated to status。"
+    },
+    {
+      "id": "10b-10",
+      "part": "b",
+      "number": 10,
+      "prompt": "Some years ago, the shapes of cars were very ____ whereas today they are much more rounded.",
+      "answer": "angular",
+      "accepted": [
+        "angular"
+      ],
+      "options": [
+        "angular",
+        "bent"
+      ],
+      "why": "angular 是有稜角的，與 rounded 對照。",
+      "tip": "angular ↔ rounded。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：angular ↔ rounded。"
+    },
+    {
+      "id": "10c-1",
+      "part": "c",
+      "number": 1,
+      "prompt": "Many people working today find it difficult to tolerate…",
+      "answer": "i",
+      "accepted": [
+        "i"
+      ],
+      "options": [],
+      "why": "tolerate 是忍受；忍受高壓與不安。",
+      "tip": "tolerate + stress。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：tolerate + stress。"
+    },
+    {
+      "id": "10c-2",
+      "part": "c",
+      "number": 2,
+      "prompt": "In Canada, it is a huge advantage to be fluent…",
+      "answer": "g",
+      "accepted": [
+        "g"
+      ],
+      "options": [],
+      "why": "fluent in both French and English；加拿大是雙語國家。",
+      "tip": "fluent in + 語言。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：fluent in + 語言。"
+    },
+    {
+      "id": "10c-3",
+      "part": "c",
+      "number": 3,
+      "prompt": "Although the lecturer's explanation was very cogent,…",
+      "answer": "c",
+      "accepted": [
+        "c"
+      ],
+      "options": [],
+      "why": "cogent 是有說服力、清楚的；Although 後轉折：仍有學生不懂。",
+      "tip": "Although cogent → still could not understand。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：Although cogent → still could not understand。"
+    },
+    {
+      "id": "10c-4",
+      "part": "c",
+      "number": 4,
+      "prompt": "In some American states, there is a strange anomaly…",
+      "answer": "a",
+      "accepted": [
+        "a"
+      ],
+      "options": [],
+      "why": "anomaly 是反常的情況；whereby 說明 16 歲能結婚卻不能買啤酒。",
+      "tip": "anomaly whereby …。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：anomaly whereby …。"
+    },
+    {
+      "id": "10c-5",
+      "part": "c",
+      "number": 5,
+      "prompt": "In recent years, some Asian countries have emerged…",
+      "answer": "f",
+      "accepted": [
+        "f"
+      ],
+      "options": [],
+      "why": "emerge from 是從……中崛起。",
+      "tip": "emerge from almost nothing。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：emerge from almost nothing。"
+    },
+    {
+      "id": "10c-6",
+      "part": "c",
+      "number": 6,
+      "prompt": "Some analysts think that many customers will dispense…",
+      "answer": "d",
+      "accepted": [
+        "d"
+      ],
+      "options": [],
+      "why": "dispense with 是捨棄、不再使用。",
+      "tip": "dispense with + 名詞。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：dispense with + 名詞。"
+    },
+    {
+      "id": "10c-7",
+      "part": "c",
+      "number": 7,
+      "prompt": "New government proposals will increase the rigour…",
+      "answer": "j",
+      "accepted": [
+        "j"
+      ],
+      "options": [],
+      "why": "rigour of the law 是法律的嚴格程度；加重刑期。",
+      "tip": "rigour of the law。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：rigour of the law。"
+    },
+    {
+      "id": "10c-8",
+      "part": "c",
+      "number": 8,
+      "prompt": "University students usually have the option…",
+      "answer": "e",
+      "accepted": [
+        "e"
+      ],
+      "options": [],
+      "why": "the option of + V-ing 是有……的選擇。",
+      "tip": "option of choosing。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：option of choosing。"
+    },
+    {
+      "id": "10c-9",
+      "part": "c",
+      "number": 9,
+      "prompt": "A new drug developed by a leading company purports…",
+      "answer": "k",
+      "accepted": [
+        "k"
+      ],
+      "options": [],
+      "why": "purport to 是聲稱（能做到）；to 後接原形。",
+      "tip": "purports to + 原形。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：purports to + 原形。"
+    },
+    {
+      "id": "10c-10",
+      "part": "c",
+      "number": 10,
+      "prompt": "Although it was particularly radical and ingenious,…",
+      "answer": "h",
+      "accepted": [
+        "h"
+      ],
+      "options": [],
+      "why": "ingenious 是巧妙的；雖然設計巧妙但太貴。",
+      "tip": "Although ingenious → too expensive。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：Although ingenious → too expensive。"
+    },
+    {
+      "id": "10c-11",
+      "part": "c",
+      "number": 11,
+      "prompt": "Sometimes articles are anonymous,…",
+      "answer": "b",
+      "accepted": [
+        "b"
+      ],
+      "options": [],
+      "why": "anonymous 是匿名的；but 後說多數仍有作者名。",
+      "tip": "anonymous ↔ name of the author。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：anonymous ↔ name of the author。"
+    },
+    {
+      "id": "10d-1",
+      "part": "d",
+      "number": 1,
+      "prompt": "The minister resigned because many people felt that his behaviour was [at variance] with his role in public life.",
+      "answer": "inconsistent",
+      "accepted": [
+        "inconsistent"
+      ],
+      "options": [],
+      "why": "be inconsistent with 是與……不一致，可替換 at variance with。",
+      "tip": "at variance with＝inconsistent with。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：at variance with＝inconsistent with。"
+    },
+    {
+      "id": "10d-2",
+      "part": "d",
+      "number": 2,
+      "prompt": "The clear increase in skin cancer has been [attributed] to the fact that more people now take holidays in hot countries.",
+      "answer": "ascribed",
+      "accepted": [
+        "ascribed"
+      ],
+      "options": [],
+      "why": "ascribe A to B 是把 A 歸因於 B；has been + 過去分詞。",
+      "tip": "attributed to＝ascribed to。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：attributed to＝ascribed to。"
+    },
+    {
+      "id": "10d-3",
+      "part": "d",
+      "number": 3,
+      "prompt": "The new law course attempts to [cover] all aspects of international law.",
+      "answer": "embrace",
+      "accepted": [
+        "embrace"
+      ],
+      "options": [],
+      "why": "embrace 在此指涵蓋、包含；attempts to 後用原形。",
+      "tip": "cover all aspects＝embrace。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：cover all aspects＝embrace。"
+    },
+    {
+      "id": "10d-4",
+      "part": "d",
+      "number": 4,
+      "prompt": "Some people argue that robots in the home will [liberate] us from having to do the housework in the not too distant future.",
+      "answer": "emancipate",
+      "accepted": [
+        "emancipate"
+      ],
+      "options": [],
+      "why": "emancipate from 是使擺脫、解放；will 後用原形。",
+      "tip": "liberate＝emancipate。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：liberate＝emancipate。"
+    },
+    {
+      "id": "10d-5",
+      "part": "d",
+      "number": 5,
+      "prompt": "A significant number of students decide to study for a Master's degree to [boost] their knowledge.",
+      "answer": "enhance",
+      "accepted": [
+        "enhance"
+      ],
+      "options": [],
+      "why": "enhance 是提升、增進。",
+      "tip": "boost＝enhance。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：boost＝enhance。"
+    },
+    {
+      "id": "10d-6",
+      "part": "d",
+      "number": 6,
+      "prompt": "The USA [is composed of] 50 states.",
+      "answer": "comprises",
+      "accepted": [
+        "comprises",
+        "comprise"
+      ],
+      "options": [],
+      "why": "comprise 是由……組成，不加 of；主詞單數用 comprises。",
+      "tip": "is composed of＝comprises。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：is composed of＝comprises。"
+    },
+    {
+      "id": "10d-7",
+      "part": "d",
+      "number": 7,
+      "prompt": "In Britain, the Queen must give her [agreement] to a new law before it can come into force.",
+      "answer": "assent",
+      "accepted": [
+        "assent"
+      ],
+      "options": [],
+      "why": "royal assent 是君主對法案的正式同意。",
+      "tip": "give one's assent。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：give one's assent。"
+    },
+    {
+      "id": "10d-8",
+      "part": "d",
+      "number": 8,
+      "prompt": "The [result] of the experiment was a complete surprise to everyone: the new process was a success!",
+      "answer": "outcome",
+      "accepted": [
+        "outcome"
+      ],
+      "options": [],
+      "why": "outcome 是結果。",
+      "tip": "result＝outcome。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：result＝outcome。"
+    },
+    {
+      "id": "10d-9",
+      "part": "d",
+      "number": 9,
+      "prompt": "The market for cars in Europe is almost [full to capacity], forcing car manufacturers to look for customers elsewhere.",
+      "answer": "saturated",
+      "accepted": [
+        "saturated"
+      ],
+      "options": [],
+      "why": "saturated market 是飽和市場；is + 形容詞。",
+      "tip": "full to capacity＝saturated。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：full to capacity＝saturated。"
+    },
+    {
+      "id": "10d-10",
+      "part": "d",
+      "number": 10,
+      "prompt": "A recent survey has found that most people have only an [uncertain] understanding of how and why we study theoretical science.",
+      "answer": "vague",
+      "accepted": [
+        "vague"
+      ],
+      "options": [],
+      "why": "a vague understanding 是模糊的理解；an 要改成 a。",
+      "tip": "uncertain understanding → a vague understanding。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：uncertain understanding → a vague understanding。"
+    },
+    {
+      "id": "10d-11",
+      "part": "d",
+      "number": 11,
+      "prompt": "Wages and inflation are closely [linked], in that as one rises or falls so does the other.",
+      "answer": "interrelated",
+      "accepted": [
+        "interrelated"
+      ],
+      "options": [],
+      "why": "interrelated 是相互關聯的；are + 形容詞。",
+      "tip": "closely linked＝closely interrelated。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：closely linked＝closely interrelated。"
+    },
+    {
+      "id": "10e-1",
+      "part": "e",
+      "number": 1,
+      "prompt": "The President's speech was so ____ that many people were persuaded to accept the need for change.",
+      "answer": "eloquent",
+      "accepted": [
+        "eloquent"
+      ],
+      "options": [
+        "expressive",
+        "articulate",
+        "eloquent"
+      ],
+      "why": "eloquent 是雄辯、有說服力的，演講打動人。",
+      "tip": "speech + persuaded → eloquent。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：speech + persuaded → eloquent。"
+    },
+    {
+      "id": "10e-2",
+      "part": "e",
+      "number": 2,
+      "prompt": "Car crashes are almost always accidental, but on rare occasions they may be ____.",
+      "answer": "deliberate",
+      "accepted": [
+        "deliberate"
+      ],
+      "options": [
+        "conscious",
+        "purposeful",
+        "deliberate"
+      ],
+      "why": "deliberate 是故意的，與 accidental 相對。",
+      "tip": "accidental ↔ deliberate。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：accidental ↔ deliberate。"
+    },
+    {
+      "id": "10e-3",
+      "part": "e",
+      "number": 3,
+      "prompt": "The outline is a kind of ____ which gives in general terms the basic structure and content of a piece of work.",
+      "answer": "skeleton",
+      "accepted": [
+        "skeleton"
+      ],
+      "options": [
+        "sketch",
+        "skeleton",
+        "draft"
+      ],
+      "why": "skeleton 比喻骨架、基本結構。",
+      "tip": "basic structure → skeleton。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：basic structure → skeleton。"
+    },
+    {
+      "id": "10e-4",
+      "part": "e",
+      "number": 4,
+      "prompt": "People who smoke heavily experience a/an ____ to smoke, which makes it very difficult for them to stop.",
+      "answer": "compulsion",
+      "accepted": [
+        "compulsion"
+      ],
+      "options": [
+        "compulsion",
+        "obligation",
+        "addiction"
+      ],
+      "why": "compulsion to do 是無法抗拒的衝動；addiction 接 to + 名詞，不接 to smoke 這種不定詞。",
+      "tip": "a compulsion to + 原形。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：a compulsion to + 原形。"
+    },
+    {
+      "id": "10e-5",
+      "part": "e",
+      "number": 5,
+      "prompt": "Although we now believe this to be impossible, early scientists tried to produce ____ motion machines, that is, machines which would never stop.",
+      "answer": "perpetual",
+      "accepted": [
+        "perpetual"
+      ],
+      "options": [
+        "perpetual",
+        "everlasting",
+        "undying"
+      ],
+      "why": "perpetual motion machine 是永動機的固定說法。",
+      "tip": "perpetual motion。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：perpetual motion。"
+    },
+    {
+      "id": "10e-6",
+      "part": "e",
+      "number": 6,
+      "prompt": "If a questionnaire is badly written, it will not ____ the type of information required from the people completing it.",
+      "answer": "elicit",
+      "accepted": [
+        "elicit"
+      ],
+      "options": [
+        "solicit",
+        "elicit",
+        "obtain"
+      ],
+      "why": "elicit information 是引出、誘導出資訊或回應。",
+      "tip": "elicit information／responses。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：elicit information／responses。"
+    },
+    {
+      "id": "10e-7",
+      "part": "e",
+      "number": 7,
+      "prompt": "Books are usually electronically protected so that they cannot be ____ from the library unless they have been issued in the proper way.",
+      "answer": "removed",
+      "accepted": [
+        "removed"
+      ],
+      "options": [
+        "removed",
+        "withdrawn",
+        "extracted"
+      ],
+      "why": "remove from 是帶離、移走；書沒辦借書手續就不能帶出圖書館。",
+      "tip": "removed from the library。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：removed from the library。"
+    },
+    {
+      "id": "10e-8",
+      "part": "e",
+      "number": 8,
+      "prompt": "Studying is important, but playing sports and joining clubs will help to ____ a student's time at university.",
+      "answer": "enrich",
+      "accepted": [
+        "enrich"
+      ],
+      "options": [
+        "boost",
+        "enrich",
+        "bolster"
+      ],
+      "why": "enrich 是使豐富；大學生活更充實。",
+      "tip": "enrich one's experience／time。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：enrich one's experience／time。"
+    },
+    {
+      "id": "10e-9",
+      "part": "e",
+      "number": 9,
+      "prompt": "No doubt every country has ____ in its history which its people now regret.",
+      "answer": "episodes",
+      "accepted": [
+        "episodes"
+      ],
+      "options": [
+        "episodes",
+        "stages",
+        "sections"
+      ],
+      "why": "episode 是一段事件、插曲。",
+      "tip": "episodes in its history。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：episodes in its history。"
+    },
+    {
+      "id": "10e-10",
+      "part": "e",
+      "number": 10,
+      "prompt": "Students who are ____ on the campus make more use of the university sports facilities than those living outside.",
+      "answer": "resident",
+      "accepted": [
+        "resident"
+      ],
+      "options": [
+        "domiciled",
+        "resident",
+        "settled"
+      ],
+      "why": "be resident on campus 是住在校內，與 living outside 對照。",
+      "tip": "resident ↔ living outside。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：resident ↔ living outside。"
+    },
+    {
+      "id": "10e-11",
+      "part": "e",
+      "number": 11,
+      "prompt": "One of the biggest problems with malaria is that the disease can ____ and give the patient serious medical complications again and again throughout his or her life.",
+      "answer": "recur",
+      "accepted": [
+        "recur"
+      ],
+      "options": [
+        "repeat",
+        "recur",
+        "arise"
+      ],
+      "why": "recur 是（疾病）復發，與 again and again 呼應。",
+      "tip": "recur＝再發生。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：recur＝再發生。"
+    },
+    {
+      "id": "10f-1",
+      "part": "f",
+      "number": 1,
+      "prompt": "In many universities, there is a/an ____ provided especially for students and staff.",
+      "answer": "health clinic",
+      "accepted": [
+        "health clinic"
+      ],
+      "options": [],
+      "why": "health clinic 是保健中心、診所。",
+      "tip": "health clinic。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：health clinic。"
+    },
+    {
+      "id": "10f-2",
+      "part": "f",
+      "number": 2,
+      "prompt": "____ is usually an economic disaster, causing prices to rise and the value of money to fall.",
+      "answer": "high inflation",
+      "accepted": [
+        "high inflation"
+      ],
+      "options": [],
+      "why": "high inflation 是高通膨；句首大寫。",
+      "tip": "prices rise → high inflation。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：prices rise → high inflation。"
+    },
+    {
+      "id": "10f-3",
+      "part": "f",
+      "number": 3,
+      "prompt": "In ____, politicians often ignore what they are asked, preferring instead to discuss their own interests.",
+      "answer": "television interviews",
+      "accepted": [
+        "television interviews"
+      ],
+      "options": [],
+      "why": "television interviews 是電視訪問；被問問題卻答非所問。",
+      "tip": "what they are asked → interviews。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：what they are asked → interviews。"
+    },
+    {
+      "id": "10f-4",
+      "part": "f",
+      "number": 4,
+      "prompt": "Because they increase the availability of information, ____ of computer technology argue that computers help protect our freedom.",
+      "answer": "leading exponents",
+      "accepted": [
+        "leading exponents"
+      ],
+      "options": [],
+      "why": "leading exponents of 是主要倡導者。",
+      "tip": "exponents of + 理念。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：exponents of + 理念。"
+    },
+    {
+      "id": "10f-5",
+      "part": "f",
+      "number": 5,
+      "prompt": "Many feminists now argue that women do not have a ____ towards children.",
+      "answer": "maternal instinct",
+      "accepted": [
+        "maternal instinct"
+      ],
+      "options": [],
+      "why": "maternal instinct 是母性本能。",
+      "tip": "women + children → maternal instinct。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：women + children → maternal instinct。"
+    },
+    {
+      "id": "10f-6",
+      "part": "f",
+      "number": 6,
+      "prompt": "Many successful business figures want to enter government in order to satisfy their ____.",
+      "answer": "political ambitions",
+      "accepted": [
+        "political ambitions"
+      ],
+      "options": [],
+      "why": "political ambitions 是從政的抱負。",
+      "tip": "enter government → political ambitions。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：enter government → political ambitions。"
+    },
+    {
+      "id": "10f-7",
+      "part": "f",
+      "number": 7,
+      "prompt": "Because the original information was incorrect, the court decided that the contract was ____.",
+      "answer": "null and void",
+      "accepted": [
+        "null and void"
+      ],
+      "options": [],
+      "why": "null and void 是（合約）無效的法律用語。",
+      "tip": "contract → null and void。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：contract → null and void。"
+    },
+    {
+      "id": "10f-8",
+      "part": "f",
+      "number": 8,
+      "prompt": "The building of a new airport will bring ____, such as improved communications and more jobs in the local area.",
+      "answer": "tangible benefits",
+      "accepted": [
+        "tangible benefits"
+      ],
+      "options": [],
+      "why": "tangible benefits 是實質的好處。",
+      "tip": "such as 列出好處 → benefits。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：such as 列出好處 → benefits。"
+    },
+    {
+      "id": "10f-9",
+      "part": "f",
+      "number": 9,
+      "prompt": "Through the Internet, students now ____ information from academic libraries all over the world.",
+      "answer": "have access to",
+      "accepted": [
+        "have access to"
+      ],
+      "options": [],
+      "why": "have access to 是能取得、使用。",
+      "tip": "have access to + 名詞。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：have access to + 名詞。"
+    },
+    {
+      "id": "10f-10",
+      "part": "f",
+      "number": 10,
+      "prompt": "One of the problems with ____ such as coal and oil is that they will not last for ever.",
+      "answer": "fossil fuels",
+      "accepted": [
+        "fossil fuels"
+      ],
+      "options": [],
+      "why": "fossil fuels 是化石燃料。",
+      "tip": "coal and oil → fossil fuels。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：coal and oil → fossil fuels。"
+    },
+    {
+      "id": "10f-11",
+      "part": "f",
+      "number": 11,
+      "prompt": "An international rescue operation was organised ____ the United Nations.",
+      "answer": "under the auspices of",
+      "accepted": [
+        "under the auspices of"
+      ],
+      "options": [],
+      "why": "under the auspices of 是在……主持／贊助下。",
+      "tip": "under the auspices of + 組織。",
+      "guess": "先找句子裡的意思、詞性或搭配線索：under the auspices of + 組織。"
+    }
+  ],
+  "banks": {
+    "a": [
+      [
+        "anthropology",
+        "foetus",
+        "intimacy",
+        "province",
+        "quote",
+        "render",
+        "repress",
+        "sift",
+        "surplus",
+        "triangle"
+      ]
+    ],
+    "d": [
+      [
+        "ascribe",
+        "assent",
+        "comprise",
+        "emancipate",
+        "embrace",
+        "enhance",
+        "inconsistent",
+        "interrelate",
+        "outcome",
+        "saturate",
+        "vague"
+      ]
+    ],
+    "f": [
+      [
+        "maternal",
+        "political",
+        "null and",
+        "television",
+        "health",
+        "tangible",
+        "high",
+        "leading",
+        "under",
+        "have",
+        "fossil"
+      ],
+      [
+        "interviews",
+        "clinic",
+        "exponents",
+        "instinct",
+        "ambitions",
+        "fuels",
+        "void",
+        "benefits",
+        "access to",
+        "inflation",
+        "the auspices of"
+      ]
+    ]
+  },
+  "endings": {
+    "a": "whereby a 16 year-old may get married but is not allowed to buy a beer.",
+    "b": "but in the majority of cases the name of the author appears with the article.",
+    "c": "some students still could not understand the solution to the problem.",
+    "d": "with conventional phones altogether and use mobile phones instead.",
+    "e": "of choosing extra subjects to study if they wish.",
+    "f": "from almost nothing to become major economic players.",
+    "g": "in both French and English.",
+    "h": "the design for the Concorde was just too expensive to produce commercially.",
+    "i": "high levels of stress and insecurity.",
+    "j": "of the law by introducing longer prison sentences.",
+    "k": "to slow down the ageing process."
+  },
+  "notes": "共 64 題，每題 1 分；F 題兩格合計 1 分。依 COOL 上的 Unit 10 答案圖核對。A、D 要按句子改字形，例如 rendered、ascribed、comprises、saturated。10a-9 接受 foetus／fetus。10d-6 答案圖寫 comprises（替換 is composed of），也接受 comprise。"
+}
