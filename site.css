@@ -227,3 +227,15 @@ body.has-submit .gx-panel{bottom:96px}
 .gx-picker-card .gx-cancel{text-align:center;color:var(--muted)}
 @media(max-width:760px){.gx-label{display:none}.gx-toggle{padding:2px 8px;margin-right:2px}.gx-cam{width:112px;height:84px}.gx-help{display:none}.gx-side{min-width:110px}}
 @media print{.gx-toggle,.gx-panel,.gx-cursor{display:none!important}}
+
+/* ---------- 手把控制 ---------- */
+.gp-cursor{border-color:#E60012;background:rgba(230,0,18,.10)}
+.gp-cursor::after{background:#E60012}
+.gp-toast{position:fixed;left:50%;top:18px;transform:translate(-50%,-30px);opacity:0;z-index:2147483647;background:#222;color:#fff;font-size:14px;padding:10px 16px;border-radius:8px;box-shadow:0 6px 24px rgba(0,0,0,.2);transition:opacity .2s,transform .2s;pointer-events:none;max-width:calc(100vw - 32px)}
+.gp-toast.show{opacity:1;transform:translate(-50%,0)}
+.gp-help{position:fixed;right:16px;top:70px;z-index:2147483645;background:#fff;border:1px solid #D6D3CE;border-top:4px solid #E60012;border-radius:8px;box-shadow:0 6px 24px rgba(0,0,0,.15);padding:14px 18px;font-size:14px;width:min(340px,calc(100vw - 32px))}
+.gp-help dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:10px 0}
+.gp-help dt{font-weight:700;color:#E60012;white-space:nowrap}
+.gp-help dd{margin:0}
+.gp-help p{margin:0;color:var(--muted);font-size:13px;line-height:1.6}
+@media print{.gp-toast,.gp-help{display:none!important}}

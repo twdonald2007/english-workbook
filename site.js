@@ -179,6 +179,8 @@
     if (!document.querySelector('.site-bar') || document.querySelector('script[data-gesture]')) return;
     const s = document.createElement('script'); s.src = 'gesture.js'; s.defer = true; s.dataset.gesture = '1';
     document.body.appendChild(s);
+    const g = document.createElement('script'); g.src = 'gamepad.js'; g.defer = true;   // Switch／一般手把
+    document.body.appendChild(g);
   }
 
   function init() {

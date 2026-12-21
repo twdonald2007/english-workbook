@@ -13,7 +13,7 @@
   let running = false, video = null, stream = null, landmarker = null, raf = 0, lastVideoTime = -1;
   let ui = null, cursor = null, hoverEl = null;
   const st = { x: innerWidth / 2, y: innerHeight / 2, hist: [], pinch: false, pinchFrames: 0, lastClick: 0, mode: 'none', lost: 0, picker: null,
-    openRun: 0, shutRun: 0, scrolling: false, palmY: null, vel: 0, coast: 0 };
+    dragging: false, pinchT: 0, startY: 0, pinchY: 0, vel: 0, coast: 0 };
   const DIR_KEY = 'workbook.gesture-dir';
   let dir = 1; try { dir = localStorage.getItem(DIR_KEY) === '-1' ? -1 : 1; } catch { /* 預設 */ }
 
@@ -27,7 +27,7 @@
     ui = document.createElement('div'); ui.className = 'gx-panel';
     ui.innerHTML = `<div class="gx-cam"><video playsinline muted></video><canvas></canvas></div>
       <div class="gx-side"><p class="gx-status" aria-live="polite">啟動中…</p>
-      <p class="gx-help">☝️ 食指移動游標<br>🤏 拇指捏食指＝點擊<br>🖐 張開手掌上下移＝拖動頁面</p>
+      <p class="gx-help">☝️ 食指移動游標<br>🤏 捏一下放開＝點擊<br>✊ 捏住上下移＝捲動頁面</p>
       <button type="button" class="gx-dir"></button>
       <button type="button" class="gx-stop">關閉手勢</button></div>`;
     document.body.appendChild(ui);
@@ -98,24 +98,15 @@
   function handle(lm) {
     if (!lm) {
       coast();
-      if (st.lost > 8) { st.scrolling = false; st.palmY = null; st.openRun = 0; }
+      if (st.lost > 3 && st.pinch) { st.pinch = false; st.dragging = false; }
       if (++st.lost > 8) { cursor && (cursor.hidden = true); setHover(null); st.mode = 'none'; status('把手舉到鏡頭前'); }
       return;
     }
     st.lost = 0;
     const size = d2(lm[0], lm[9]) || 0.1;
-    const ext = [[8, 6], [12, 10], [16, 14], [20, 18]].map(([t, p]) => d2(lm[t], lm[0]) > d2(lm[p], lm[0]) * 1.1);
     const pinchR = d2(lm[4], lm[8]) / size;
-    const open = ext.every(Boolean) && pinchR > 0.55;
-
-    // 張手／合手要連續幾格才切換，避免游標和捲動互相跳
-    if (open && !st.pinch) { st.openRun++; st.shutRun = 0; } else { st.shutRun++; st.openRun = 0; }
-    if (!st.scrolling && st.openRun >= 3) { st.scrolling = true; st.palmY = null; st.vel = 0; }
-    else if (st.scrolling && st.shutRun >= 3) { st.scrolling = false; st.coast = st.vel; st.hist = []; }
-    if (st.scrolling) { scrollMode(lm); return; }
-    if (st.openRun > 0) { showCursor(); return; }        // 正在張開手：先別移動游標
+    
     coast();
-
     st.mode = 'point';
     // 鏡頭畫面左右相反；只用畫面中間一塊，手不用伸到邊緣
     const tx = clamp(((1 - lm[8].x) - 0.18) / 0.64, 0, 1) * innerWidth;
@@ -125,36 +116,39 @@
     if (!st.pinch) { st.x += (tx - st.x) * a; st.y += (ty - st.y) * a; }
     st.hist.push({ x: st.x, y: st.y }); if (st.hist.length > 6) st.hist.shift();
 
-    // 捏合判斷（有遲滯，避免抖動誤觸）
+    // 捏住的位置：拇指和食指中間，比單看食指穩
+    const midY = (lm[4].y + lm[8].y) / 2;
     if (!st.pinch && pinchR < 0.3) {
       if (++st.pinchFrames >= 2) {
-        st.pinch = true; st.pinchFrames = 0;
+        st.pinch = true; st.pinchFrames = 0; st.dragging = false;
         const p = st.hist[0] || st;                       // 用捏下去前的位置，避免捏的動作把游標拉走
         st.x = p.x; st.y = p.y;
-        if (performance.now() - st.lastClick > 450) { st.lastClick = performance.now(); clickAt(st.x, st.y); }
+        st.pinchT = performance.now(); st.startY = st.pinchY = midY; st.vel = 0; st.coast = 0;
       }
-    } else if (st.pinch && pinchR > 0.45) { st.pinch = false; }
-    else if (!st.pinch) st.pinchFrames = 0;
+    } else if (st.pinch && pinchR > 0.45) {
+      st.pinch = false;
+      if (st.dragging) { st.coast = st.vel; }
+      else if (performance.now() - st.pinchT < 700 && performance.now() - st.lastClick > 350) { st.lastClick = performance.now(); clickAt(st.x, st.y); }
+      st.dragging = false; st.hist = [];
+    } else if (!st.pinch) st.pinchFrames = 0;
+
+    if (st.pinch) {
+      const prev = st.pinchY;
+      st.pinchY += (midY - st.pinchY) * 0.6;
+      if (!st.dragging && Math.abs(st.pinchY - st.startY) > 0.03) { st.dragging = true; setHover(null); }
+      if (st.dragging) {
+        let dy = st.pinchY - prev; if (Math.abs(dy) < 0.002) dy = 0;
+        const px = -dy * innerHeight * 2.4 * dir;
+        st.vel = st.vel * 0.6 + px * 0.4;
+        if (px) scrollTarget().scrollBy({ top: px, behavior: 'instant' });
+        if (cursor) { cursor.hidden = false; cursor.className = 'gx-cursor gx-down gx-scroll'; cursor.dataset.dir = px < 0 ? 'up' : px > 0 ? 'down' : ''; cursor.style.transform = `translate(${st.x}px,${st.y}px)`; }
+        status('拖動捲動中（放開手指停止）');
+        return;
+      }
+    }
 
     showCursor();
-    status(st.pinch ? '點擊' : '移動游標');
-  }
-
-  function scrollMode(lm) {
-    st.mode = 'scroll'; st.pinch = false;
-    // 手掌中心（腕、四指根部平均），再平滑一次
-    const raw = [0, 5, 9, 13, 17].reduce((a, i) => a + lm[i].y, 0) / 5;
-    if (st.palmY === null) { st.palmY = raw; st.vel = 0; }
-    const prev = st.palmY;
-    st.palmY += (raw - st.palmY) * 0.55;
-    let dy = st.palmY - prev;
-    if (Math.abs(dy) < 0.0025) dy = 0;                 // 手輕微抖動不捲
-    const px = -dy * innerHeight * 2.4 * dir;          // 手移動畫面高度的 1/2.4 ≈ 捲一整頁
-    st.vel = st.vel * 0.6 + px * 0.4;
-    if (px) scrollTarget().scrollBy({ top: px, behavior: 'instant' });
-    if (cursor) { cursor.hidden = false; cursor.className = 'gx-cursor gx-scroll'; cursor.dataset.dir = px < 0 ? 'up' : px > 0 ? 'down' : ''; cursor.style.transform = `translate(${st.x}px,${st.y}px)`; }
-    setHover(null);
-    status(px ? (px > 0 ? '往下捲' : '往上捲') : '拖動頁面中（握拳或伸食指停止）');
+    status(st.pinch ? '捏住：放開＝點擊，上下移＝捲動' : '移動游標');
   }
 
   /* 放開手掌後順勢滑一小段 */
@@ -230,7 +224,7 @@
   function addButton() {
     const bar = document.querySelector('.site-bar'); if (!bar || bar.querySelector('.gx-toggle')) return;
     const b = document.createElement('button'); b.type = 'button'; b.className = 'gx-toggle';
-    b.title = '用鏡頭手勢控制：食指移動、捏手指點擊、張開手掌捲動';
+    b.title = '用鏡頭手勢控制：食指移動、捏一下點擊、捏住上下移捲動';
     b.innerHTML = '<span aria-hidden="true">✋</span><span class="gx-label">手勢</span>';
     b.addEventListener('click', () => running ? stop(true) : start());
     const ts = bar.querySelector('.text-size'); ts ? ts.before(b) : bar.appendChild(b);
