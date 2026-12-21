@@ -187,3 +187,13 @@ body.has-submit .to-top{bottom:92px}
   .pm-words dt{min-width:6.5em;font-size:15px}
 }
 @media print{.pm-gloss,.pm-hints,#pmToggle{display:none!important}}
+.radio-options label.pm-right{border-color:#2E7D4F!important;background:#EEF7F1!important}
+.radio-options label.pm-wrong{border-color:#B83232!important;background:#FBEFEF!important}
+.pm-instant{margin-top:10px;padding:10px 14px;font-size:14px;line-height:1.65;border-left:3px solid}
+.pm-instant.ok{border-color:#2E7D4F;background:#EEF7F1}
+.pm-instant.no{border-color:#B83232;background:#FBEFEF}
+.pm-instant p{margin:2px 0}
+.pm-verdict{font-weight:700}
+.pm-instant.ok .pm-verdict{color:#2E7D4F}
+.pm-instant.no .pm-verdict{color:#B83232}
+@media print{.pm-instant{display:none!important}}

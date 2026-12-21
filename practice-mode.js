@@ -15,10 +15,10 @@
 
   const PART_NOTE = {
     a: '先看懂字庫每個字的詞性和意思，再填空。每題的提示依序是：要填的詞性與字形 → 關鍵線索 → 首字母。',
-    b: '二選一。提示 1 給兩個選項的意思，提示 2 給句子裡的關鍵線索。',
+    b: '二選一。選了就會馬上顯示對錯和解析；想先想一想，可以按提示：提示 1 給兩個選項的意思，提示 2 給句子裡的關鍵線索。',
     c: '句子配對。提示 1 給關鍵線索，提示 2 把句尾縮小到三個。',
     d: '同義替換：用字庫的字換掉 [ ] 裡的字。每題的提示依序是：要找的意思與詞性 → 關鍵線索 → 首字母。',
-    e: '三選一。提示 1 給三個選項的意思，提示 2 刪掉一個錯的選項，提示 3 給關鍵線索。',
+    e: '三選一。選了就會馬上顯示對錯和解析；想先想一想，可以按提示：提示 1 給三個選項的意思，提示 2 刪掉一個錯的選項，提示 3 給關鍵線索。',
     f: '固定搭配。上面是左字庫的意思；每題的提示依序是：關鍵線索 → 左格答案 → 右格開頭。'
   };
   const GLOSS_TITLE = { a: '字庫意思', d: '字庫意思', f: '左字庫意思' };
@@ -59,6 +59,8 @@
     document.getElementById('pmGloss')?.remove();
     document.querySelectorAll('.pm-hints').forEach(n => n.remove());
     document.querySelectorAll('.pm-drop').forEach(n => n.classList.remove('pm-drop'));
+    document.querySelectorAll('.pm-instant').forEach(n => n.remove());
+    document.querySelectorAll('.pm-right, .pm-wrong').forEach(n => n.classList.remove('pm-right', 'pm-wrong'));
   }
 
   function glossPanel(p) {
@@ -83,7 +85,29 @@
     return '';
   }
 
+  const QS = Object.fromEntries(EXAM.questions.map(q => [q.id, q]));
+  /* B、E 每題獨立：選了就立刻對答案 */
+  function instant(article) {
+    const q = QS[article.id];
+    if (!q || (q.part !== 'b' && q.part !== 'e')) return;
+    const picked = article.querySelector('.radio-options input:checked')?.value || '';
+    let box = article.querySelector('.pm-instant');
+    if (!picked) { box?.remove(); article.querySelectorAll('.radio-options label').forEach(l => l.classList.remove('pm-right', 'pm-wrong')); return; }
+    const ok = (q.accepted || [q.answer]).some(a => a.toLowerCase() === picked.toLowerCase());
+    article.querySelectorAll('.radio-options label').forEach(l => {
+      const v = l.querySelector('input')?.value;
+      l.classList.toggle('pm-right', v === q.answer);
+      l.classList.toggle('pm-wrong', !ok && v === picked);
+    });
+    if (box && box.dataset.picked === picked) return;
+    if (!box) { box = document.createElement('div'); box.className = 'pm-instant'; article.querySelector('.radio-options').after(box); }
+    box.dataset.picked = picked;
+    box.className = `pm-instant ${ok ? 'ok' : 'no'}`;
+    box.innerHTML = `<p class="pm-verdict">${ok ? '答對了' : `答錯了，答案是 <b lang="en">${esc(q.answer)}</b>`}</p>${q.why ? `<p>${esc(q.why)}</p>` : ''}`;
+  }
+
   function decorate(article) {
+    instant(article);
     const id = article.id, hints = DATA.hints[id];
     if (!hints || !hints.length) return;
     const n = Math.min(seen[id] || 0, hints.length);
@@ -125,6 +149,12 @@
     if (!seen[id]) delete seen[id];
     save(SEEN_KEY, seen);
     const art = document.getElementById(id); if (art) decorate(art);
+  });
+
+  document.addEventListener('change', e => {
+    if (!on || !DATA || isLocked()) return;
+    const art = e.target.closest?.('#paper article.q');
+    if (art && e.target.matches('.radio-options input')) requestAnimationFrame(() => { const a = document.getElementById(art.id); if (a) instant(a); });
   });
 
   function init() {
