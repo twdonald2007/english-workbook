@@ -21,7 +21,7 @@
 
   function ensureUI() {
     if (cursor) return;
-    cursor = document.createElement('div'); cursor.className = 'gx-cursor gp-cursor'; document.body.appendChild(cursor);
+    cursor = document.createElement('div'); cursor.className = 'gx-cursor gp-cursor'; document.documentElement.appendChild(cursor);   // 放在 <html>：body 有字級縮放，放 body 會畫歪
     paint();
   }
   function say(t, ms = 2600) {
@@ -54,6 +54,22 @@
     const el = document.elementFromPoint(clamp(st.x, 1, innerWidth - 2), clamp(st.y, 1, innerHeight - 2));
     const h = el && el.closest(CLICKABLE);
     if (h !== hoverEl) { hoverEl?.classList.remove('gx-hover'); hoverEl = h; hoverEl?.classList.add('gx-hover'); }
+  }
+
+  /* 放開搖桿時，如果游標沒對準任何按鈕，就吸到 36px 內最近的那個 */
+  function assist() {
+    const here = document.elementFromPoint(clamp(st.x, 1, innerWidth - 2), clamp(st.y, 1, innerHeight - 2));
+    if (here && here.closest(CLICKABLE)) return;
+    let best = null, bd = 36;
+    for (const el of candidates()) {
+      const r = el.getBoundingClientRect();
+      const dx = Math.max(r.left - st.x, 0, st.x - r.right), dy = Math.max(r.top - st.y, 0, st.y - r.bottom);
+      const d = Math.hypot(dx, dy);
+      if (d < bd) { bd = d; best = { el, r }; }
+    }
+    if (!best) return;
+    st.x = clamp(st.x, best.r.left + 4, best.r.right - 4); st.y = clamp(st.y, best.r.top + 4, best.r.bottom - 4);
+    paint();
   }
 
   function scrollTarget() {
@@ -168,15 +184,18 @@
     if (!st.active) { st.active = true; ensureUI(); say(`已連接${layout(pad).name}：左搖桿移動、${layout(pad).okLabel} 點擊、按 − 看全部按鍵`, 4500); }
     const L = layout(pad), ax = pad.axes;
     // 左搖桿：游標（加速度曲線，小推精準、大推快速）
-    const lx = dz(ax[0] || 0), ly = dz(ax[1] || 0);
+    const rx = ax[0] || 0, ryL = ax[1] || 0, mag = Math.hypot(rx, ryL);
+    const DZ = 0.16;                                   // 圓形死區：搖桿回中有點偏也不會飄
+    const lx = mag > DZ ? rx / mag * (mag - DZ) / (1 - DZ) : 0, ly = mag > DZ ? ryL / mag * (mag - DZ) / (1 - DZ) : 0;
     if (lx || ly) {
-      const m = Math.hypot(lx, ly), sp = 3 + 22 * m * m;
-      st.x = clamp(st.x + lx / m * sp * m, 2, innerWidth - 2); st.y = clamp(st.y + ly / m * sp * m, 2, innerHeight - 2);
+      const m = Math.min(1, Math.hypot(lx, ly)), sp = 0.8 + 6 * m + 20 * Math.pow(m, 3);   // 輕推每格不到 2px，推到底很快
+      st.x = clamp(st.x + lx / m * sp, 2, innerWidth - 2); st.y = clamp(st.y + ly / m * sp, 2, innerHeight - 2);
+      st.moving = true;
       // 推到上下邊緣就順便捲動
       if (st.y <= 4 && ly < 0) scrollTarget().scrollBy({ top: ly * 18, behavior: 'instant' });
       if (st.y >= innerHeight - 4 && ly > 0) scrollTarget().scrollBy({ top: ly * 18, behavior: 'instant' });
       paint();
-    }
+    } else if (st.moving) { st.moving = false; assist(); }
     // 右搖桿：捲動（單支 Joy-Con 沒有右搖桿，可用 ZL／ZR 或十字鍵）
     const ry = dz(ax[3] || 0, 0.2);
     if (ry) { scrollTarget().scrollBy({ top: Math.sign(ry) * Math.pow(Math.abs(ry), 1.6) * 28, behavior: 'instant' }); paint(); }

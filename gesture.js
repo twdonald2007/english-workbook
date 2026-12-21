@@ -23,7 +23,7 @@
 
   function buildUI() {
     cursor = document.createElement('div'); cursor.className = 'gx-cursor'; cursor.hidden = true;
-    document.body.appendChild(cursor);
+    document.documentElement.appendChild(cursor);   // 放在 <html>：body 有字級縮放，放 body 會畫歪
     ui = document.createElement('div'); ui.className = 'gx-panel';
     ui.innerHTML = `<div class="gx-cam"><video playsinline muted></video><canvas></canvas></div>
       <div class="gx-side"><p class="gx-status" aria-live="polite">啟動中…</p>
