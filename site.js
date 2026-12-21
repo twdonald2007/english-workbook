@@ -174,9 +174,16 @@
     }
   }
 
+  /* 手勢控制：按鈕在頂部列，程式等需要時才載入 */
+  function gestureLoader() {
+    if (!document.querySelector('.site-bar') || document.querySelector('script[data-gesture]')) return;
+    const s = document.createElement('script'); s.src = 'gesture.js'; s.defer = true; s.dataset.gesture = '1';
+    document.body.appendChild(s);
+  }
+
   function init() {
     document.body.insertAdjacentHTML('afterbegin', bar());
-    textSize(); tidyOldNav(); recordMenu(); bookLayout(); closeMenusOnOutsideClick(); toTop(); rememberVisit(); primaryButtons(); mobileUI();
+    textSize(); tidyOldNav(); recordMenu(); bookLayout(); closeMenusOnOutsideClick(); toTop(); rememberVisit(); primaryButtons(); mobileUI(); gestureLoader();
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
