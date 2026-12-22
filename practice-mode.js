@@ -5,6 +5,8 @@
   const UNIT = EXAM.unit;
   const MODE_KEY = 'workbook.practice-mode';
   const SEEN_KEY = `workbook.practice-hints.unit${UNIT}`;
+  const SCOPE_KEY = `workbook.practice-parts.unit${UNIT}`;
+  const ALL = [...new Set(EXAM.questions.map(q => q.part))].sort();
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const load = (k, d) => { try { const v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch { return d; } };
   const save = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* 不保存 */ } };
@@ -12,6 +14,10 @@
   let on = load(MODE_KEY, false) === true;
   let seen = load(SEEN_KEY, {});
   let DATA = null;
+  let scope = load(SCOPE_KEY, ALL).filter(p => ALL.includes(p)); if (!scope.length) scope = ALL.slice();
+  let checked = null;            // 練習批改的結果（不存進交卷紀錄）
+  const scoped = () => on && scope.length < ALL.length;
+  const partName = p => p.toUpperCase();
 
   const PART_NOTE = {
     a: '先看懂字庫每個字的詞性和意思，再填空。每題的提示依序是：要填的詞性與字形 → 關鍵線索 → 首字母。',
@@ -43,7 +49,7 @@
     bar.prepend(b);
     b.addEventListener('click', () => {
       on = !on; save(MODE_KEY, on); paintButton();
-      if (on) loadData(refresh); else clear();
+      if (on) loadData(refresh); else { clear(); try { render(); } catch { /* 舊版頁面 */ } }
     });
     paintButton();
   }
@@ -57,6 +63,11 @@
 
   function clear() {
     document.getElementById('pmGloss')?.remove();
+    document.getElementById('pmScope')?.remove();
+    document.getElementById('pmResult')?.remove();
+    document.querySelectorAll('.pm-out').forEach(n => n.classList.remove('pm-out'));
+    document.querySelectorAll('.pm-mark').forEach(n => n.remove());
+    checked = null;
     document.querySelectorAll('.pm-hints').forEach(n => n.remove());
     document.querySelectorAll('.pm-drop').forEach(n => n.classList.remove('pm-drop'));
     document.querySelectorAll('.pm-instant').forEach(n => n.remove());
@@ -127,6 +138,78 @@
     });
   }
 
+  /* ---------- 選擇要練哪幾個 Part ---------- */
+  function scopeBar() {
+    let bar = document.getElementById('pmScope');
+    const sections = document.getElementById('sections');
+    if (!bar) { bar = document.createElement('div'); bar.id = 'pmScope'; bar.className = 'pm-scope'; sections.before(bar); }
+    const key = scope.join('');
+    if (bar.dataset.key === key) return;
+    bar.dataset.key = key;
+    bar.innerHTML = `<span class="pm-scope-label">這次要練：</span>${ALL.map(p => `<button type="button" data-scope="${p}" aria-pressed="${scope.includes(p)}">${partName(p)}</button>`).join('')}
+      <button type="button" class="pm-scope-all" data-scope="*">${scope.length === ALL.length ? '只練 B、E' : '全部'}</button>
+      <span class="pm-scope-note">${scope.length === ALL.length ? '全部 Part 時交卷會正式記錄。' : '只批改選了的 Part，結果不會存進交卷紀錄。'}</span>`;
+  }
+  function setScope(next) {
+    scope = ALL.filter(p => next.includes(p)); if (!scope.length) return;
+    save(SCOPE_KEY, scope); checked = null;
+    document.getElementById('pmResult')?.remove(); document.querySelectorAll('.pm-mark').forEach(n => n.remove());
+    applyScope();
+    if (!scoped()) { try { updateProgress(); } catch { /* 舊版頁面 */ } }
+    refresh();
+  }
+  function applyScope() {
+    const sc = scoped();
+    document.querySelectorAll('#sections [data-part], .book-toc .sub [data-part]').forEach(b => b.classList.toggle('pm-out', sc && !scope.includes(b.dataset.part)));
+    const cur = curPart();
+    if (sc && cur && !scope.includes(cur) && typeof changePart === 'function') changePart(scope[0]);
+    paintProgress();
+  }
+  const done = (q, src) => q.part === 'f' ? Array.isArray(src[q.id]) && src[q.id].length === 2 && src[q.id].every(t => String(t).trim()) : !!Unit1Core.answerText(q, src);
+  function scopeQs() { return EXAM.questions.filter(q => scope.includes(q.part)); }
+  let painting = false;
+  function paintProgress() {
+    if (!scoped() || isLocked()) return;
+    const src = answers(), qs = scopeQs(), n = qs.filter(q => done(q, src)).length, names = scope.map(partName).join('、');
+    const prog = document.getElementById('progress'), btn = document.getElementById('submitBtn');
+    painting = true;
+    const t1 = `練習 ${names}：已完成 ${n}／${qs.length} 題`, t2 = `練習批改（${names}）`;
+    if (prog && prog.textContent !== t1) prog.textContent = t1;
+    if (btn && btn.textContent !== t2) btn.textContent = t2;
+    painting = false;
+  }
+  function practiceGrade() {
+    const qs = scopeQs(), res = Unit1Core.grade({ questions: qs }, answers());
+    checked = Object.fromEntries(res.results.map(r => [r.id, r]));
+    let box = document.getElementById('pmResult');
+    if (!box) { box = document.createElement('section'); box.id = 'pmResult'; box.className = 'pm-result'; document.getElementById('pmScope').after(box); }
+    const per = scope.map(p => { const ids = qs.filter(q => q.part === p).map(q => q.id), ok = ids.filter(id => checked[id].score).length; return `<li><b>${partName(p)}</b> ${ok}／${ids.length}</li>`; }).join('');
+    const pct = res.total ? Math.round(res.score / res.total * 100) : 0;
+    box.innerHTML = `<div class="pm-result-head"><span class="pm-tag">練習批改</span><h3>${res.score}／${res.total} <small>· ${pct}%</small></h3></div>
+      <ul class="pm-result-parts">${per}</ul>
+      <p class="pm-result-note">${res.blank ? `有 ${res.blank} 題還沒作答，算答錯。` : ''}每題下面都標了對錯和正確答案。這次結果不會存進交卷紀錄和學習分析。</p>
+      <div class="pm-result-actions"><button type="button" data-pm="hide">收起批改，繼續作答</button><button type="button" data-pm="redo">清空 ${scope.map(partName).join('、')} 重做</button></div>`;
+    box.querySelector('[data-pm="hide"]').addEventListener('click', () => { checked = null; box.remove(); document.querySelectorAll('.pm-mark').forEach(n => n.remove()); });
+    box.querySelector('[data-pm="redo"]').addEventListener('click', () => {
+      if (!state.draft) return;
+      qs.forEach(q => { delete state.draft.answers[q.id]; delete seen[q.id]; });
+      save(SEEN_KEY, seen); checked = null; box.remove();
+      try { recordChange(); } catch { /* 舊版頁面 */ }
+      render(); window.scrollTo({ top: document.getElementById('pmScope').getBoundingClientRect().top + scrollY - 80 });
+    });
+    document.querySelectorAll('.pm-mark').forEach(n => n.remove());
+    refresh(); box.scrollIntoView({ block: 'start' });
+  }
+  function markArticle(article) {
+    article.querySelector('.pm-mark')?.remove();
+    const r = checked && checked[article.id]; if (!r) return;
+    const q = QS[article.id];
+    const m = document.createElement('div');
+    m.className = `pm-mark pm-instant ${r.score ? 'ok' : 'no'}`;
+    m.innerHTML = `<p class="pm-verdict">${r.score ? '答對' : r.blank ? `沒作答，答案是 <b lang="en">${esc(q.answer)}</b>` : `答錯（你寫 <span lang="en">${esc(r.user)}</span>），答案是 <b lang="en">${esc(q.answer)}</b>`}</p>${!r.score && q.why ? `<p>${esc(q.why)}</p>` : ''}`;
+    article.appendChild(m);
+  }
+
   let queued = false;
   function refresh() {
     if (queued) return; queued = true;
@@ -136,8 +219,12 @@
       if (!on || !DATA) return;
       const p = curPart();
       if (isLocked() || !p) { clear(); return; }
+      scopeBar();
+      if (scoped() && !scope.includes(p)) { applyScope(); return; }
+      document.querySelectorAll('#sections [data-part], .book-toc .sub [data-part]').forEach(b => b.classList.toggle('pm-out', scoped() && !scope.includes(b.dataset.part)));
+      paintProgress();
       glossPanel(p);
-      document.querySelectorAll('#paper article.q').forEach(decorate);
+      document.querySelectorAll('#paper article.q').forEach(a => { decorate(a); markArticle(a); });
     });
   }
 
@@ -150,6 +237,21 @@
     save(SEEN_KEY, seen);
     const art = document.getElementById(id); if (art) decorate(art);
   });
+
+  document.addEventListener('click', e => {
+    const b = e.target.closest('[data-scope]'); if (!b) return;
+    const v = b.dataset.scope;
+    if (v === '*') setScope(scope.length === ALL.length ? ['b', 'e'] : ALL);
+    else setScope(scope.includes(v) ? scope.filter(x => x !== v) : [...scope, v]);
+  });
+  document.addEventListener('click', e => {
+    if (!scoped() || isLocked()) return;
+    const t = e.target.closest('#submitBtn, #prevBtn, #nextBtn'); if (!t) return;
+    e.stopImmediatePropagation(); e.preventDefault();
+    if (t.id === 'submitBtn') return practiceGrade();
+    const i = scope.indexOf(curPart()), next = scope[i + (t.id === 'nextBtn' ? 1 : -1)];
+    if (next) changePart(next);
+  }, true);
 
   document.addEventListener('change', e => {
     if (!on || !DATA || isLocked()) return;
@@ -164,6 +266,8 @@
       if (g && g.dataset.part !== curPart()) g.dataset.part = '';
       refresh();
     });
+    const pObs = new MutationObserver(() => { if (!painting) paintProgress(); });
+    ['progress', 'submitBtn'].forEach(id => { const el = document.getElementById(id); if (el) pObs.observe(el, { childList: true, characterData: true, subtree: true }); });
     ['paper', 'partTitle', 'result'].forEach(id => { const el = document.getElementById(id); if (el) obs.observe(el, { childList: true, subtree: id !== 'paper' ? true : false, characterData: true }); });
     if (on) loadData(refresh);
   }

@@ -179,7 +179,7 @@
     if (!document.querySelector('.site-bar') || document.querySelector('script[data-gesture]')) return;
     const s = document.createElement('script'); s.src = 'gesture.js?v=85e558b2'; s.defer = true; s.dataset.gesture = '1';
     document.body.appendChild(s);
-    const g = document.createElement('script'); g.src = 'gamepad.js?v=664ab42a'; g.defer = true;   // Switch／一般手把
+    const g = document.createElement('script'); g.src = 'gamepad.js?v=55bc19a6'; g.defer = true;   // Switch／一般手把
     document.body.appendChild(g);
   }
 

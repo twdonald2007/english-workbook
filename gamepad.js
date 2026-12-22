@@ -160,7 +160,7 @@
   }
 
   function switchPart(step) {
-    const tabs = [...document.querySelectorAll('#sections button[data-part]')]; if (!tabs.length) return;
+    const tabs = [...document.querySelectorAll('#sections button[data-part]')].filter(b => !b.classList.contains('pm-out')); if (!tabs.length) return;
     let cur = -1; try { cur = tabs.findIndex(b => b.dataset.part === part); } catch { /* 非單元頁 */ }
     if (cur < 0) cur = Math.max(0, tabs.findIndex(b => b.getAttribute('aria-selected') === 'true' || b.classList.contains('active')));
     const next = tabs[clamp(cur + step, 0, tabs.length - 1)]; if (next && next !== tabs[cur]) { next.click(); say(`Part ${next.dataset.part.toUpperCase()}`, 1200); }
