@@ -180,7 +180,10 @@
       "accepted": [
         "deficient"
       ],
-      "options": ["inadequate", "deficient"],
+      "options": [
+        "inadequate",
+        "deficient"
+      ],
       "why": "deficient in vitamins 是缺乏維他命的固定搭配。inadequate 也有不足義，但本題的 in vitamins 配 deficient 最自然。",
       "tip": "be deficient in + 所缺物質；inadequate for + 用途。",
       "guess": "先看保留的 in，回想 deficient in；不能只因兩字中文都像「不足」便互換。"
@@ -194,7 +197,10 @@
       "accepted": [
         "plot"
       ],
-      "options": ["tale", "plot"],
+      "options": [
+        "tale",
+        "plot"
+      ],
       "why": "plot 是電影的情節結構；characters 與 plot 是評論故事的兩個面向。tale 較常指一則故事。",
       "tip": "a weak plot／convincing characters；電影評論常見搭配。",
       "guess": "看到 film、characters、weak，優先選描述情節安排的 plot；tale 通常是整則故事的名稱。"
@@ -208,7 +214,10 @@
       "accepted": [
         "transition"
       ],
-      "options": ["transit", "transition"],
+      "options": [
+        "transit",
+        "transition"
+      ],
       "why": "transition 是由一種制度轉變到另一種；transit 常指運輸或經過某地。",
       "tip": "transition from A to B；制度、階段改變用 transition。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：transition from A to B；制度、階段改變用 transition。"
@@ -222,7 +231,10 @@
       "accepted": [
         "appropriate"
       ],
-      "options": ["appropriate", "correct"],
+      "options": [
+        "appropriate",
+        "correct"
+      ],
       "why": "appropriate 是適合某種場合，符合上班的穿著要求；correct 偏對錯。",
       "tip": "be appropriate for a situation；衣著場合談合適程度。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：be appropriate for a situation；衣著場合談合適程度。"
@@ -236,7 +248,10 @@
       "accepted": [
         "proprietor"
       ],
-      "options": ["proprietor", "landlord"],
+      "options": [
+        "proprietor",
+        "landlord"
+      ],
       "why": "proprietor 是企業或報社所有人；landlord 通常是房東、出租物業的人。",
       "tip": "newspaper proprietor；出租房屋對應 landlord。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：newspaper proprietor；出租房屋對應 landlord。"
@@ -250,7 +265,10 @@
       "accepted": [
         "communes"
       ],
-      "options": ["societies", "communes"],
+      "options": [
+        "societies",
+        "communes"
+      ],
       "why": "communes 指共同生活的群體或公社，符合 isolated 和 living in；societies 泛指社會或協會。",
       "tip": "isolated communes 強調小群體共同居住。",
       "guess": "先把 living in isolated 看作「住在與外界隔絕的聚落」，找具體共同生活群體，而非泛指整個社會。"
@@ -264,7 +282,10 @@
       "accepted": [
         "convened"
       ],
-      "options": ["convened", "gathered"],
+      "options": [
+        "convened",
+        "gathered"
+      ],
       "why": "convene a meeting 是召開會議；gather 常是聚集人員，不能同樣自然地說 gather a meeting。",
       "tip": "convene a meeting；gather people。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：convene a meeting；gather people。"
@@ -278,7 +299,10 @@
       "accepted": [
         "satellites"
       ],
-      "options": ["stations", "satellites"],
+      "options": [
+        "stations",
+        "satellites"
+      ],
       "why": "communication satellites 是通訊衛星；in space 和電視頻道提供直接線索。",
       "tip": "communication satellite；stations 通常需要不同的具體語境。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：communication satellite；stations 通常需要不同的具體語境。"
@@ -292,7 +316,10 @@
       "accepted": [
         "issue"
       ],
-      "options": ["issue", "topic"],
+      "options": [
+        "issue",
+        "topic"
+      ],
       "why": "issue 在此是需要社會與政治處理的議題；topic 泛指談論主題。",
       "tip": "social／political issue 常指須討論解決的問題。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：social／political issue 常指須討論解決的問題。"
@@ -306,7 +333,10 @@
       "accepted": [
         "deviate"
       ],
-      "options": ["divert", "deviate"],
+      "options": [
+        "divert",
+        "deviate"
+      ],
       "why": "deviate from 是偏離；divert 常需受詞，如 divert traffic 或 divert attention。",
       "tip": "deviate from a plan／route／norm。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：deviate from a plan／route／norm。"
@@ -320,7 +350,10 @@
       "accepted": [
         "factor"
       ],
-      "options": ["factor", "idea"],
+      "options": [
+        "factor",
+        "idea"
+      ],
       "why": "factor 是促成結果的因素，高教育水平是解釋經濟成功的因素。",
       "tip": "reasons behind success 提示 causal factor，而非一般 idea。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：reasons behind success 提示 causal factor，而非一般 idea。"
@@ -334,7 +367,10 @@
       "accepted": [
         "abandoned"
       ],
-      "options": ["abandoned", "left"],
+      "options": [
+        "abandoned",
+        "left"
+      ],
       "why": "abandon an attempt 是放棄嘗試；leave 不會自然表達停止這次發射嘗試。",
       "tip": "abandon an attempt／plan／project。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：abandon an attempt／plan／project。"
@@ -684,7 +720,11 @@
       "accepted": [
         "adjust"
       ],
-      "options": ["move", "adjust", "change"],
+      "options": [
+        "move",
+        "adjust",
+        "change"
+      ],
       "why": "adjust the focus 是調校焦距，使投影文字清晰；move 和 change 沒有這麼精確表達微調設定。",
       "tip": "adjust the focus／volume／settings。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：adjust the focus／volume／settings。"
@@ -698,7 +738,11 @@
       "accepted": [
         "superficial"
       ],
-      "options": ["minute", "superficial", "microscopic"],
+      "options": [
+        "minute",
+        "superficial",
+        "microscopic"
+      ],
       "why": "superficial 是表面的，與 basic structure 沒變形成對照。microscopic 和 minute 強調極小，不直接表達只改外表。",
       "tip": "superficial changes 與 fundamental／structural changes 對比。",
       "guess": "抓後半句 not change the basic structure，就可猜前半是「表面改動」；不是單純說改動尺寸很小。"
@@ -712,7 +756,11 @@
       "accepted": [
         "maximum"
       ],
-      "options": ["highest", "biggest", "maximum"],
+      "options": [
+        "highest",
+        "biggest",
+        "maximum"
+      ],
       "why": "maximum speed limit 是最高速度限制，maximum 強調規定的上限；此處只按教材句子選詞。",
       "tip": "maximum／minimum + 限額或數值；別把一般 biggest 用在速度限制。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：maximum／minimum + 限額或數值；別把一般 biggest 用在速度限制。"
@@ -726,7 +774,11 @@
       "accepted": [
         "circumstances"
       ],
-      "options": ["places", "circumstances", "times"],
+      "options": [
+        "places",
+        "circumstances",
+        "times"
+      ],
       "why": "in special circumstances 是在特殊情況下，這裡談影響裁判的情況，而非特定地點或時間。",
       "tip": "in／under special circumstances。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：in／under special circumstances。"
@@ -740,7 +792,11 @@
       "accepted": [
         "revealed"
       ],
-      "options": ["revealed", "explained", "displayed"],
+      "options": [
+        "revealed",
+        "explained",
+        "displayed"
+      ],
       "why": "reveal that 是揭露某個先前不明的事實；調查結果揭露公司蓄意欺騙。",
       "tip": "results revealed that…；display 通常直接接展示的物品或數據。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：results revealed that…；display 通常直接接展示的物品或數據。"
@@ -754,7 +810,11 @@
       "accepted": [
         "image"
       ],
-      "options": ["image", "picture", "style"],
+      "options": [
+        "image",
+        "picture",
+        "style"
+      ],
       "why": "positive image 是正面形象，符合行銷塑造公司或產品形象的目的。",
       "tip": "create／build a positive image。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：create／build a positive image。"
@@ -768,7 +828,11 @@
       "accepted": [
         "drama"
       ],
-      "options": ["play", "acting", "drama"],
+      "options": [
+        "play",
+        "acting",
+        "drama"
+      ],
       "why": "drama 指戲劇作品或這類節目，能概括電視、廣播及劇院。acting 是演技或表演活動，與原書所指的節目類型不同。",
       "tip": "drama 作泛指戲劇的不可數名詞；a play 是一齣戲，通常需冠詞。",
       "guess": "可先排除裸用的單數 play；drama 與 acting 都可聯想到表演，須再靠「媒介中的戲劇」這個語意選 drama，句型不足以保證猜中。"
@@ -782,7 +846,11 @@
       "accepted": [
         "motive"
       ],
-      "options": ["motive", "objective", "purpose"],
+      "options": [
+        "motive",
+        "objective",
+        "purpose"
+      ],
       "why": "motive 是行為背後的動機，特別常用於犯罪原因。",
       "tip": "a motive for murder／have no motive。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：a motive for murder／have no motive。"
@@ -796,7 +864,11 @@
       "accepted": [
         "orientate"
       ],
-      "options": ["orientate", "instruct", "introduce"],
+      "options": [
+        "orientate",
+        "instruct",
+        "introduce"
+      ],
       "why": "orientate students 是幫新生熟悉環境，對應 settle into university life。introduce 通常要說把誰介紹給誰或讓人認識甚麼，這裡不完整表達迎新適應。",
       "tip": "orientate new students；introduce someone to something／someone。",
       "guess": "settle into 是解釋線索；introduce 後沒有 to 大學生活這類補語，先降低它的可能性。"
@@ -810,7 +882,11 @@
       "accepted": [
         "explicit"
       ],
-      "options": ["explicit", "complete", "total"],
+      "options": [
+        "explicit",
+        "complete",
+        "total"
+      ],
       "why": "explicit 是清楚明確的；指令不明確導致誤解，符合本題因果。complete 是完整，雖有語意可能，原書選 explicit 強調明確程度。",
       "tip": "explicit instructions＝明確指示；not fully explicit 是不夠明白。",
       "guess": "fully 修飾 explicit 自然；total 較難用 fully 修飾。剩下 complete 與 explicit 仍要靠語意，錯誤執行較直接指向指令不明。"
@@ -824,7 +900,11 @@
       "accepted": [
         "contaminated"
       ],
-      "options": ["poisoned", "polluted", "contaminated"],
+      "options": [
+        "poisoned",
+        "polluted",
+        "contaminated"
+      ],
       "why": "contaminated with 是被有害物質或病原污染，此處按教材語句指輸血受病毒污染。",
       "tip": "contaminated with + 污染物；精確名稱是 HIV，原題沿用較舊稱呼。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：contaminated with + 污染物；精確名稱是 HIV，原題沿用較舊稱呼。"
@@ -838,7 +918,11 @@
       "accepted": [
         "contact"
       ],
-      "options": ["approach", "contact", "touch"],
+      "options": [
+        "approach",
+        "contact",
+        "touch"
+      ],
       "why": "make contact with 是與某人取得聯繫；另兩詞不能構成這個固定搭配。",
       "tip": "make contact with；若用 touch 則是 get／keep in touch with。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：make contact with；若用 touch 則是 get／keep in touch with。"
@@ -852,7 +936,11 @@
       "accepted": [
         "appreciate"
       ],
-      "options": ["value", "respect", "appreciate"],
+      "options": [
+        "value",
+        "respect",
+        "appreciate"
+      ],
       "why": "would appreciate some help 是禮貌表示希望並感謝協助；respect 和 value 不能同樣自然表達這個請求。",
       "tip": "I would appreciate + 名詞／your doing…。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：I would appreciate + 名詞／your doing…。"

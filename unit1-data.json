@@ -207,7 +207,10 @@
       "accepted": [
         "evident"
       ],
-      "options": ["evident", "visible"],
+      "options": [
+        "evident",
+        "visible"
+      ],
       "why": "evident 表示事實明顯；visible 偏肉眼可見。",
       "tip": "it became evident that + 子句。",
       "guess": "看到 that 引出抽象事實，優先選 evident。"
@@ -221,7 +224,10 @@
       "accepted": [
         "publishes"
       ],
-      "options": ["publishes", "makes"],
+      "options": [
+        "publishes",
+        "makes"
+      ],
       "why": "publish books 是出版書籍；makes 太籠統。此題只比較教材用詞。",
       "tip": "publish a book／journal。",
       "guess": "書籍從編輯到發行，找專門動詞 publishes。"
@@ -235,7 +241,10 @@
       "accepted": [
         "involving"
       ],
-      "options": ["including", "involving"],
+      "options": [
+        "including",
+        "involving"
+      ],
       "why": "involving 表示事故涉及哪些車輛；including 較像列舉某集合中的部分。",
       "tip": "an accident involving + 人／車輛。",
       "guess": "先把句意改成「事故牽涉了……」，選 involving。"
@@ -249,7 +258,10 @@
       "accepted": [
         "negative"
       ],
-      "options": ["bleak", "negative"],
+      "options": [
+        "bleak",
+        "negative"
+      ],
       "why": "negative view 是負面看法；bleak 更常形容黯淡的前景。",
       "tip": "a negative view of；a bleak future／outlook。",
       "guess": "對政治人物的評價偏負面，用 negative；bleak 可留給未來景況。"
@@ -263,7 +275,10 @@
       "accepted": [
         "environment"
       ],
-      "options": ["environment", "ecology"],
+      "options": [
+        "environment",
+        "ecology"
+      ],
       "why": "environment 是環境；ecology 常指生態關係或研究生態的學科。",
       "tip": "pollution affects the environment。",
       "guess": "看到 pollution 和 effect on，先找被污染的環境。"
@@ -277,7 +292,10 @@
       "accepted": [
         "evaluate"
       ],
-      "options": ["evaluate", "judge"],
+      "options": [
+        "evaluate",
+        "judge"
+      ],
       "why": "evaluate 是有系統地評估，適合專家評估教育制度。",
       "tip": "evaluate a system／programme。",
       "guess": "experts 前往研究整套制度，比一般 judge 更貼近正式評估。"
@@ -291,7 +309,10 @@
       "accepted": [
         "range"
       ],
-      "options": ["variety", "range"],
+      "options": [
+        "variety",
+        "range"
+      ],
       "why": "range of resources 指資源的涵蓋範圍；原書選 range。variety 也有多樣的意思，不應視為任何情況都錯。",
       "tip": "an excellent／wide range of resources。",
       "guess": "books、journals 等涵蓋多類資源，選強調範圍的 range；兩者接近時按常見搭配判斷。"
@@ -305,7 +326,10 @@
       "accepted": [
         "modified"
       ],
-      "options": ["modified", "adjusted"],
+      "options": [
+        "modified",
+        "adjusted"
+      ],
       "why": "modify 是修改設計，符合增加無障礙出入設施。adjust 常偏調校設定或位置。",
       "tip": "modify a design／building。",
       "guess": "要改建築設計而非扭動設定，選 modified。"
@@ -319,7 +343,10 @@
       "accepted": [
         "restricted"
       ],
-      "options": ["narrowed", "restricted"],
+      "options": [
+        "narrowed",
+        "restricted"
+      ],
       "why": "restrict 是限制，缺乏宿位限制收生擴展；narrow 偏縮窄範圍或寬度。",
       "tip": "restrict expansion／growth。",
       "guess": "床位不足讓計劃做不到，猜「限制」，而非物理上變窄。"
@@ -333,7 +360,10 @@
       "accepted": [
         "derive"
       ],
-      "options": ["derive", "acquire"],
+      "options": [
+        "derive",
+        "acquire"
+      ],
       "why": "derive enjoyment from 是從某經驗得到樂趣。",
       "tip": "derive satisfaction／enjoyment from。",
       "guess": "from 已印好，再配 enjoyment，優先回想 derive…from。"
@@ -347,7 +377,10 @@
       "accepted": [
         "varies"
       ],
-      "options": ["fluctuates", "varies"],
+      "options": [
+        "fluctuates",
+        "varies"
+      ],
       "why": "vary from place to place 是各地不同；fluctuate 偏隨時間上下波動。",
       "tip": "vary from country to country。",
       "guess": "比較的是不同國家，不是同一數值的時間起伏，選 varies。"
@@ -361,7 +394,10 @@
       "accepted": [
         "pursued"
       ],
-      "options": ["pursued", "followed"],
+      "options": [
+        "pursued",
+        "followed"
+      ],
       "why": "pursue 是追捕，符合警方試圖抓到劫匪；follow 只是跟隨。",
       "tip": "pursue criminals；catch 提示追捕目的。",
       "guess": "看到 unable to catch，反推前面是在追捕。"
@@ -375,7 +411,10 @@
       "accepted": [
         "consists of"
       ],
-      "options": ["includes", "consists of"],
+      "options": [
+        "includes",
+        "consists of"
+      ],
       "why": "consists of 列出整體的全部構成，30% 加 70% 正好是全部。includes 可表示包含，原書最佳答案選 consists of。",
       "tip": "whole consists of parts；includes 不一定列盡。",
       "guess": "先加百分比，剛好 100%，選明確表示全部組成的 consists of。"
@@ -739,7 +778,11 @@
       "accepted": [
         "assess"
       ],
-      "options": ["measure", "assess", "judge"],
+      "options": [
+        "measure",
+        "assess",
+        "judge"
+      ],
       "why": "assess 是評估作業表現，之後給詳細回饋。",
       "tip": "assess work／performance；will 後用原形。",
       "guess": "feedback 和 improve writing 提示評核作業，而非量長度 measure。"
@@ -753,7 +796,11 @@
       "accepted": [
         "dominate"
       ],
-      "options": ["oppress", "dominate", "overwhelm"],
+      "options": [
+        "oppress",
+        "dominate",
+        "overwhelm"
+      ],
       "why": "dominate the discussion 是主導、壟斷討論，與人人參與相反。",
       "tip": "dominate a discussion。",
       "guess": "rather than 後找讓一人控制討論的動詞；oppress 偏壓迫人。"
@@ -767,7 +814,11 @@
       "accepted": [
         "definite"
       ],
-      "options": ["certain", "absolute", "definite"],
+      "options": [
+        "certain",
+        "absolute",
+        "definite"
+      ],
       "why": "definite 是確切的；只能說 25–30 歲，無法給出確切歲數。",
       "tip": "a definite age／answer；與範圍估計對照。",
       "guess": "看到 between 25 and 30，猜缺乏「確定數字」；本題 age 最自然配 definite。"
@@ -781,7 +832,11 @@
       "accepted": [
         "approach"
       ],
-      "options": ["approach", "method", "way"],
+      "options": [
+        "approach",
+        "method",
+        "way"
+      ],
       "why": "approach to a problem 是處理問題的方法，符合印好的 to。",
       "tip": "an approach to a problem。",
       "guess": "先用空格後 to 排除一般 way of／method of 的搭配。"
@@ -795,7 +850,11 @@
       "accepted": [
         "potential"
       ],
-      "options": ["possible", "theoretical", "potential"],
+      "options": [
+        "possible",
+        "theoretical",
+        "potential"
+      ],
       "why": "potential risk 是潛在風險；potential health risk 是自然搭配。",
       "tip": "potential risk／danger。",
       "guess": "描述可能面對但未必發生的風險，選 potential；theoretical 偏純理論。"
@@ -809,7 +868,11 @@
       "accepted": [
         "elements"
       ],
-      "options": ["sections", "elements", "aspects"],
+      "options": [
+        "sections",
+        "elements",
+        "aspects"
+      ],
       "why": "oxygen、hydrogen 是化學元素 elements。",
       "tip": "namely 引出具體例子，可反推名詞類別。",
       "guess": "只要認出氧與氫是元素，便可排除一般部分 sections 和方面 aspects。"
@@ -823,7 +886,11 @@
       "accepted": [
         "components"
       ],
-      "options": ["parts", "pieces", "components"],
+      "options": [
+        "parts",
+        "pieces",
+        "components"
+      ],
       "why": "components 是組成機器的零組件，最精確描述電腦內部部件；parts 也可泛指部件，原書選 components。",
       "tip": "electronic／computer components。",
       "guess": "repair、inside computer 提示有功能的零組件，選 components 而非泛稱 pieces。"
@@ -837,7 +904,11 @@
       "accepted": [
         "compensate"
       ],
-      "options": ["adjust", "redress", "compensate"],
+      "options": [
+        "adjust",
+        "redress",
+        "compensate"
+      ],
       "why": "compensate for 是補償，較高薪資補償較高生活費。",
       "tip": "compensate for + 損失／不利條件。",
       "guess": "先看已印 for，找 compensate for；redress 常直接接 grievance 等受詞。"
@@ -851,7 +922,11 @@
       "accepted": [
         "subsequent"
       ],
-      "options": ["subsequent", "following", "succeeding"],
+      "options": [
+        "subsequent",
+        "following",
+        "succeeding"
+      ],
       "why": "subsequent 是其後的，與 instantly 對照，描述稍後的輻射病。",
       "tip": "subsequent + 名詞；subsequent to 才是介系詞搭配。",
       "guess": "but 對比當場與之後，選表示其後發生的 subsequent。"
@@ -865,7 +940,11 @@
       "accepted": [
         "distinct"
       ],
-      "options": ["distinct", "distinguished", "diverse"],
+      "options": [
+        "distinct",
+        "distinguished",
+        "diverse"
+      ],
       "why": "distinct 是有明顯差別的；以前服裝有別，現在有共同款式。",
       "tip": "distinct＝不同；diverse＝多樣；distinguished＝傑出的。",
       "guess": "whereas 提示以前和現在差異，選 distinct；不要把 distinguished 當不同。"
@@ -879,7 +958,11 @@
       "accepted": [
         "indicates"
       ],
-      "options": ["claims", "indicates", "points out"],
+      "options": [
+        "claims",
+        "indicates",
+        "points out"
+      ],
       "why": "research indicates that 是研究顯示；claims 偏主張，points out 常由人指出。",
       "tip": "research indicates／shows that…。",
       "guess": "研究結果提供證據，選 indicates；Research 單數，保留 s。"
@@ -893,7 +976,11 @@
       "accepted": [
         "regions"
       ],
-      "options": ["regions", "locations", "places"],
+      "options": [
+        "regions",
+        "locations",
+        "places"
+      ],
       "why": "regions 指大地理區域，符合 Middle East。",
       "tip": "one of the + 最高級 + 複數名詞。",
       "guess": "Middle East 是一個大區域，不是單個位置，選 regions；one of 後需要複數。"
@@ -907,7 +994,11 @@
       "accepted": [
         "prime"
       ],
-      "options": ["prime", "first", "initial"],
+      "options": [
+        "prime",
+        "first",
+        "initial"
+      ],
       "why": "prime cause 指首要原因；initial 是最初，不是排名第一。此為教材例句，並非現時統計。",
       "tip": "prime cause／reason；in second place 提示重要性排名。",
       "guess": "看到 second place，找「首要」而非時間起點，選 prime。"

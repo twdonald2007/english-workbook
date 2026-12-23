@@ -193,7 +193,10 @@
       "accepted": [
         "fate"
       ],
-      "options": ["fate", "destiny"],
+      "options": [
+        "fate",
+        "destiny"
+      ],
       "why": "fate 指某人最後的下場、遭遇（未知的結果）；destiny 指命中注定的未來。",
       "tip": "the fate of … is unknown。",
       "guess": "先找句子裡的意思、詞性或搭配線索：the fate of … is unknown。"
@@ -207,7 +210,10 @@
       "accepted": [
         "process"
       ],
-      "options": ["action", "process"],
+      "options": [
+        "action",
+        "process"
+      ],
       "why": "process 是過程；photosynthesis 是一連串步驟。",
       "tip": "the process by which …。",
       "guess": "先找句子裡的意思、詞性或搭配線索：the process by which …。"
@@ -221,7 +227,10 @@
       "accepted": [
         "bubbles"
       ],
-      "options": ["blobs", "bubbles"],
+      "options": [
+        "blobs",
+        "bubbles"
+      ],
       "why": "bubbles of air 是氣泡；blob 指一團濃稠液體。",
       "tip": "air → bubbles。",
       "guess": "先找句子裡的意思、詞性或搭配線索：air → bubbles。"
@@ -235,7 +244,10 @@
       "accepted": [
         "hostile"
       ],
-      "options": ["unfriendly", "hostile"],
+      "options": [
+        "unfriendly",
+        "hostile"
+      ],
       "why": "be hostile to an idea 是強烈反對某想法；unfriendly 多形容人的態度。",
       "tip": "hostile to the idea。",
       "guess": "先找句子裡的意思、詞性或搭配線索：hostile to the idea。"
@@ -249,7 +261,10 @@
       "accepted": [
         "catalogue"
       ],
-      "options": ["catalogue", "brochure"],
+      "options": [
+        "catalogue",
+        "brochure"
+      ],
       "why": "a catalogue of 是一連串（壞事）；brochure 是宣傳小冊子。",
       "tip": "a whole catalogue of errors。",
       "guess": "先找句子裡的意思、詞性或搭配線索：a whole catalogue of errors。"
@@ -263,7 +278,10 @@
       "accepted": [
         "compel"
       ],
-      "options": ["urge", "compel"],
+      "options": [
+        "urge",
+        "compel"
+      ],
       "why": "compel 是強制；立法有強制力，urge 只是敦促。",
       "tip": "legislation → compel。",
       "guess": "先找句子裡的意思、詞性或搭配線索：legislation → compel。"
@@ -277,7 +295,10 @@
       "accepted": [
         "theft"
       ],
-      "options": ["burglary", "theft"],
+      "options": [
+        "burglary",
+        "theft"
+      ],
       "why": "car theft 是偷車；burglary 是入室竊盜。",
       "tip": "car theft。",
       "guess": "先找句子裡的意思、詞性或搭配線索：car theft。"
@@ -291,7 +312,10 @@
       "accepted": [
         "drained"
       ],
-      "options": ["drained", "emptied"],
+      "options": [
+        "drained",
+        "emptied"
+      ],
       "why": "drain land of water 是排乾土地的水。",
       "tip": "drained of water。",
       "guess": "先找句子裡的意思、詞性或搭配線索：drained of water。"
@@ -305,7 +329,10 @@
       "accepted": [
         "sites"
       ],
-      "options": ["sites", "spots"],
+      "options": [
+        "sites",
+        "spots"
+      ],
       "why": "archaeological sites 是考古遺址。",
       "tip": "archaeological site。",
       "guess": "先找句子裡的意思、詞性或搭配線索：archaeological site。"
@@ -319,7 +346,10 @@
       "accepted": [
         "inferior"
       ],
-      "options": ["inferior", "worse"],
+      "options": [
+        "inferior",
+        "worse"
+      ],
       "why": "inferior 是品質較差的，可單獨使用；worse 需要比較對象。",
       "tip": "inferior ↔ high-quality。",
       "guess": "先找句子裡的意思、詞性或搭配線索：inferior ↔ high-quality。"
@@ -333,7 +363,10 @@
       "accepted": [
         "communicate"
       ],
-      "options": ["communicate", "contact"],
+      "options": [
+        "communicate",
+        "contact"
+      ],
       "why": "communicate with 是與……溝通；contact 是及物動詞，不加 with。",
       "tip": "空格後有 with → communicate。",
       "guess": "先找句子裡的意思、詞性或搭配線索：空格後有 with → communicate。"
@@ -684,7 +717,11 @@
       "accepted": [
         "lectures"
       ],
-      "options": ["classes", "lectures", "lessons"],
+      "options": [
+        "classes",
+        "lectures",
+        "lessons"
+      ],
       "why": "lecture 是大學的講課；give a lecture。",
       "tip": "university + give → lectures。",
       "guess": "先找句子裡的意思、詞性或搭配線索：university + give → lectures。"
@@ -698,7 +735,11 @@
       "accepted": [
         "transparent"
       ],
-      "options": ["transparent", "lucid", "clear"],
+      "options": [
+        "transparent",
+        "lucid",
+        "clear"
+      ],
       "why": "transparent 是透明的，能看穿；lucid 指（說明）清楚易懂。",
       "tip": "see the surface → transparent。",
       "guess": "先找句子裡的意思、詞性或搭配線索：see the surface → transparent。"
@@ -712,7 +753,11 @@
       "accepted": [
         "captured"
       ],
-      "options": ["snared", "captured", "trapped"],
+      "options": [
+        "snared",
+        "captured",
+        "trapped"
+      ],
       "why": "capture 是捕獲、抓到（逃犯）。",
       "tip": "escape ↔ captured。",
       "guess": "先找句子裡的意思、詞性或搭配線索：escape ↔ captured。"
@@ -726,7 +771,11 @@
       "accepted": [
         "inherent"
       ],
-      "options": ["inherent", "inside", "internal"],
+      "options": [
+        "inherent",
+        "inside",
+        "internal"
+      ],
       "why": "inherent 是固有的、本質上的；an inherent part of。",
       "tip": "an + inherent part of。",
       "guess": "先找句子裡的意思、詞性或搭配線索：an + inherent part of。"
@@ -740,7 +789,11 @@
       "accepted": [
         "route"
       ],
-      "options": ["journey", "direction", "route"],
+      "options": [
+        "journey",
+        "direction",
+        "route"
+      ],
       "why": "route towards 是通往……的途徑。",
       "tip": "the route to／towards + 目標。",
       "guess": "先找句子裡的意思、詞性或搭配線索：the route to／towards + 目標。"
@@ -754,7 +807,11 @@
       "accepted": [
         "irrigate"
       ],
-      "options": ["moisten", "irrigate", "fundamental"],
+      "options": [
+        "moisten",
+        "irrigate",
+        "fundamental"
+      ],
       "why": "irrigate 是灌溉農地。",
       "tip": "water + crops → irrigate。",
       "guess": "先找句子裡的意思、詞性或搭配線索：water + crops → irrigate。"
@@ -768,7 +825,11 @@
       "accepted": [
         "defects"
       ],
-      "options": ["mistakes", "failures", "defects"],
+      "options": [
+        "mistakes",
+        "failures",
+        "defects"
+      ],
       "why": "defect 是產品瑕疵。",
       "tip": "quality control → defects。",
       "guess": "先找句子裡的意思、詞性或搭配線索：quality control → defects。"
@@ -782,7 +843,11 @@
       "accepted": [
         "column"
       ],
-      "options": ["column", "string", "line"],
+      "options": [
+        "column",
+        "string",
+        "line"
+      ],
       "why": "column 是直欄；down the left-hand side 指縱向。",
       "tip": "down → column。",
       "guess": "先找句子裡的意思、詞性或搭配線索：down → column。"
@@ -796,7 +861,11 @@
       "accepted": [
         "ratio"
       ],
-      "options": ["number", "quantity", "ratio"],
+      "options": [
+        "number",
+        "quantity",
+        "ratio"
+      ],
       "why": "the ratio of A to B 是 A 與 B 的比例。",
       "tip": "ratio of … to …。",
       "guess": "先找句子裡的意思、詞性或搭配線索：ratio of … to …。"
@@ -810,7 +879,11 @@
       "accepted": [
         "leisure"
       ],
-      "options": ["leisure", "hobby", "relaxation"],
+      "options": [
+        "leisure",
+        "hobby",
+        "relaxation"
+      ],
       "why": "leisure time 是閒暇時間。",
       "tip": "leisure time ↔ overtime。",
       "guess": "先找句子裡的意思、詞性或搭配線索：leisure time ↔ overtime。"

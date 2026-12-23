@@ -30,7 +30,7 @@ code{font-size:14px;padding:1px 6px;border-radius:6px;box-shadow:var(--well)}
 ol.plan li{margin:6px 0}
 .fnote{color:var(--muted);font-size:15px}
 </style>
-<link rel="stylesheet" href="book.css?v=c1dc5ece"><link rel="stylesheet" href="site.css?v=c763d973">
+<link rel="stylesheet" href="book.css?v=c1dc5ece"><link rel="stylesheet" href="site.css?v=d2d9eab0">
 </head>
 <body>
 <header class="page">
@@ -112,10 +112,11 @@ ol.plan li{margin:6px 0}
     return `<div class="tile"><h3>${label}</h3><p class="sub">${n} 題 · A 填空、B 選字、C 句尾配對、D 替換、E 三選一、F 搭配詞</p>${score}<div class="links"><a class="main" href="unit${u}.html">互動答題</a><a href="sources/CYV - Unit${u}.pdf" target="_blank" rel="noopener">課本 PDF</a><a href="sources/CYV - Unit${u} - Answer Key.png" target="_blank" rel="noopener">答案圖</a></div></div>`;
   }).join('');
   const r=read('workbook.readings.answers')||{};
+  const cpq=read('workbook.confucius-practice.v1'),tqq=read('workbook.teacher-quiz.v1');if(cpq&&cpq.last)r['confucius-score']=cpq.last;if(tqq&&tqq.last)r['teacher-score']=tqq.last;
   const cq=read('workbook.confucius-quiz.v1')||{},cqp=[['practice','分題型',n=>`${n}／40`],['phrase','片語',n=>`${n}／30`]].filter(([k])=>cq[k]&&cq[k].last).map(([k,l,f])=>`${l} ${f(cq[k].last.got)}`);
   if(cqp.length){const p=document.querySelector('#cq-tile .tscore');p.textContent=cqp.join(' · ');p.classList.remove('none')}
   document.querySelectorAll('[data-read]').forEach(t=>{const s=r[`${t.dataset.read}-score`];if(s){const p=t.querySelector(".tscore");p.textContent=`練習得分 ${s.got}／${s.total}（${fmt(s.at)}）`;p.classList.remove('none')}});
 })();
 </script>
-<script src="site.js?v=67b945bc"></script></body>
+<script src="site.js?v=f15a0262"></script></body>
 </html>

@@ -179,7 +179,10 @@
       "accepted": [
         "protest"
       ],
-      "options": ["protest", "complaint"],
+      "options": [
+        "protest",
+        "complaint"
+      ],
       "why": "protest against 是抗議；絕食是抗議行動，complaint 多指抱怨或申訴。",
       "tip": "protest against + 反對的對象。",
       "guess": "先找句子裡的意思、詞性或搭配線索：protest against + 反對的對象。"
@@ -193,7 +196,10 @@
       "accepted": [
         "interact"
       ],
-      "options": ["interact", "cooperate"],
+      "options": [
+        "interact",
+        "cooperate"
+      ],
       "why": "interact 指互相作用；cooperate 通常指人或團體合作。",
       "tip": "藥物與酒精的作用選 interact；此處只作詞彙練習。",
       "guess": "先找句子裡的意思、詞性或搭配線索：藥物與酒精的作用選 interact；此處只作詞彙練習。"
@@ -208,7 +214,10 @@
         "Medium-sized",
         "Medium-"
       ],
-      "options": ["Medium-sized", "Middle-sized"],
+      "options": [
+        "Medium-sized",
+        "Middle-sized"
+      ],
       "why": "medium-sized 是中型的慣用形容詞；原卷 Medium- 與後面的 sized 合讀。",
       "tip": "大小規模用 small／medium-sized／large。",
       "guess": "先找句子裡的意思、詞性或搭配線索：大小規模用 small／medium-sized／large。"
@@ -222,7 +231,10 @@
       "accepted": [
         "abnormal"
       ],
-      "options": ["abnormal", "unlikely"],
+      "options": [
+        "abnormal",
+        "unlikely"
+      ],
       "why": "abnormal levels 表示異常水準；unlikely 表示不太可能，不能準確描述測得的異常。",
       "tip": "levels 與正常標準比較，找 abnormal。",
       "guess": "先找句子裡的意思、詞性或搭配線索：levels 與正常標準比較，找 abnormal。"
@@ -236,7 +248,10 @@
       "accepted": [
         "participated"
       ],
-      "options": ["contributed", "participated"],
+      "options": [
+        "contributed",
+        "participated"
+      ],
       "why": "participate in 是參與；contribute 常配 to，表示貢獻。",
       "tip": "先看空格後的 in。",
       "guess": "先找句子裡的意思、詞性或搭配線索：先看空格後的 in。"
@@ -250,7 +265,10 @@
       "accepted": [
         "oblige"
       ],
-      "options": ["force", "oblige"],
+      "options": [
+        "force",
+        "oblige"
+      ],
       "why": "按答案表選 oblige，指以規定要求；force 更強調強迫。",
       "tip": "oblige someone to do＝要求某人做某事。",
       "guess": "先找句子裡的意思、詞性或搭配線索：oblige someone to do＝要求某人做某事。"
@@ -264,7 +282,10 @@
       "accepted": [
         "decline"
       ],
-      "options": ["decline", "decrease"],
+      "options": [
+        "decline",
+        "decrease"
+      ],
       "why": "go into decline 是走向衰退的固定搭配。",
       "tip": "整組記 go into decline。",
       "guess": "先找句子裡的意思、詞性或搭配線索：整組記 go into decline。"
@@ -278,7 +299,10 @@
       "accepted": [
         "tone"
       ],
-      "options": ["style", "tone"],
+      "options": [
+        "style",
+        "tone"
+      ],
       "why": "tone 指氣氛或基調，serious and formal 描述會議基調。",
       "tip": "tone of a meeting＝會議氣氛。",
       "guess": "先找句子裡的意思、詞性或搭配線索：tone of a meeting＝會議氣氛。"
@@ -292,7 +316,10 @@
       "accepted": [
         "commit"
       ],
-      "options": ["perform", "commit"],
+      "options": [
+        "perform",
+        "commit"
+      ],
       "why": "commit a crime／commit crime 是犯罪；perform 不作此搭配。",
       "tip": "crime 前找 commit。",
       "guess": "先找句子裡的意思、詞性或搭配線索：crime 前找 commit。"
@@ -306,7 +333,10 @@
       "accepted": [
         "terminology"
       ],
-      "options": ["vocabulary", "terminology"],
+      "options": [
+        "vocabulary",
+        "terminology"
+      ],
       "why": "terminology 專指某領域術語；vocabulary 較泛指詞彙。",
       "tip": "new subject、special words 提示專門術語。",
       "guess": "先找句子裡的意思、詞性或搭配線索：new subject、special words 提示專門術語。"
@@ -320,7 +350,10 @@
       "accepted": [
         "awe"
       ],
-      "options": ["fright", "awe"],
+      "options": [
+        "fright",
+        "awe"
+      ],
       "why": "in awe of 是敬畏的固定搭配；害怕通常用 frightened of。",
       "tip": "in awe of someone＝敬畏某人。",
       "guess": "先找句子裡的意思、詞性或搭配線索：in awe of someone＝敬畏某人。"
@@ -334,7 +367,10 @@
       "accepted": [
         "appeal"
       ],
-      "options": ["appeal", "claim"],
+      "options": [
+        "appeal",
+        "claim"
+      ],
       "why": "appeal for 是呼籲、請求，符合要求增加教育投資。",
       "tip": "appeal for + 所請求的事物。",
       "guess": "先找句子裡的意思、詞性或搭配線索：appeal for + 所請求的事物。"
@@ -671,7 +707,11 @@
       "accepted": [
         "legal"
       ],
-      "options": ["legal", "compulsory", "binding"],
+      "options": [
+        "legal",
+        "compulsory",
+        "binding"
+      ],
       "why": "legal requirement 是法律規定；courts 提示法律語境。compulsory 也能表達強制，本練習依原書最佳詞計分。",
       "tip": "legal requirement 與 punished in the courts 呼應。",
       "guess": "先找句子裡的意思、詞性或搭配線索：legal requirement 與 punished in the courts 呼應。"
@@ -685,7 +725,11 @@
       "accepted": [
         "revise"
       ],
-      "options": ["reproduce", "revise", "rewrite"],
+      "options": [
+        "reproduce",
+        "revise",
+        "rewrite"
+      ],
       "why": "revise 是修改方案；不一定只是重寫文字，也不是複製。",
       "tip": "revise an offer＝修改提議。",
       "guess": "先找句子裡的意思、詞性或搭配線索：revise an offer＝修改提議。"
@@ -699,7 +743,11 @@
       "accepted": [
         "an adult"
       ],
-      "options": ["an individual", "an adult", "a person"],
+      "options": [
+        "an individual",
+        "an adult",
+        "a person"
+      ],
       "why": "an adult 是成年人，與 child 形成對照。",
       "tip": "child ↔ adult；adult 前用 an。",
       "guess": "先找句子裡的意思、詞性或搭配線索：child ↔ adult；adult 前用 an。"
@@ -713,7 +761,11 @@
       "accepted": [
         "collided"
       ],
-      "options": ["collided", "hit", "crashed"],
+      "options": [
+        "collided",
+        "hit",
+        "crashed"
+      ],
       "why": "collide with 是與某物相撞；hit 通常直接接受詞。",
       "tip": "看 with 選 collided；年代保留教材原句作詞彙練習。",
       "guess": "先找句子裡的意思、詞性或搭配線索：看 with 選 collided；年代保留教材原句作詞彙練習。"
@@ -727,7 +779,11 @@
       "accepted": [
         "comment"
       ],
-      "options": ["mention", "discuss", "comment"],
+      "options": [
+        "mention",
+        "discuss",
+        "comment"
+      ],
       "why": "comment on 是評論；mention、discuss 通常直接接受詞。",
       "tip": "空格後 on 決定 comment on。",
       "guess": "先找句子裡的意思、詞性或搭配線索：空格後 on 決定 comment on。"
@@ -741,7 +797,11 @@
       "accepted": [
         "assured"
       ],
-      "options": ["persuaded", "assured", "promised"],
+      "options": [
+        "persuaded",
+        "assured",
+        "promised"
+      ],
       "why": "assure someone that 是向某人保證；句子轉述公司的說法，並非認同該說法。",
       "tip": "assured + 人 + that 子句。",
       "guess": "先找句子裡的意思、詞性或搭配線索：assured + 人 + that 子句。"
@@ -755,7 +815,11 @@
       "accepted": [
         "prospered"
       ],
-      "options": ["prospered", "achieved", "succeeded"],
+      "options": [
+        "prospered",
+        "achieved",
+        "succeeded"
+      ],
       "why": "prosper 指繁榮，與 underdeveloped 對照；achieve 通常需要受詞。",
       "tip": "has + 過去分詞；繁榮與欠發展對照。",
       "guess": "先找句子裡的意思、詞性或搭配線索：has + 過去分詞；繁榮與欠發展對照。"
@@ -769,7 +833,11 @@
       "accepted": [
         "income"
       ],
-      "options": ["salary", "revenue", "income"],
+      "options": [
+        "salary",
+        "revenue",
+        "income"
+      ],
       "why": "income 泛指個人收入；revenue 多指機構營收，salary 多指固定薪資。",
       "tip": "extra work 帶來 extra income。",
       "guess": "先找句子裡的意思、詞性或搭配線索：extra work 帶來 extra income。"
@@ -783,7 +851,11 @@
       "accepted": [
         "locate"
       ],
-      "options": ["position", "locate", "place"],
+      "options": [
+        "position",
+        "locate",
+        "place"
+      ],
       "why": "locate 指將機構或城市設於某地，符合首都所在地語境。",
       "tip": "locate something in + 地點。",
       "guess": "先找句子裡的意思、詞性或搭配線索：locate something in + 地點。"
@@ -797,7 +869,11 @@
       "accepted": [
         "fertile"
       ],
-      "options": ["productive", "agricultural", "fertile"],
+      "options": [
+        "productive",
+        "agricultural",
+        "fertile"
+      ],
       "why": "fertile 是肥沃的，土地有生產糧食的潛力但缺水。",
       "tip": "土地條件選 fertile；enough to produce food 是線索。",
       "guess": "先找句子裡的意思、詞性或搭配線索：土地條件選 fertile；enough to produce food 是線索。"
@@ -811,7 +887,11 @@
       "accepted": [
         "console"
       ],
-      "options": ["cheer", "sympathise", "console"],
+      "options": [
+        "cheer",
+        "sympathise",
+        "console"
+      ],
       "why": "console 是安慰，可直接接 students；sympathise 通常要 with。",
       "tip": "reassure and console + 人。",
       "guess": "先找句子裡的意思、詞性或搭配線索：reassure and console + 人。"
@@ -825,7 +905,11 @@
       "accepted": [
         "volume"
       ],
-      "options": ["volume", "size", "scope"],
+      "options": [
+        "volume",
+        "size",
+        "scope"
+      ],
       "why": "volume of trade 是貿易量的慣用搭配；scope 指範圍。",
       "tip": "volume of trade＝貿易量。",
       "guess": "先找句子裡的意思、詞性或搭配線索：volume of trade＝貿易量。"
@@ -840,7 +924,11 @@
         "co-operate",
         "cooperate"
       ],
-      "options": ["co-operate", "unite", "assist"],
+      "options": [
+        "co-operate",
+        "unite",
+        "assist"
+      ],
       "why": "co-operate 是合作，符合團隊共同製作報告。",
       "tip": "group、together 提示合作。",
       "guess": "先找句子裡的意思、詞性或搭配線索：group、together 提示合作。"

@@ -258,3 +258,14 @@ body.has-submit .gx-panel{bottom:96px}
 .pm-result-actions{display:flex;flex-wrap:wrap;gap:8px}
 .pm-result-actions button{font:inherit;font-size:14px!important;font-weight:600;padding:8px 14px!important;min-height:40px;border:1px solid #D6D3CE!important;border-radius:4px!important;background:#fff!important;color:var(--accent,#7A1F3D)!important;cursor:pointer;box-shadow:none!important}
 @media print{.pm-scope,.pm-result,.pm-mark{display:none!important}}
+
+/* 清除紀錄 */
+.clear-wrap{position:relative;margin-left:auto}
+.clear-wrap+.text-size{margin-left:8px}
+.clear-btn{font:inherit;font-size:14px;font-weight:600;min-height:40px;padding:4px 12px;border-radius:4px;cursor:pointer;color:var(--muted)!important}
+.clear-panel{position:absolute;right:0;top:calc(100% + 8px);z-index:45;width:min(320px,86vw);display:grid;gap:8px;padding:12px;background:var(--bg);border:1px solid #E2E0DC;border-radius:4px;box-shadow:0 8px 24px rgba(30,30,30,.1)}
+.clear-panel p{margin:0 0 4px;font-size:15px;line-height:1.6}
+.clear-panel button{font:inherit;font-size:15px;text-align:left;min-height:42px;padding:6px 12px;border-radius:4px;cursor:pointer}
+.clear-panel button.danger{background:var(--err)!important;color:#fff!important;font-weight:700;text-align:center}
+.clear-panel button.cancel{text-align:center;color:var(--muted)!important}
+@media print{.clear-wrap{display:none!important}}

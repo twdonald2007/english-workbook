@@ -23,7 +23,7 @@
 <a href="readings-teacher.html"${cur('readings-teacher.html')}>As a teacher</a>
 <a href="mistakes.html"${cur('mistakes.html')}>錯題重練</a>
 <a href="analysis.html"${cur('analysis.html')}>學習分析</a>
-</div><div class="text-size" role="group" aria-label="字級"><button type="button" data-size="-1" aria-label="字體縮小">A−</button><span id="textSizeLabel"></span><button type="button" data-size="1" aria-label="字體放大">A+</button></div></nav>`;
+</div><div class="clear-wrap"><button type="button" class="clear-btn" id="clearBtn" aria-expanded="false" aria-controls="clearPanel" hidden>清除紀錄</button><div class="clear-panel" id="clearPanel" hidden></div></div><div class="text-size" role="group" aria-label="字級"><button type="button" data-size="-1" aria-label="字體縮小">A−</button><span id="textSizeLabel"></span><button type="button" data-size="1" aria-label="字體放大">A+</button></div></nav>`;
   }
 
   function tidyOldNav() {
@@ -177,15 +177,58 @@
   /* 手勢控制：按鈕在頂部列，程式等需要時才載入 */
   function gestureLoader() {
     if (!document.querySelector('.site-bar') || document.querySelector('script[data-gesture]')) return;
-    const s = document.createElement('script'); s.src = 'gesture.js?v=85e558b2'; s.defer = true; s.dataset.gesture = '1';
+    const s = document.createElement('script'); s.src = 'gesture.js?v=0'; s.defer = true; s.dataset.gesture = '1';
     document.body.appendChild(s);
-    const g = document.createElement('script'); g.src = 'gamepad.js?v=55bc19a6'; g.defer = true;   // Switch／一般手把
+    const g = document.createElement('script'); g.src = 'gamepad.js?v=0'; g.defer = true;   // Switch／一般手把
     document.body.appendChild(g);
+  }
+
+  /* 清除本頁紀錄：每頁列出它存在瀏覽器裡的作答，按下後先確認，清除後重新載入頁面。 */
+  function clearTargets() {
+    const keysWith = prefix => { const out = []; try { for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k && k.startsWith(prefix)) out.push(k); } } catch { /* 不可用 */ } return out; };
+    const u = here.match(/^unit(\d+)\.html$/);
+    if (u) {
+      const k = `cyv-unit${u[1]}-records-v1`;
+      return [
+        { label: '清除目前草稿（保留歷次交卷）', run: () => { try { const r = JSON.parse(localStorage.getItem(k) || 'null'); if (r) { r.draft = null; localStorage.setItem(k, JSON.stringify(r)); } } catch { localStorage.removeItem(k); } } },
+        { label: '清除這個單元的全部紀錄（含歷次交卷）', run: () => { localStorage.removeItem(k); keysWith(`workbook.practice-parts.unit${u[1]}`).forEach(x => localStorage.removeItem(x)); } }
+      ];
+    }
+    const one = (label, keys) => [{ label, run: () => keys().forEach(x => localStorage.removeItem(x)) }];
+    const map = {
+      'readings-confucius.html': () => one('清除 Confucius 文章練習的作答', () => ['workbook.confucius-practice.v1', 'workbook.readings.answers']),
+      'readings-teacher.html': () => one('清除 As a teacher 練習的作答', () => ['workbook.teacher-quiz.v1']),
+      'confucius-quiz.html': () => one('清除 Confucius 小測的作答與成績', () => ['workbook.confucius-quiz.v1']),
+      'word-parts.html': () => one('清除 Word Parts I 的筆記', () => keysWith('workbook.word-parts.note.')),
+      'word-parts-2.html': () => one('清除 Word Parts II 的作答與筆記', () => ['workbook.word-parts-2.answers', ...keysWith('workbook.word-parts-2.note.')]),
+      'mistakes.html': () => one('重設錯題本（已答對移出的題目全部放回）', () => ['workbook.mistakes.v1']),
+      'index.html': () => one('清除全站所有作答紀錄（建議先到首頁下方匯出備份）', () => keysWith('cyv-unit').concat(keysWith('workbook.').filter(k => !/text-size|toc\.|bank-min|gesture|home\.v1/.test(k))))
+    };
+    return map[here] ? map[here]() : [];
+  }
+  function clearUI() {
+    const btn = document.getElementById('clearBtn'), panel = document.getElementById('clearPanel');
+    const items = clearTargets(); if (!btn || !items.length) return;
+    btn.hidden = false;
+    const close = () => { panel.hidden = true; btn.setAttribute('aria-expanded', 'false'); };
+    const list = () => {
+      panel.innerHTML = items.map((it, i) => `<button type="button" data-i="${i}">${it.label}</button>`).join('') + '<button type="button" class="cancel">取消</button>';
+    };
+    btn.addEventListener('click', () => { if (panel.hidden) { list(); panel.hidden = false; btn.setAttribute('aria-expanded', 'true'); } else close(); });
+    panel.addEventListener('click', e => {
+      const b = e.target.closest('button'); if (!b) return;
+      if (b.classList.contains('cancel')) { close(); return; }
+      if (b.classList.contains('go')) { const it = items[Number(b.dataset.i)], run = () => { try { it.run(); } catch { /* 不可用 */ } }; run(); window.addEventListener('beforeunload', run); location.reload(); return; }
+      if (b.dataset.i !== undefined) {
+        panel.innerHTML = `<p>確定要${items[Number(b.dataset.i)].label}？清除後無法復原。</p><button type="button" class="go danger" data-i="${b.dataset.i}">確定清除</button><button type="button" class="cancel">取消</button>`;
+      }
+    });
+    document.addEventListener('click', e => { if (!panel.hidden && e.target.isConnected && !e.target.closest('.clear-wrap')) close(); });
   }
 
   function init() {
     document.body.insertAdjacentHTML('afterbegin', bar());
-    textSize(); tidyOldNav(); recordMenu(); bookLayout(); closeMenusOnOutsideClick(); toTop(); rememberVisit(); primaryButtons(); mobileUI(); gestureLoader();
+    textSize(); clearUI(); tidyOldNav(); recordMenu(); bookLayout(); closeMenusOnOutsideClick(); toTop(); rememberVisit(); primaryButtons(); mobileUI(); gestureLoader();
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();

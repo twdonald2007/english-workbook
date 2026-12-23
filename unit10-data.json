@@ -152,7 +152,10 @@
       "accepted": [
         "procure"
       ],
-      "options": ["secure", "procure"],
+      "options": [
+        "secure",
+        "procure"
+      ],
       "why": "procure 是設法取得，常用於取得違禁品；secure 多指爭取到（協議、資金、位置）。",
       "tip": "procure drugs。",
       "guess": "先找句子裡的意思、詞性或搭配線索：procure drugs。"
@@ -166,7 +169,10 @@
       "accepted": [
         "appendix"
       ],
-      "options": ["index", "appendix"],
+      "options": [
+        "index",
+        "appendix"
+      ],
       "why": "appendix 是附錄，放補充資料；index 是索引。",
       "tip": "放資料 → appendix。",
       "guess": "先找句子裡的意思、詞性或搭配線索：放資料 → appendix。"
@@ -180,7 +186,10 @@
       "accepted": [
         "assimilate"
       ],
-      "options": ["ingest", "assimilate"],
+      "options": [
+        "ingest",
+        "assimilate"
+      ],
       "why": "assimilate 是吸收、理解（知識）；ingest 是吞食。",
       "tip": "吸收知識 → assimilate。",
       "guess": "先找句子裡的意思、詞性或搭配線索：吸收知識 → assimilate。"
@@ -194,7 +203,10 @@
       "accepted": [
         "channel"
       ],
-      "options": ["channel", "deviate"],
+      "options": [
+        "channel",
+        "deviate"
+      ],
       "why": "channel 當動詞是引導（水、資源）；deviate 是偏離，不及物。",
       "tip": "channel water away。",
       "guess": "先找句子裡的意思、詞性或搭配線索：channel water away。"
@@ -208,7 +220,10 @@
       "accepted": [
         "myth"
       ],
-      "options": ["myth", "legend"],
+      "options": [
+        "myth",
+        "legend"
+      ],
       "why": "myth 是錯誤的普遍看法、迷思；legend 是傳說故事。",
       "tip": "錯誤觀念 → a myth。",
       "guess": "先找句子裡的意思、詞性或搭配線索：錯誤觀念 → a myth。"
@@ -222,7 +237,10 @@
       "accepted": [
         "prohibited"
       ],
-      "options": ["prohibited", "embargoed"],
+      "options": [
+        "prohibited",
+        "embargoed"
+      ],
       "why": "prohibit 是禁止；embargo 指禁止貿易。",
       "tip": "禁菸 → prohibited。",
       "guess": "先找句子裡的意思、詞性或搭配線索：禁菸 → prohibited。"
@@ -236,7 +254,10 @@
       "accepted": [
         "append"
       ],
-      "options": ["append", "affix"],
+      "options": [
+        "append",
+        "affix"
+      ],
       "why": "append 是附加在文件末尾；affix 是黏貼（郵票、標籤）。",
       "tip": "append a bibliography。",
       "guess": "先找句子裡的意思、詞性或搭配線索：append a bibliography。"
@@ -250,7 +271,10 @@
       "accepted": [
         "converge"
       ],
-      "options": ["converge", "diverge"],
+      "options": [
+        "converge",
+        "diverge"
+      ],
       "why": "converge on 是匯集到同一點；diverge 是分岔。",
       "tip": "converge on Paris。",
       "guess": "先找句子裡的意思、詞性或搭配線索：converge on Paris。"
@@ -264,7 +288,10 @@
       "accepted": [
         "elevated"
       ],
-      "options": ["lifted", "elevated"],
+      "options": [
+        "lifted",
+        "elevated"
+      ],
       "why": "be elevated to … status 是被提升到某地位。",
       "tip": "elevated to status。",
       "guess": "先找句子裡的意思、詞性或搭配線索：elevated to status。"
@@ -278,7 +305,10 @@
       "accepted": [
         "angular"
       ],
-      "options": ["bent", "angular"],
+      "options": [
+        "bent",
+        "angular"
+      ],
       "why": "angular 是有稜角的，與 rounded 對照。",
       "tip": "angular ↔ rounded。",
       "guess": "先找句子裡的意思、詞性或搭配線索：angular ↔ rounded。"
@@ -601,7 +631,11 @@
       "accepted": [
         "eloquent"
       ],
-      "options": ["eloquent", "expressive", "articulate"],
+      "options": [
+        "eloquent",
+        "expressive",
+        "articulate"
+      ],
       "why": "eloquent 是雄辯、有說服力的，演講打動人。",
       "tip": "speech + persuaded → eloquent。",
       "guess": "先找句子裡的意思、詞性或搭配線索：speech + persuaded → eloquent。"
@@ -615,7 +649,11 @@
       "accepted": [
         "deliberate"
       ],
-      "options": ["purposeful", "conscious", "deliberate"],
+      "options": [
+        "purposeful",
+        "conscious",
+        "deliberate"
+      ],
       "why": "deliberate 是故意的，與 accidental 相對。",
       "tip": "accidental ↔ deliberate。",
       "guess": "先找句子裡的意思、詞性或搭配線索：accidental ↔ deliberate。"
@@ -629,7 +667,11 @@
       "accepted": [
         "skeleton"
       ],
-      "options": ["skeleton", "sketch", "draft"],
+      "options": [
+        "skeleton",
+        "sketch",
+        "draft"
+      ],
       "why": "skeleton 比喻骨架、基本結構。",
       "tip": "basic structure → skeleton。",
       "guess": "先找句子裡的意思、詞性或搭配線索：basic structure → skeleton。"
@@ -643,7 +685,11 @@
       "accepted": [
         "compulsion"
       ],
-      "options": ["obligation", "compulsion", "addiction"],
+      "options": [
+        "obligation",
+        "compulsion",
+        "addiction"
+      ],
       "why": "compulsion to do 是無法抗拒的衝動；addiction 接 to + 名詞，不接 to smoke 這種不定詞。",
       "tip": "a compulsion to + 原形。",
       "guess": "先找句子裡的意思、詞性或搭配線索：a compulsion to + 原形。"
@@ -657,7 +703,11 @@
       "accepted": [
         "perpetual"
       ],
-      "options": ["perpetual", "undying", "everlasting"],
+      "options": [
+        "perpetual",
+        "undying",
+        "everlasting"
+      ],
       "why": "perpetual motion machine 是永動機的固定說法。",
       "tip": "perpetual motion。",
       "guess": "先找句子裡的意思、詞性或搭配線索：perpetual motion。"
@@ -671,7 +721,11 @@
       "accepted": [
         "elicit"
       ],
-      "options": ["solicit", "elicit", "obtain"],
+      "options": [
+        "solicit",
+        "elicit",
+        "obtain"
+      ],
       "why": "elicit information 是引出、誘導出資訊或回應。",
       "tip": "elicit information／responses。",
       "guess": "先找句子裡的意思、詞性或搭配線索：elicit information／responses。"
@@ -685,7 +739,11 @@
       "accepted": [
         "removed"
       ],
-      "options": ["extracted", "withdrawn", "removed"],
+      "options": [
+        "extracted",
+        "withdrawn",
+        "removed"
+      ],
       "why": "remove from 是帶離、移走；書沒辦借書手續就不能帶出圖書館。",
       "tip": "removed from the library。",
       "guess": "先找句子裡的意思、詞性或搭配線索：removed from the library。"
@@ -699,7 +757,11 @@
       "accepted": [
         "enrich"
       ],
-      "options": ["boost", "enrich", "bolster"],
+      "options": [
+        "boost",
+        "enrich",
+        "bolster"
+      ],
       "why": "enrich 是使豐富；大學生活更充實。",
       "tip": "enrich one's experience／time。",
       "guess": "先找句子裡的意思、詞性或搭配線索：enrich one's experience／time。"
@@ -713,7 +775,11 @@
       "accepted": [
         "episodes"
       ],
-      "options": ["sections", "stages", "episodes"],
+      "options": [
+        "sections",
+        "stages",
+        "episodes"
+      ],
       "why": "episode 是一段事件、插曲。",
       "tip": "episodes in its history。",
       "guess": "先找句子裡的意思、詞性或搭配線索：episodes in its history。"
@@ -727,7 +793,11 @@
       "accepted": [
         "resident"
       ],
-      "options": ["resident", "domiciled", "settled"],
+      "options": [
+        "resident",
+        "domiciled",
+        "settled"
+      ],
       "why": "be resident on campus 是住在校內，與 living outside 對照。",
       "tip": "resident ↔ living outside。",
       "guess": "先找句子裡的意思、詞性或搭配線索：resident ↔ living outside。"
@@ -741,7 +811,11 @@
       "accepted": [
         "recur"
       ],
-      "options": ["arise", "recur", "repeat"],
+      "options": [
+        "arise",
+        "recur",
+        "repeat"
+      ],
       "why": "recur 是（疾病）復發，與 again and again 呼應。",
       "tip": "recur＝再發生。",
       "guess": "先找句子裡的意思、詞性或搭配線索：recur＝再發生。"

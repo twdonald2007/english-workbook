@@ -179,7 +179,10 @@
       "accepted": [
         "absorb"
       ],
-      "options": ["absorb", "soak up"],
+      "options": [
+        "absorb",
+        "soak up"
+      ],
       "why": "absorb 是吸收，適合正式的光合作用敘述；soak up 雖也可指吸收，但語體較口語。",
       "tip": "兩個選項近義時，科學敘述優先選正式精確的詞。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：兩個選項近義時，科學敘述優先選正式精確的詞。"
@@ -193,7 +196,10 @@
       "accepted": [
         "contrary"
       ],
-      "options": ["unlike", "contrary"],
+      "options": [
+        "unlike",
+        "contrary"
+      ],
       "why": "contrary opinions 是互相對立的意見，符合無法達成共識。",
       "tip": "unlike 常用於 unlike something（不像……），contrary 可直接修飾 opinions。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：unlike 常用於 unlike something（不像……），contrary 可直接修飾 opinions。"
@@ -207,7 +213,10 @@
       "accepted": [
         "secure"
       ],
-      "options": ["secure", "acquire"],
+      "options": [
+        "secure",
+        "acquire"
+      ],
       "why": "secure agreement 指設法取得協議；acquire 多用於獲得財產、技能或知識，這裡搭配不自然。",
       "tip": "記住 secure agreement／support／a deal。",
       "guess": "用替換法：acquire 常是買到或學到某物；兩方談妥協議，選有「確保取得」意思的 secure。"
@@ -221,7 +230,10 @@
       "accepted": [
         "respond"
       ],
-      "options": ["respond", "answer"],
+      "options": [
+        "respond",
+        "answer"
+      ],
       "why": "respond to questions 正確；一般說 answer questions，這個意思下不加 to。",
       "tip": "先看題目保留的介系詞：respond to，answer + 受詞。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：先看題目保留的介系詞：respond to，answer + 受詞。"
@@ -235,7 +247,10 @@
       "accepted": [
         "categories"
       ],
-      "options": ["categories", "groups"],
+      "options": [
+        "categories",
+        "groups"
+      ],
       "why": "這些是按語法功能分類的詞類，因此 categories 比一般的 groups 精確。",
       "tip": "看到按功能分類的例子，選 category（類別）。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：看到按功能分類的例子，選 category（類別）。"
@@ -249,7 +264,10 @@
       "accepted": [
         "objective"
       ],
-      "options": ["honest", "objective"],
+      "options": [
+        "honest",
+        "objective"
+      ],
       "why": "強烈情緒會妨礙客觀和理性；objective 表示不受個人情緒左右。",
       "tip": "objective and logical 為並列的理性態度。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：objective and logical 為並列的理性態度。"
@@ -263,7 +281,10 @@
       "accepted": [
         "stimulated"
       ],
-      "options": ["aroused", "stimulated"],
+      "options": [
+        "aroused",
+        "stimulated"
+      ],
       "why": "stimulate the economy 是刺激經濟；arouse 常接 interest、anger 等感受。",
       "tip": "用受詞分辨：economy 配 stimulate；feelings 配 arouse。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：用受詞分辨：economy 配 stimulate；feelings 配 arouse。"
@@ -277,7 +298,10 @@
       "accepted": [
         "implement"
       ],
-      "options": ["implement", "start"],
+      "options": [
+        "implement",
+        "start"
+      ],
       "why": "implement legislation 是實施法律，精確表達把法律付諸行動。",
       "tip": "記住 implement a law／policy／plan。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：記住 implement a law／policy／plan。"
@@ -291,7 +315,10 @@
       "accepted": [
         "suppress"
       ],
-      "options": ["stop", "suppress"],
+      "options": [
+        "stop",
+        "suppress"
+      ],
       "why": "suppress reports 指壓制或禁止報道，符合政府控制資訊的語境。",
       "tip": "報道、資訊、反對聲音被壓下去，用 suppress。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：報道、資訊、反對聲音被壓下去，用 suppress。"
@@ -305,7 +332,10 @@
       "accepted": [
         "duration"
       ],
-      "options": ["time", "duration"],
+      "options": [
+        "time",
+        "duration"
+      ],
       "why": "for the duration of 表示在整段期間，這裡是考試全程。",
       "tip": "整組記 for the duration of。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：整組記 for the duration of。"
@@ -319,7 +349,10 @@
       "accepted": [
         "expel"
       ],
-      "options": ["suspend", "expel"],
+      "options": [
+        "suspend",
+        "expel"
+      ],
       "why": "依題目語境，expel 是驅逐出境；suspend 是暫停某項資格或活動，不能表達驅離。",
       "tip": "refuse permission to return 提示被逐出，而非暫時停學。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：refuse permission to return 提示被逐出，而非暫時停學。"
@@ -333,7 +366,10 @@
       "accepted": [
         "transformed"
       ],
-      "options": ["transformed", "modified"],
+      "options": [
+        "transformed",
+        "modified"
+      ],
       "why": "transform 是徹底改變；modify 通常是局部調整。題目強調汽車帶來的重大變化。",
       "tip": "用改變幅度判斷：根本變化 transform；小改動 modify。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：用改變幅度判斷：根本變化 transform；小改動 modify。"
@@ -669,7 +705,11 @@
       "accepted": [
         "disputes"
       ],
-      "options": ["arguments", "disagreements", "disputes"],
+      "options": [
+        "arguments",
+        "disagreements",
+        "disputes"
+      ],
       "why": "disputes 可指正式的勞資爭議；trade union 和 strikes 都指向勞工關係。",
       "tip": "記 labour／industrial disputes，並看同一領域的字。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：記 labour／industrial disputes，並看同一領域的字。"
@@ -683,7 +723,11 @@
       "accepted": [
         "execute"
       ],
-      "options": ["execute", "use", "manage"],
+      "options": [
+        "execute",
+        "use",
+        "manage"
+      ],
       "why": "execute policies 是執行政策；與 formulate（制定）相對。manage 是管理，沒有精確表達落實政策。",
       "tip": "not formulate but execute：制定與執行的角色對照。",
       "guess": "想像上司定計劃，中層把計劃做出來；use 太泛，manage 也不是「執行」，選 execute。"
@@ -697,7 +741,11 @@
       "accepted": [
         "restore"
       ],
-      "options": ["reinstate", "restore", "renew"],
+      "options": [
+        "reinstate",
+        "restore",
+        "renew"
+      ],
       "why": "restore electricity 是恢復供電。reinstate 常指恢復職位或制度，renew 常指續期。",
       "tip": "恢復服務或供應用 restore；恢復職位用 reinstate。",
       "guess": "被切斷的是電力供應，選與「修復後恢復」相關的 restore；renew 聯想到更新／續訂可先排除。"
@@ -711,7 +759,11 @@
       "accepted": [
         "supplement"
       ],
-      "options": ["extension", "reinforcement", "supplement"],
+      "options": [
+        "extension",
+        "reinforcement",
+        "supplement"
+      ],
       "why": "supplement 是補充物；額外維他命補充日常飲食。",
       "tip": "a supplement to one's diet／dietary supplement。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：a supplement to one's diet／dietary supplement。"
@@ -725,7 +777,11 @@
       "accepted": [
         "confronted"
       ],
-      "options": ["confronted", "met", "encountered"],
+      "options": [
+        "confronted",
+        "met",
+        "encountered"
+      ],
       "why": "be confronted by 指面對來勢洶洶的人或事，符合持武器罪犯帶來的危險。",
       "tip": "confronted by／with 常搭配困難或威脅。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：confronted by／with 常搭配困難或威脅。"
@@ -739,7 +795,11 @@
       "accepted": [
         "diffuse"
       ],
-      "options": ["disseminate", "diffuse", "scatter"],
+      "options": [
+        "disseminate",
+        "diffuse",
+        "scatter"
+      ],
       "why": "diffuse 在此可作不及物動詞，表示思想傳播開來；disseminate 在此通常需要受詞，或改成 ideas to be disseminated。",
       "tip": "ideas 是傳播的內容；看空格後沒有受詞，應選可不及物的 diffuse。",
       "guess": "做句型排除：disseminate ideas 要有人去傳播 ideas；這裡已把 ideas 放前面又沒有 be，先排除 c；scatter 較像實物四散。"
@@ -753,7 +813,11 @@
       "accepted": [
         "superior"
       ],
-      "options": ["inferior", "better", "superior"],
+      "options": [
+        "inferior",
+        "better",
+        "superior"
+      ],
       "why": "題目描述過去某些文化的性別階序觀念，預期答案是 superior to（優於）。這是在理解題句所述觀念。",
       "tip": "superior／inferior 配 to；better 配 than。",
       "guess": "先用 to 排除 better；inferior 和 superior 都合文法，仍須靠題意，單靠句型無法保證猜中。"
@@ -767,7 +831,11 @@
       "accepted": [
         "rudimentary"
       ],
-      "options": ["rudimentary", "uncomplicated", "crude"],
+      "options": [
+        "rudimentary",
+        "uncomplicated",
+        "crude"
+      ],
       "why": "rudimentary 指初步、簡陋而未充分發展，與 highly developed 對照。uncomplicated 只是不複雜，並不等於未發展。",
       "tip": "early years + but now developed → rudimentary。",
       "guess": "用反義猜：現在「高度發展」，以前應是「基礎階段」；crude 也近義，但 rudimentary 對設施的發展程度更精準。"
@@ -781,7 +849,11 @@
       "accepted": [
         "instruct"
       ],
-      "options": ["drill", "instruct", "inform"],
+      "options": [
+        "drill",
+        "instruct",
+        "inform"
+      ],
       "why": "instruct 是教導，符合 teaching assistants 的工作；inform 是告知資訊，常接 inform someone of／about something。",
       "tip": "teaching assistants → instruct students；inform 偏向通知。",
       "guess": "不用懂所有選項，從 teaching 猜同義的 instruct；drill 偏反覆操練，inform 只是告知。"
@@ -795,7 +867,11 @@
       "accepted": [
         "label"
       ],
-      "options": ["message", "label", "tag"],
+      "options": [
+        "message",
+        "label",
+        "tag"
+      ],
       "why": "label 是包裝上標示資訊的標籤，符合煙盒上的警示標示。",
       "tip": "包裝上貼印的文字通常叫 label；tag 常是吊牌。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：包裝上貼印的文字通常叫 label；tag 常是吊牌。"
@@ -809,7 +885,11 @@
       "accepted": [
         "client"
       ],
-      "options": ["client", "customer", "patient"],
+      "options": [
+        "client",
+        "customer",
+        "patient"
+      ],
       "why": "律師的委託人叫 client；patient 是病人，customer 常指商店顧客。",
       "tip": "按專業角色配對：lawyer–client；doctor–patient；shop–customer。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：按專業角色配對：lawyer–client；doctor–patient；shop–customer。"
@@ -823,7 +903,11 @@
       "accepted": [
         "fraud"
       ],
-      "options": ["corruption", "embezzlement", "fraud"],
+      "options": [
+        "corruption",
+        "embezzlement",
+        "fraud"
+      ],
       "why": "fraud 是詐欺，符合盜用信用卡號；corruption 是貪腐，embezzlement 是侵吞受託財物。",
       "tip": "credit card fraud 整組記。",
       "guess": "先利用句子中的搭配或文法線索排除不合適選項：credit card fraud 整組記。"
