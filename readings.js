@@ -73,24 +73,45 @@
     return want.split(' / ').some(w => norm(w) === g) || (want === 'recognisable' && g === 'recognizable');
   };
 
+  /* 選項順序依題號打亂（每次開啟都一樣），正確答案不會固定在第一個。 */
+  function shuffled(list, seed) {
+    let h = 2166136261; for (const c of seed) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619) >>> 0; }
+    const out = [...list];
+    for (let k = out.length - 1; k > 0; k--) { h = Math.imul(h ^ (h >>> 15), 2246822507) >>> 0; const j = h % (k + 1); [out[k], out[j]] = [out[j], out[k]]; }
+    return out;
+  }
   function articleHTML(a) {
     const voc = a.vocab.map(([w, pos, zh, ctx]) => `<tr><th lang="en">${esc(w)}</th><td class="pos">${pos}</td><td>${esc(zh)}</td><td class="ctx">${esc(ctx)}</td></tr>`).join('');
-    const choose = a.choose.map(([s, opts, ans, why], i) => {
-      const id = `${a.id}-c${i}`;
+    const choose = a.choose.map(([s, opts0, ans, why], i) => {
+      const id = `${a.id}-c${i}`, opts = shuffled(opts0, id + 'a');
       return `<li class="rd-q" data-id="${id}" data-answer="${esc(ans)}" data-kind="choose"><p lang="en">${esc(s).replace('____', '<span class="gap">____</span>')}</p><div class="opts">${opts.map(o => `<label><input type="radio" name="${id}" value="${esc(o)}"${saved[id] === o ? ' checked' : ''}> <span lang="en">${esc(o)}</span></label>`).join('')}</div><p class="why" hidden>${esc(why)}</p></li>`;
     }).join('');
     const bank = a.bank.items.map(([s, ans, why], i) => {
       const id = `${a.id}-b${i}`;
-      return `<li class="rd-q" data-id="${id}" data-answer="${esc(ans)}" data-kind="bank"><p lang="en">${esc(s).replace('____', `<input type="text" class="blank" autocomplete="off" spellcheck="false" aria-label="第 ${i + 1} 題答案" value="${esc(saved[id] || '')}">`)}</p><p class="why" hidden>答案：<strong lang="en">${esc(ans)}</strong>。${esc(why)}</p></li>`;
+      return `<li class="rd-q" data-id="${id}" data-answer="${esc(ans)}" data-kind="bank"><p lang="en">${esc(s).replace('____', `<input type="text" class="blank" autocomplete="off" spellcheck="false" aria-label="第 ${i + 1} 題答案" value="${esc(saved[id] || '')}">`)} <button type="button" class="btn check">對答案</button></p><p class="why" hidden>答案：<strong lang="en">${esc(ans)}</strong>。${esc(why)}</p></li>`;
     }).join('');
     return `<article class="rd" id="${a.id}">
 <header class="rd-head"><div class="eyebrow">READING · 期末範圍</div><h2 lang="en">${esc(a.title)}</h2><p class="meta">${esc(a.meta)} · ${a.source}</p></header>
 <section class="rd-block"><h3>關鍵字彙（${a.vocab.length} 個）</h3><div class="tbl"><table><thead><tr><th>字詞</th><th>詞性</th><th>中文</th><th>在文中的用法</th></tr></thead><tbody>${voc}</tbody></table></div></section>
-<section class="rd-block practice" data-article="${a.id}"><h3>期中考格式練習</h3><p class="hint">期中考把指定閱讀的句子放進 CYV 題型。以下句子是依文章內容自編，練同一批字。</p>
+<section class="rd-block practice" data-article="${a.id}"><h3>期中考格式練習</h3><p class="hint">期中考把指定閱讀的句子放進 CYV 題型。以下句子是依文章內容自編，練同一批字。選擇題選了就顯示答案；填空題打完按「對答案」或 Enter。</p>
 <h4>Part A · Choose the right word</h4><ol class="rd-list">${choose}</ol>
 <h4>Part B · 字庫填空（可能要改字形）</h4><p class="bankline" lang="en">${a.bank.words.map(esc).join(' / ')}</p><ol class="rd-list">${bank}</ol>
-<div class="rd-actions"><button type="button" class="btn grade">批改這篇</button><button type="button" class="btn reset">清除作答</button><span class="rd-score" role="status" aria-live="polite"></span></div>
+<div class="rd-actions"><button type="button" class="btn grade">計算總分</button><button type="button" class="btn reset">清除作答</button><span class="rd-score" role="status" aria-live="polite"></span></div>
 </section></article>`;
+  }
+
+  function reveal(li) {
+    const want = li.dataset.answer, kind = li.dataset.kind;
+    const val = kind === 'bank' ? li.querySelector('input.blank').value : ((li.querySelector('input:checked') || {}).value || '');
+    const ok = accepts(want, val);
+    li.classList.toggle('right', ok); li.classList.toggle('wrong', !ok);
+    li.querySelector('.why').hidden = false;
+    saved[`${li.dataset.id}-shown`] = true; save();
+    return ok;
+  }
+  function unreveal(li) {
+    li.classList.remove('right', 'wrong'); li.querySelector('.why').hidden = true;
+    delete saved[`${li.dataset.id}-shown`]; save();
   }
 
   function grade(sec) {
@@ -117,23 +138,32 @@
     root.addEventListener('change', e => {
       const li = e.target.closest('.rd-q'); if (!li) return;
       saved[li.dataset.id] = e.target.value; save();
+      if (e.target.type === 'radio') reveal(li);
     });
     root.addEventListener('input', e => {
       const li = e.target.closest('.rd-q'); if (!li || !e.target.matches('.blank')) return;
       saved[li.dataset.id] = e.target.value; save();
+      if (!li.querySelector('.why').hidden) unreveal(li);
+    });
+    root.addEventListener('keydown', e => {
+      if (e.key !== 'Enter' || !e.target.matches('.blank')) return;
+      const li = e.target.closest('.rd-q'); if (!li) return;
+      e.preventDefault(); reveal(li);
     });
     root.addEventListener('click', e => {
+      if (e.target.matches('.check')) { const li = e.target.closest('.rd-q'); if (li) reveal(li); return; }
       const sec = e.target.closest('.practice'); if (!sec) return;
       if (e.target.matches('.grade')) grade(sec);
       if (e.target.matches('.reset')) {
         sec.querySelectorAll('.rd-q').forEach(li => {
-          delete saved[li.dataset.id]; li.classList.remove('right', 'wrong'); li.querySelector('.why').hidden = true;
+          delete saved[li.dataset.id]; delete saved[`${li.dataset.id}-shown`]; li.classList.remove('right', 'wrong'); li.querySelector('.why').hidden = true;
           li.querySelectorAll('input').forEach(i => { if (i.type === 'text') i.value = ''; else i.checked = false; });
         });
         delete saved[`${sec.dataset.article}-score`]; save();
         sec.querySelector('.rd-score').textContent = '';
       }
     });
+    root.querySelectorAll('.rd-q').forEach(li => { if (saved[`${li.dataset.id}-shown`]) reveal(li); });
     ARTICLES.forEach(a => {
       const s = saved[`${a.id}-score`];
       if (s) $(`#${a.id} .rd-score`).textContent = `上次得分 ${s.got}／${s.total}`;
